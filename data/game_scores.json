@@ -95,6 +95,17 @@
       "user_id": "u001",
       "user_name": "Nguyễn Văn An",
       "played_at": "2026-06-02T21:25:36"
+    },
+    {
+      "game": "millionaire",
+      "score": 0,
+      "won": false,
+      "grade": "6",
+      "used_lifelines": [],
+      "id": "gs_95d577a1",
+      "user_id": "u001",
+      "user_name": "Nguyễn Văn An",
+      "played_at": "2026-06-02T21:44:09"
     }
   ]
 }
