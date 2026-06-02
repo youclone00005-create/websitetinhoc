@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Theo dõi học sinh{% endblock %}
+{% block content %}
+<section class="content-stack">
+  <div class="page-heading"><span class="eyebrow">Theo dõi</span><h1>Danh sách học sinh</h1></div>
+  <form class="filter-row panel"><input name="q" placeholder="Tìm tên hoặc email"><select name="grade"><option value="">Tất cả lớp</option>{% for grade in ["6","7","8","9"] %}<option value="{{ grade }}">Lớp {{ grade }}</option>{% endfor %}</select><select name="sort"><option value="name">Tên</option><option value="points">Điểm</option><option value="completion">Hoàn thành</option></select><button class="btn-primary small">Lọc</button></form>
+  <div class="table-wrap panel"><table><tr><th>Tên</th><th>Lớp</th><th>Email</th><th>XP</th><th>Hoàn thành</th><th>Trạng thái</th><th></th></tr>{% for student in students %}<tr><td>{{ student.name }}</td><td>{{ student.class_name }}</td><td>{{ student.email }}</td><td>{{ student.points }}</td><td>{{ student.completion }}%</td><td>Hoạt động</td><td><a href="{{ url_for('teacher.student_detail', student_id=student.id) }}">Chi tiết</a></td></tr>{% endfor %}</table></div>
+</section>
+{% endblock %}

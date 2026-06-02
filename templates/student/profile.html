@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block title %}Hồ sơ học sinh{% endblock %}
+{% block content %}
+<section class="two-col">
+  <form class="panel profile-card" method="post"><span class="avatar-large" style="background: {{ user.avatar_color }}">{{ user.name[:1] }}</span><h1>{{ user.name }}</h1><label>Họ tên<input name="name" value="{{ user.name }}"></label><label>Lớp<input name="class_name" value="{{ user.class_name }}"></label><label>Màu avatar<input name="avatar_color" type="color" value="{{ user.avatar_color }}"></label><button class="btn-primary full">Lưu thay đổi</button></form>
+  <section class="content-stack"><article class="panel"><h2>Thành tích</h2><span class="badge-earned">🥇 Bài học đầu tiên</span><span class="badge-earned">🎯 Quiz master</span><span class="badge-muted">⚡ Streak 7 ngày</span></article><article class="panel"><h2>Biểu đồ tiến độ</h2><canvas data-doughnut data-values="{{ chart.completed }},{{ chart.quiz }},{{ chart.labs * 10 }}"></canvas></article><article class="panel"><h2>Hoạt động</h2>{% for item in activities %}<p class="timeline"><i class="fa-solid {{ item.icon }}"></i>{{ item.text }}</p>{% endfor %}</article></section>
+</section>
+{% endblock %}

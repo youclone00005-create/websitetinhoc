@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Bảng xếp hạng Game{% endblock %}
+{% block content %}
+<section class="content-stack">
+  <div class="page-heading"><span class="eyebrow">Game</span><h1>🏆 Bảng xếp hạng</h1></div>
+  <div class="three-col">
+    <section class="panel"><h2>Triệu phú</h2>{% for row in millionaire %}<p class="rank-row"><b>{{ loop.index }}</b>{{ row.user_name }}<span>{{ "{:,}".format(row.score) }}</span></p>{% endfor %}</section>
+    <section class="panel"><h2>Virus Hunter</h2>{% for row in virus %}<p class="rank-row"><b>{{ loop.index }}</b>{{ row.user_name }}<span>{{ row.wins }} thắng</span></p>{% endfor %}</section>
+    <section class="panel"><h2>Tổng XP</h2>{% for row in overall %}<p class="rank-row"><b>{{ loop.index }}</b>{{ row.user_name }}<span>{{ row.points }} XP</span></p>{% endfor %}</section>
+  </div>
+</section>
+{% endblock %}

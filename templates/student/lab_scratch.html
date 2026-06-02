@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block title %}Lab Scratch{% endblock %}
+{% block content %}
+<section class="lab-workspace">
+  <aside class="panel"><h1>Lab Scratch</h1>{% for item in assignments %}<details open><summary>{{ item.title }}</summary><p>{{ item.description }}</p></details>{% endfor %}<form method="post"><label>Link dự án<input name="project_url" required></label><label>Ảnh chụp màn hình<input name="screenshot_url"></label><button class="btn-primary full">Nộp bài</button></form></aside>
+  <iframe class="scratch-frame" src="https://turbowarp.org/embed"></iframe>
+</section>
+{% endblock %}

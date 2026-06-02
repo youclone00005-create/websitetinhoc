@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Dashboard giáo viên{% endblock %}
+{% block content %}
+<section class="dashboard-layout">
+  <aside class="side-panel">
+    <span class="avatar-large">{{ user.name[:1] }}</span>
+    <h2>{{ user.name }}</h2><p>{{ user.school }}</p>
+    <nav>
+      <a class="active" href="{{ url_for('teacher.dashboard') }}"><i class="fa-solid fa-gauge"></i> Tổng quan</a>
+      <a href="{{ url_for('teacher.lessons') }}"><i class="fa-solid fa-book"></i> Quản lý bài học</a>
+      <a href="{{ url_for('teacher.documents') }}"><i class="fa-solid fa-folder"></i> Quản lý tài liệu</a>
+      <a href="{{ url_for('teacher.lab_assignments') }}"><i class="fa-solid fa-flask"></i> Phòng Lab</a>
+      <a href="{{ url_for('teacher.game_questions') }}"><i class="fa-solid fa-gamepad"></i> Câu hỏi Game</a>
+      <a href="{{ url_for('teacher.students') }}"><i class="fa-solid fa-users"></i> Học sinh</a>
+      <a href="{{ url_for('teacher.reports') }}"><i class="fa-solid fa-chart-line"></i> Báo cáo</a>
+    </nav>
+  </aside>
+  <div class="content-stack">
+    <div class="page-heading"><span class="eyebrow">Giáo viên</span><h1>Bảng điều khiển vận hành</h1></div>
+    <div class="stat-grid">
+      <article><i class="fa-solid fa-user-graduate"></i><strong>{{ stats.student_count }}</strong><span>Tổng học sinh</span></article>
+      <article><i class="fa-solid fa-clock"></i><strong>{{ stats.pending_labs }}</strong><span>Lab chờ chấm</span></article>
+      <article><i class="fa-solid fa-book-open"></i><strong>{{ stats.lesson_count }}</strong><span>Bài học đã tạo</span></article>
+      <article><i class="fa-solid fa-folder"></i><strong>{{ stats.document_count }}</strong><span>Tài liệu đã đăng</span></article>
+    </div>
+    <div class="two-col"><section class="panel"><h2>Tiến độ theo lớp</h2><canvas data-bar data-values="{{ class_completion|join(',') }}"></canvas></section><section class="panel"><h2>Điểm quiz theo tuần</h2><canvas data-line data-values="{{ quiz_weeks|join(',') }}"></canvas></section></div>
+    <section class="panel"><h2>Học sinh gần đây</h2><div class="table-wrap"><table><tr><th>Tên</th><th>Lớp</th><th>Hoàn thành</th><th>Quiz TB</th><th>Lab</th><th></th></tr>{% for student in students %}<tr><td>{{ student.name }}</td><td>{{ student.class_name }}</td><td>{{ student.completion }}%</td><td>{{ student.quiz_average }}</td><td>{{ student.lab_count }}</td><td><a href="{{ url_for('teacher.student_detail', student_id=student.id) }}">Xem</a></td></tr>{% endfor %}</table></div></section>
+    <section class="panel"><h2>Bài Lab chờ chấm</h2>{% for item in pending_labs %}<p class="timeline"><i class="fa-solid fa-flask"></i>{{ item.lab_type }} • {{ item.submitted_at }} <a href="{{ url_for('teacher.grade_lab') }}">Chấm ngay →</a></p>{% else %}<p>Không có bài chờ chấm.</p>{% endfor %}</section>
+  </div>
+</section>
+{% endblock %}

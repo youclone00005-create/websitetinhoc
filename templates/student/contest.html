@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Thi đấu lập trình{% endblock %}
+{% block content %}
+<section class="filter-layout">
+  <div class="content-stack">
+    <div class="page-heading contest-banner"><span class="eyebrow">Đấu trường</span><h1>⚔️ Lập trình Thi đấu</h1></div>
+    <div class="tab-buttons inline"><a href="{{ url_for('student.contest') }}">Tất cả</a><a href="{{ url_for('student.contest', difficulty='easy') }}">Dễ</a><a href="{{ url_for('student.contest', difficulty='medium') }}">Trung bình</a><a href="{{ url_for('student.contest', difficulty='hard') }}">Khó</a></div>
+    <div class="problem-grid">{% for problem in problems %}<article class="lesson-card"><span>{{ problem.difficulty }}</span><h3>{{ problem.title }}</h3><p>{{ problem.tags|join(", ") }} • {{ problem.points }} điểm</p>{% if problem.id in solved %}<b class="done-badge">AC</b>{% endif %}<a class="btn-primary small" href="{{ url_for('student.contest_detail', problem_id=problem.id) }}">Vào bài</a></article>{% endfor %}</div>
+  </div>
+  <aside class="side-panel"><h2>Leaderboard</h2>{% for item in leaderboard %}<p class="rank-row"><b>{{ loop.index }}</b> {{ item.name }} <span>{{ item.contest_score }}đ</span></p>{% endfor %}</aside>
+</section>
+{% endblock %}

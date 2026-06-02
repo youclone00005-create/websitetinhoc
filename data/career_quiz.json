@@ -1,0 +1,278 @@
+{
+  "questions": [
+    {
+      "id": "cq1",
+      "question": "Em thích hoạt động nào nhất?",
+      "options": [
+        {
+          "label": "Tạo ứng dụng",
+          "career": "software"
+        },
+        {
+          "label": "Khám phá dữ liệu thông minh",
+          "career": "ai"
+        },
+        {
+          "label": "Bảo vệ tài khoản",
+          "career": "security"
+        },
+        {
+          "label": "Thiết kế giao diện",
+          "career": "design"
+        }
+      ]
+    },
+    {
+      "id": "cq2",
+      "question": "Khi gặp lỗi, em thường muốn làm gì?",
+      "options": [
+        {
+          "label": "Tạo ứng dụng",
+          "career": "software"
+        },
+        {
+          "label": "Khám phá dữ liệu thông minh",
+          "career": "ai"
+        },
+        {
+          "label": "Bảo vệ tài khoản",
+          "career": "security"
+        },
+        {
+          "label": "Thiết kế giao diện",
+          "career": "design"
+        }
+      ]
+    },
+    {
+      "id": "cq3",
+      "question": "Sản phẩm số nào làm em tò mò?",
+      "options": [
+        {
+          "label": "Tạo ứng dụng",
+          "career": "software"
+        },
+        {
+          "label": "Khám phá dữ liệu thông minh",
+          "career": "ai"
+        },
+        {
+          "label": "Bảo vệ tài khoản",
+          "career": "security"
+        },
+        {
+          "label": "Thiết kế giao diện",
+          "career": "design"
+        }
+      ]
+    },
+    {
+      "id": "cq4",
+      "question": "Em muốn giúp người khác bằng cách nào?",
+      "options": [
+        {
+          "label": "Tạo ứng dụng",
+          "career": "software"
+        },
+        {
+          "label": "Khám phá dữ liệu thông minh",
+          "career": "ai"
+        },
+        {
+          "label": "Bảo vệ tài khoản",
+          "career": "security"
+        },
+        {
+          "label": "Thiết kế giao diện",
+          "career": "design"
+        }
+      ]
+    },
+    {
+      "id": "cq5",
+      "question": "Môn học nào gần với sở thích của em?",
+      "options": [
+        {
+          "label": "Tạo ứng dụng",
+          "career": "software"
+        },
+        {
+          "label": "Khám phá dữ liệu thông minh",
+          "career": "ai"
+        },
+        {
+          "label": "Bảo vệ tài khoản",
+          "career": "security"
+        },
+        {
+          "label": "Thiết kế giao diện",
+          "career": "design"
+        }
+      ]
+    },
+    {
+      "id": "cq6",
+      "question": "Em thích dự án nhóm kiểu nào?",
+      "options": [
+        {
+          "label": "Tạo ứng dụng",
+          "career": "software"
+        },
+        {
+          "label": "Khám phá dữ liệu thông minh",
+          "career": "ai"
+        },
+        {
+          "label": "Bảo vệ tài khoản",
+          "career": "security"
+        },
+        {
+          "label": "Thiết kế giao diện",
+          "career": "design"
+        }
+      ]
+    },
+    {
+      "id": "cq7",
+      "question": "Khi học công nghệ, em chú ý điều gì?",
+      "options": [
+        {
+          "label": "Tạo ứng dụng",
+          "career": "software"
+        },
+        {
+          "label": "Khám phá dữ liệu thông minh",
+          "career": "ai"
+        },
+        {
+          "label": "Bảo vệ tài khoản",
+          "career": "security"
+        },
+        {
+          "label": "Thiết kế giao diện",
+          "career": "design"
+        }
+      ]
+    },
+    {
+      "id": "cq8",
+      "question": "Em muốn thử vai trò nào trong câu lạc bộ Tin học?",
+      "options": [
+        {
+          "label": "Tạo ứng dụng",
+          "career": "software"
+        },
+        {
+          "label": "Khám phá dữ liệu thông minh",
+          "career": "ai"
+        },
+        {
+          "label": "Bảo vệ tài khoản",
+          "career": "security"
+        },
+        {
+          "label": "Thiết kế giao diện",
+          "career": "design"
+        }
+      ]
+    },
+    {
+      "id": "cq9",
+      "question": "Điều gì khiến em thấy hào hứng?",
+      "options": [
+        {
+          "label": "Tạo ứng dụng",
+          "career": "software"
+        },
+        {
+          "label": "Khám phá dữ liệu thông minh",
+          "career": "ai"
+        },
+        {
+          "label": "Bảo vệ tài khoản",
+          "career": "security"
+        },
+        {
+          "label": "Thiết kế giao diện",
+          "career": "design"
+        }
+      ]
+    },
+    {
+      "id": "cq10",
+      "question": "Em muốn sản phẩm của mình tạo ra tác động gì?",
+      "options": [
+        {
+          "label": "Tạo ứng dụng",
+          "career": "software"
+        },
+        {
+          "label": "Khám phá dữ liệu thông minh",
+          "career": "ai"
+        },
+        {
+          "label": "Bảo vệ tài khoản",
+          "career": "security"
+        },
+        {
+          "label": "Thiết kế giao diện",
+          "career": "design"
+        }
+      ]
+    }
+  ],
+  "careers": [
+    {
+      "key": "software",
+      "name": "Lập trình viên phần mềm",
+      "group": "Lập trình phần mềm",
+      "salary": "15-45 triệu/tháng",
+      "description": "Xây dựng website, ứng dụng và công cụ số giải quyết nhu cầu thực tế.",
+      "skills": [
+        "Python",
+        "HTML",
+        "Tư duy thuật toán",
+        "Làm việc nhóm"
+      ]
+    },
+    {
+      "key": "ai",
+      "name": "Kỹ sư trí tuệ nhân tạo",
+      "group": "Trí tuệ nhân tạo",
+      "salary": "25-70 triệu/tháng",
+      "description": "Huấn luyện mô hình để máy tính nhận biết, dự đoán và hỗ trợ con người.",
+      "skills": [
+        "Toán",
+        "Python",
+        "Dữ liệu",
+        "Kiên nhẫn thử nghiệm"
+      ]
+    },
+    {
+      "key": "security",
+      "name": "Chuyên viên an ninh mạng",
+      "group": "An ninh mạng",
+      "salary": "20-60 triệu/tháng",
+      "description": "Bảo vệ hệ thống, phát hiện rủi ro và hướng dẫn người dùng an toàn.",
+      "skills": [
+        "Mạng máy tính",
+        "Bảo mật",
+        "Quan sát",
+        "Đạo đức nghề nghiệp"
+      ]
+    },
+    {
+      "key": "design",
+      "name": "Nhà thiết kế UI/UX",
+      "group": "Dữ liệu & Thiết kế",
+      "salary": "15-50 triệu/tháng",
+      "description": "Thiết kế trải nghiệm sản phẩm số dễ dùng, đẹp và phù hợp người học.",
+      "skills": [
+        "Thẩm mỹ",
+        "Nghiên cứu người dùng",
+        "Prototype",
+        "Giao tiếp"
+      ]
+    }
+  ]
+}

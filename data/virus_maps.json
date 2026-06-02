@@ -1,0 +1,59 @@
+{
+  "tech_clues": [
+    {
+      "id": "tc001",
+      "trigger": "virus_found",
+      "content": "Trojan ẩn mình trong file tưởng như hợp lệ. Luôn tải phần mềm từ nguồn chính thức.",
+      "virus_type": "Trojan"
+    },
+    {
+      "id": "tc002",
+      "trigger": "virus_found",
+      "content": "Worm tự lan truyền qua mạng. Cập nhật hệ điều hành giúp vá lỗ hổng.",
+      "virus_type": "Worm"
+    },
+    {
+      "id": "tc003",
+      "trigger": "virus_found",
+      "content": "Ransomware mã hóa dữ liệu và đòi tiền chuộc. Sao lưu định kỳ là tuyến phòng thủ quan trọng.",
+      "virus_type": "Ransomware"
+    },
+    {
+      "id": "tc004",
+      "trigger": "virus_found",
+      "content": "Spyware theo dõi hoạt động người dùng. Tránh cài ứng dụng không rõ nguồn.",
+      "virus_type": "Spyware"
+    },
+    {
+      "id": "tc005",
+      "trigger": "virus_found",
+      "content": "Adware hiển thị quảng cáo liên tục và có thể kéo theo mã độc khác.",
+      "virus_type": "Adware"
+    },
+    {
+      "id": "tc006",
+      "trigger": "safe_area",
+      "content": "Antivirus có thể nhận diện mã độc bằng chữ ký, hành vi và môi trường cách ly."
+    },
+    {
+      "id": "tc007",
+      "trigger": "safe_area",
+      "content": "Firewall kiểm soát lưu lượng mạng vào ra theo quy tắc bảo mật."
+    },
+    {
+      "id": "tc008",
+      "trigger": "safe_area",
+      "content": "HTTPS mã hóa dữ liệu. Kiểm tra ổ khóa trước khi nhập mật khẩu."
+    },
+    {
+      "id": "tc009",
+      "trigger": "number_hint",
+      "content": "Con số trên ô cho biết số virus trong 8 ô xung quanh, giống Minesweeper."
+    },
+    {
+      "id": "tc010",
+      "trigger": "win",
+      "content": "Kỹ năng suy luận giúp chuyên gia an ninh mạng phân tích dấu hiệu bất thường."
+    }
+  ]
+}

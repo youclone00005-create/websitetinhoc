@@ -1,0 +1,69 @@
+{
+  "documents": [
+    {
+      "id": "d001",
+      "title": "Sách giáo khoa Tin học 6",
+      "type": "pdf",
+      "url": "https://hanhtrangso.nxbgd.vn",
+      "grades": [
+        "6"
+      ],
+      "description": "Tài liệu đọc thêm cho học sinh lớp 6.",
+      "uploaded_by": "t001",
+      "created_at": "2026-06-02"
+    },
+    {
+      "id": "d002",
+      "title": "Video an toàn Internet",
+      "type": "video",
+      "url": "https://www.youtube.com",
+      "grades": [
+        "6",
+        "7"
+      ],
+      "description": "Video gợi ý thảo luận về an toàn số.",
+      "uploaded_by": "t001",
+      "created_at": "2026-06-02"
+    },
+    {
+      "id": "d003",
+      "title": "Bộ đề ôn tập Tin học 7",
+      "type": "exam",
+      "url": "https://drive.google.com",
+      "grades": [
+        "7"
+      ],
+      "description": "Câu hỏi ôn tập cuối học kỳ.",
+      "uploaded_by": "t001",
+      "created_at": "2026-06-02"
+    },
+    {
+      "id": "d004",
+      "title": "Mẫu dự án HTML cá nhân",
+      "type": "drive",
+      "url": "https://drive.google.com",
+      "grades": [
+        "8",
+        "9"
+      ],
+      "description": "Tệp mẫu để luyện thiết kế trang web.",
+      "uploaded_by": "t001",
+      "created_at": "2026-06-02"
+    },
+    {
+      "id": "d005",
+      "title": "Từ khóa tìm kiếm hiệu quả",
+      "type": "pdf",
+      "url": "https://hanhtrangso.nxbgd.vn",
+      "grades": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "description": "Mẹo tìm kiếm thông tin học tập.",
+      "uploaded_by": "t001",
+      "created_at": "2026-06-02"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}{{ student.name }}{% endblock %}
+{% block content %}
+<section class="content-stack">
+  <div class="page-heading"><span class="eyebrow">Học sinh</span><h1>{{ student.name }}</h1><p>Lớp {{ student.class_name }} • {{ student.email }} • {{ student.points }} XP</p></div>
+  <div class="two-col"><article class="panel"><h2>Tiến độ bài học</h2><div class="big-progress"><b style="width: {{ completion }}%"></b></div><p>{{ completion }}% hoàn thành lớp {{ student.grade }}</p></article><article class="panel"><h2>Biểu đồ cá nhân</h2><canvas data-line data-values="{{ student.quiz_average }},{{ student.quiz_average + 1 }},{{ student.quiz_average + 2 }},{{ student.quiz_average + 3 }}"></canvas></article></div>
+  <div class="three-col"><section class="panel"><h2>Quiz</h2>{% for item in quiz_results %}<p>{{ item.lesson_id }} • {{ item.score }}/{{ item.total }}</p>{% else %}<p>Chưa làm quiz.</p>{% endfor %}</section><section class="panel"><h2>Lab</h2>{% for item in lab_submissions %}<p>{{ item.lab_type }} • {{ item.score if item.score is not none else "Chưa chấm" }} • {{ item.teacher_comment }}</p>{% else %}<p>Chưa nộp Lab.</p>{% endfor %}</section><section class="panel"><h2>Thi đấu</h2>{% for item in contest_submissions %}<p>{{ item.problem_id }} • {{ item.result }} • {{ item.points }}đ</p>{% else %}<p>Chưa nộp bài.</p>{% endfor %}</section></div>
+</section>
+{% endblock %}

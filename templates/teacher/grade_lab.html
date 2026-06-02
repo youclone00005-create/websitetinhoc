@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block title %}Chấm bài Lab{% endblock %}
+{% block content %}
+<section class="content-stack">
+  <div class="page-heading"><span class="eyebrow">Phòng Lab</span><h1>Chấm bài nộp</h1></div>
+  <div class="table-wrap panel"><table><tr><th>Học sinh</th><th>Loại</th><th>Nội dung</th><th>Điểm</th><th>Nhận xét</th><th></th></tr>{% for item in submissions %}<tr><td>{{ students.get(item.student_id, {}).get("name", item.student_id) }}</td><td>{{ lab_types.get(item.lab_type, item.lab_type) }}</td><td><pre>{{ item.code or item.html or item.project_url or item.answer }}</pre></td><td>{{ item.score if item.score is not none else "Chưa chấm" }}</td><td>{{ item.teacher_comment }}</td><td><form method="post"><input type="hidden" name="submission_id" value="{{ item.id }}"><input name="score" type="number" min="0" max="10" step="0.5" placeholder="0-10"><textarea name="teacher_comment" placeholder="Nhận xét"></textarea><button class="btn-primary small">Lưu</button></form></td></tr>{% endfor %}</table></div>
+</section>
+{% endblock %}

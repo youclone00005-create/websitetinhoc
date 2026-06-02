@@ -1,0 +1,844 @@
+{
+  "quizzes": [
+    {
+      "id": "q601",
+      "lesson_id": "l601",
+      "questions": [
+        {
+          "id": "q601_1",
+          "question": "Mục tiêu chính của bài 'Thông tin trong máy tính' là gì?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "B",
+          "explanation": "Bài học hướng tới hiểu khái niệm và biết áp dụng vào thực tế."
+        },
+        {
+          "id": "q601_2",
+          "question": "Khi học Tin học, thói quen nào là tốt?",
+          "options": [
+            "A. Chỉ ghi nhớ máy móc",
+            "B. Thực hành và kiểm tra kết quả",
+            "C. Bỏ qua lỗi",
+            "D. Chia sẻ mật khẩu"
+          ],
+          "answer": "B",
+          "explanation": "Thực hành giúp biến kiến thức thành kỹ năng thật."
+        },
+        {
+          "id": "q601_3",
+          "question": "Thông tin đáng tin cậy thường có đặc điểm nào?",
+          "options": [
+            "A. Không rõ nguồn",
+            "B. Có nguồn và ngày cập nhật",
+            "C. Viết toàn chữ hoa",
+            "D. Được gửi qua tin nhắn lạ"
+          ],
+          "answer": "B",
+          "explanation": "Nguồn và thời điểm cập nhật là dấu hiệu quan trọng để kiểm tra thông tin."
+        }
+      ]
+    },
+    {
+      "id": "q602",
+      "lesson_id": "l602",
+      "questions": [
+        {
+          "id": "q602_1",
+          "question": "Mục tiêu chính của bài 'Các bộ phận của máy tính' là gì?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "B",
+          "explanation": "Bài học hướng tới hiểu khái niệm và biết áp dụng vào thực tế."
+        },
+        {
+          "id": "q602_2",
+          "question": "Khi học Tin học, thói quen nào là tốt?",
+          "options": [
+            "A. Chỉ ghi nhớ máy móc",
+            "B. Thực hành và kiểm tra kết quả",
+            "C. Bỏ qua lỗi",
+            "D. Chia sẻ mật khẩu"
+          ],
+          "answer": "B",
+          "explanation": "Thực hành giúp biến kiến thức thành kỹ năng thật."
+        },
+        {
+          "id": "q602_3",
+          "question": "Thông tin đáng tin cậy thường có đặc điểm nào?",
+          "options": [
+            "A. Không rõ nguồn",
+            "B. Có nguồn và ngày cập nhật",
+            "C. Viết toàn chữ hoa",
+            "D. Được gửi qua tin nhắn lạ"
+          ],
+          "answer": "B",
+          "explanation": "Nguồn và thời điểm cập nhật là dấu hiệu quan trọng để kiểm tra thông tin."
+        }
+      ]
+    },
+    {
+      "id": "q603",
+      "lesson_id": "l603",
+      "questions": [
+        {
+          "id": "q603_1",
+          "question": "Mục tiêu chính của bài 'Tìm kiếm thông tin an toàn' là gì?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "B",
+          "explanation": "Bài học hướng tới hiểu khái niệm và biết áp dụng vào thực tế."
+        },
+        {
+          "id": "q603_2",
+          "question": "Khi học Tin học, thói quen nào là tốt?",
+          "options": [
+            "A. Chỉ ghi nhớ máy móc",
+            "B. Thực hành và kiểm tra kết quả",
+            "C. Bỏ qua lỗi",
+            "D. Chia sẻ mật khẩu"
+          ],
+          "answer": "B",
+          "explanation": "Thực hành giúp biến kiến thức thành kỹ năng thật."
+        },
+        {
+          "id": "q603_3",
+          "question": "Thông tin đáng tin cậy thường có đặc điểm nào?",
+          "options": [
+            "A. Không rõ nguồn",
+            "B. Có nguồn và ngày cập nhật",
+            "C. Viết toàn chữ hoa",
+            "D. Được gửi qua tin nhắn lạ"
+          ],
+          "answer": "B",
+          "explanation": "Nguồn và thời điểm cập nhật là dấu hiệu quan trọng để kiểm tra thông tin."
+        }
+      ]
+    },
+    {
+      "id": "q604",
+      "lesson_id": "l604",
+      "questions": [
+        {
+          "id": "q604_1",
+          "question": "Mục tiêu chính của bài 'Mô tả thuật toán bằng lời' là gì?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "B",
+          "explanation": "Bài học hướng tới hiểu khái niệm và biết áp dụng vào thực tế."
+        },
+        {
+          "id": "q604_2",
+          "question": "Khi học Tin học, thói quen nào là tốt?",
+          "options": [
+            "A. Chỉ ghi nhớ máy móc",
+            "B. Thực hành và kiểm tra kết quả",
+            "C. Bỏ qua lỗi",
+            "D. Chia sẻ mật khẩu"
+          ],
+          "answer": "B",
+          "explanation": "Thực hành giúp biến kiến thức thành kỹ năng thật."
+        },
+        {
+          "id": "q604_3",
+          "question": "Thông tin đáng tin cậy thường có đặc điểm nào?",
+          "options": [
+            "A. Không rõ nguồn",
+            "B. Có nguồn và ngày cập nhật",
+            "C. Viết toàn chữ hoa",
+            "D. Được gửi qua tin nhắn lạ"
+          ],
+          "answer": "B",
+          "explanation": "Nguồn và thời điểm cập nhật là dấu hiệu quan trọng để kiểm tra thông tin."
+        }
+      ]
+    },
+    {
+      "id": "q605",
+      "lesson_id": "l605",
+      "questions": [
+        {
+          "id": "q605_1",
+          "question": "Mục tiêu chính của bài 'Soạn thảo văn bản đầu tiên' là gì?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "B",
+          "explanation": "Bài học hướng tới hiểu khái niệm và biết áp dụng vào thực tế."
+        },
+        {
+          "id": "q605_2",
+          "question": "Khi học Tin học, thói quen nào là tốt?",
+          "options": [
+            "A. Chỉ ghi nhớ máy móc",
+            "B. Thực hành và kiểm tra kết quả",
+            "C. Bỏ qua lỗi",
+            "D. Chia sẻ mật khẩu"
+          ],
+          "answer": "B",
+          "explanation": "Thực hành giúp biến kiến thức thành kỹ năng thật."
+        },
+        {
+          "id": "q605_3",
+          "question": "Thông tin đáng tin cậy thường có đặc điểm nào?",
+          "options": [
+            "A. Không rõ nguồn",
+            "B. Có nguồn và ngày cập nhật",
+            "C. Viết toàn chữ hoa",
+            "D. Được gửi qua tin nhắn lạ"
+          ],
+          "answer": "B",
+          "explanation": "Nguồn và thời điểm cập nhật là dấu hiệu quan trọng để kiểm tra thông tin."
+        }
+      ]
+    },
+    {
+      "id": "q701",
+      "lesson_id": "l701",
+      "questions": [
+        {
+          "id": "q701_1",
+          "question": "Mục tiêu chính của bài 'Văn hóa giao tiếp số' là gì?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "B",
+          "explanation": "Bài học hướng tới hiểu khái niệm và biết áp dụng vào thực tế."
+        },
+        {
+          "id": "q701_2",
+          "question": "Khi học Tin học, thói quen nào là tốt?",
+          "options": [
+            "A. Chỉ ghi nhớ máy móc",
+            "B. Thực hành và kiểm tra kết quả",
+            "C. Bỏ qua lỗi",
+            "D. Chia sẻ mật khẩu"
+          ],
+          "answer": "B",
+          "explanation": "Thực hành giúp biến kiến thức thành kỹ năng thật."
+        },
+        {
+          "id": "q701_3",
+          "question": "Thông tin đáng tin cậy thường có đặc điểm nào?",
+          "options": [
+            "A. Không rõ nguồn",
+            "B. Có nguồn và ngày cập nhật",
+            "C. Viết toàn chữ hoa",
+            "D. Được gửi qua tin nhắn lạ"
+          ],
+          "answer": "B",
+          "explanation": "Nguồn và thời điểm cập nhật là dấu hiệu quan trọng để kiểm tra thông tin."
+        }
+      ]
+    },
+    {
+      "id": "q702",
+      "lesson_id": "l702",
+      "questions": [
+        {
+          "id": "q702_1",
+          "question": "Mục tiêu chính của bài 'Làm quen với ô tính và công thức' là gì?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "B",
+          "explanation": "Bài học hướng tới hiểu khái niệm và biết áp dụng vào thực tế."
+        },
+        {
+          "id": "q702_2",
+          "question": "Khi học Tin học, thói quen nào là tốt?",
+          "options": [
+            "A. Chỉ ghi nhớ máy móc",
+            "B. Thực hành và kiểm tra kết quả",
+            "C. Bỏ qua lỗi",
+            "D. Chia sẻ mật khẩu"
+          ],
+          "answer": "B",
+          "explanation": "Thực hành giúp biến kiến thức thành kỹ năng thật."
+        },
+        {
+          "id": "q702_3",
+          "question": "Thông tin đáng tin cậy thường có đặc điểm nào?",
+          "options": [
+            "A. Không rõ nguồn",
+            "B. Có nguồn và ngày cập nhật",
+            "C. Viết toàn chữ hoa",
+            "D. Được gửi qua tin nhắn lạ"
+          ],
+          "answer": "B",
+          "explanation": "Nguồn và thời điểm cập nhật là dấu hiệu quan trọng để kiểm tra thông tin."
+        }
+      ]
+    },
+    {
+      "id": "q703",
+      "lesson_id": "l703",
+      "questions": [
+        {
+          "id": "q703_1",
+          "question": "Mục tiêu chính của bài 'Thiết kế slide rõ ràng' là gì?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "B",
+          "explanation": "Bài học hướng tới hiểu khái niệm và biết áp dụng vào thực tế."
+        },
+        {
+          "id": "q703_2",
+          "question": "Khi học Tin học, thói quen nào là tốt?",
+          "options": [
+            "A. Chỉ ghi nhớ máy móc",
+            "B. Thực hành và kiểm tra kết quả",
+            "C. Bỏ qua lỗi",
+            "D. Chia sẻ mật khẩu"
+          ],
+          "answer": "B",
+          "explanation": "Thực hành giúp biến kiến thức thành kỹ năng thật."
+        },
+        {
+          "id": "q703_3",
+          "question": "Thông tin đáng tin cậy thường có đặc điểm nào?",
+          "options": [
+            "A. Không rõ nguồn",
+            "B. Có nguồn và ngày cập nhật",
+            "C. Viết toàn chữ hoa",
+            "D. Được gửi qua tin nhắn lạ"
+          ],
+          "answer": "B",
+          "explanation": "Nguồn và thời điểm cập nhật là dấu hiệu quan trọng để kiểm tra thông tin."
+        }
+      ]
+    },
+    {
+      "id": "q704",
+      "lesson_id": "l704",
+      "questions": [
+        {
+          "id": "q704_1",
+          "question": "Mục tiêu chính của bài 'Rẽ nhánh trong thuật toán' là gì?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "B",
+          "explanation": "Bài học hướng tới hiểu khái niệm và biết áp dụng vào thực tế."
+        },
+        {
+          "id": "q704_2",
+          "question": "Khi học Tin học, thói quen nào là tốt?",
+          "options": [
+            "A. Chỉ ghi nhớ máy móc",
+            "B. Thực hành và kiểm tra kết quả",
+            "C. Bỏ qua lỗi",
+            "D. Chia sẻ mật khẩu"
+          ],
+          "answer": "B",
+          "explanation": "Thực hành giúp biến kiến thức thành kỹ năng thật."
+        },
+        {
+          "id": "q704_3",
+          "question": "Thông tin đáng tin cậy thường có đặc điểm nào?",
+          "options": [
+            "A. Không rõ nguồn",
+            "B. Có nguồn và ngày cập nhật",
+            "C. Viết toàn chữ hoa",
+            "D. Được gửi qua tin nhắn lạ"
+          ],
+          "answer": "B",
+          "explanation": "Nguồn và thời điểm cập nhật là dấu hiệu quan trọng để kiểm tra thông tin."
+        }
+      ]
+    },
+    {
+      "id": "q705",
+      "lesson_id": "l705",
+      "questions": [
+        {
+          "id": "q705_1",
+          "question": "Mục tiêu chính của bài 'Bảo vệ tài khoản cá nhân' là gì?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "B",
+          "explanation": "Bài học hướng tới hiểu khái niệm và biết áp dụng vào thực tế."
+        },
+        {
+          "id": "q705_2",
+          "question": "Khi học Tin học, thói quen nào là tốt?",
+          "options": [
+            "A. Chỉ ghi nhớ máy móc",
+            "B. Thực hành và kiểm tra kết quả",
+            "C. Bỏ qua lỗi",
+            "D. Chia sẻ mật khẩu"
+          ],
+          "answer": "B",
+          "explanation": "Thực hành giúp biến kiến thức thành kỹ năng thật."
+        },
+        {
+          "id": "q705_3",
+          "question": "Thông tin đáng tin cậy thường có đặc điểm nào?",
+          "options": [
+            "A. Không rõ nguồn",
+            "B. Có nguồn và ngày cập nhật",
+            "C. Viết toàn chữ hoa",
+            "D. Được gửi qua tin nhắn lạ"
+          ],
+          "answer": "B",
+          "explanation": "Nguồn và thời điểm cập nhật là dấu hiệu quan trọng để kiểm tra thông tin."
+        }
+      ]
+    },
+    {
+      "id": "q801",
+      "lesson_id": "l801",
+      "questions": [
+        {
+          "id": "q801_1",
+          "question": "Mục tiêu chính của bài 'Biểu diễn dữ liệu bằng bảng' là gì?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "B",
+          "explanation": "Bài học hướng tới hiểu khái niệm và biết áp dụng vào thực tế."
+        },
+        {
+          "id": "q801_2",
+          "question": "Khi học Tin học, thói quen nào là tốt?",
+          "options": [
+            "A. Chỉ ghi nhớ máy móc",
+            "B. Thực hành và kiểm tra kết quả",
+            "C. Bỏ qua lỗi",
+            "D. Chia sẻ mật khẩu"
+          ],
+          "answer": "B",
+          "explanation": "Thực hành giúp biến kiến thức thành kỹ năng thật."
+        },
+        {
+          "id": "q801_3",
+          "question": "Thông tin đáng tin cậy thường có đặc điểm nào?",
+          "options": [
+            "A. Không rõ nguồn",
+            "B. Có nguồn và ngày cập nhật",
+            "C. Viết toàn chữ hoa",
+            "D. Được gửi qua tin nhắn lạ"
+          ],
+          "answer": "B",
+          "explanation": "Nguồn và thời điểm cập nhật là dấu hiệu quan trọng để kiểm tra thông tin."
+        }
+      ]
+    },
+    {
+      "id": "q802",
+      "lesson_id": "l802",
+      "questions": [
+        {
+          "id": "q802_1",
+          "question": "Mục tiêu chính của bài 'Biến và kiểu dữ liệu trong Python' là gì?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "B",
+          "explanation": "Bài học hướng tới hiểu khái niệm và biết áp dụng vào thực tế."
+        },
+        {
+          "id": "q802_2",
+          "question": "Khi học Tin học, thói quen nào là tốt?",
+          "options": [
+            "A. Chỉ ghi nhớ máy móc",
+            "B. Thực hành và kiểm tra kết quả",
+            "C. Bỏ qua lỗi",
+            "D. Chia sẻ mật khẩu"
+          ],
+          "answer": "B",
+          "explanation": "Thực hành giúp biến kiến thức thành kỹ năng thật."
+        },
+        {
+          "id": "q802_3",
+          "question": "Thông tin đáng tin cậy thường có đặc điểm nào?",
+          "options": [
+            "A. Không rõ nguồn",
+            "B. Có nguồn và ngày cập nhật",
+            "C. Viết toàn chữ hoa",
+            "D. Được gửi qua tin nhắn lạ"
+          ],
+          "answer": "B",
+          "explanation": "Nguồn và thời điểm cập nhật là dấu hiệu quan trọng để kiểm tra thông tin."
+        }
+      ]
+    },
+    {
+      "id": "q803",
+      "lesson_id": "l803",
+      "questions": [
+        {
+          "id": "q803_1",
+          "question": "Mục tiêu chính của bài 'Vòng lặp for cơ bản' là gì?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "B",
+          "explanation": "Bài học hướng tới hiểu khái niệm và biết áp dụng vào thực tế."
+        },
+        {
+          "id": "q803_2",
+          "question": "Khi học Tin học, thói quen nào là tốt?",
+          "options": [
+            "A. Chỉ ghi nhớ máy móc",
+            "B. Thực hành và kiểm tra kết quả",
+            "C. Bỏ qua lỗi",
+            "D. Chia sẻ mật khẩu"
+          ],
+          "answer": "B",
+          "explanation": "Thực hành giúp biến kiến thức thành kỹ năng thật."
+        },
+        {
+          "id": "q803_3",
+          "question": "Thông tin đáng tin cậy thường có đặc điểm nào?",
+          "options": [
+            "A. Không rõ nguồn",
+            "B. Có nguồn và ngày cập nhật",
+            "C. Viết toàn chữ hoa",
+            "D. Được gửi qua tin nhắn lạ"
+          ],
+          "answer": "B",
+          "explanation": "Nguồn và thời điểm cập nhật là dấu hiệu quan trọng để kiểm tra thông tin."
+        }
+      ]
+    },
+    {
+      "id": "q804",
+      "lesson_id": "l804",
+      "questions": [
+        {
+          "id": "q804_1",
+          "question": "Mục tiêu chính của bài 'Thiết kế poster số' là gì?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "B",
+          "explanation": "Bài học hướng tới hiểu khái niệm và biết áp dụng vào thực tế."
+        },
+        {
+          "id": "q804_2",
+          "question": "Khi học Tin học, thói quen nào là tốt?",
+          "options": [
+            "A. Chỉ ghi nhớ máy móc",
+            "B. Thực hành và kiểm tra kết quả",
+            "C. Bỏ qua lỗi",
+            "D. Chia sẻ mật khẩu"
+          ],
+          "answer": "B",
+          "explanation": "Thực hành giúp biến kiến thức thành kỹ năng thật."
+        },
+        {
+          "id": "q804_3",
+          "question": "Thông tin đáng tin cậy thường có đặc điểm nào?",
+          "options": [
+            "A. Không rõ nguồn",
+            "B. Có nguồn và ngày cập nhật",
+            "C. Viết toàn chữ hoa",
+            "D. Được gửi qua tin nhắn lạ"
+          ],
+          "answer": "B",
+          "explanation": "Nguồn và thời điểm cập nhật là dấu hiệu quan trọng để kiểm tra thông tin."
+        }
+      ]
+    },
+    {
+      "id": "q805",
+      "lesson_id": "l805",
+      "questions": [
+        {
+          "id": "q805_1",
+          "question": "Mục tiêu chính của bài 'Bản quyền nội dung số' là gì?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "B",
+          "explanation": "Bài học hướng tới hiểu khái niệm và biết áp dụng vào thực tế."
+        },
+        {
+          "id": "q805_2",
+          "question": "Khi học Tin học, thói quen nào là tốt?",
+          "options": [
+            "A. Chỉ ghi nhớ máy móc",
+            "B. Thực hành và kiểm tra kết quả",
+            "C. Bỏ qua lỗi",
+            "D. Chia sẻ mật khẩu"
+          ],
+          "answer": "B",
+          "explanation": "Thực hành giúp biến kiến thức thành kỹ năng thật."
+        },
+        {
+          "id": "q805_3",
+          "question": "Thông tin đáng tin cậy thường có đặc điểm nào?",
+          "options": [
+            "A. Không rõ nguồn",
+            "B. Có nguồn và ngày cập nhật",
+            "C. Viết toàn chữ hoa",
+            "D. Được gửi qua tin nhắn lạ"
+          ],
+          "answer": "B",
+          "explanation": "Nguồn và thời điểm cập nhật là dấu hiệu quan trọng để kiểm tra thông tin."
+        }
+      ]
+    },
+    {
+      "id": "q901",
+      "lesson_id": "l901",
+      "questions": [
+        {
+          "id": "q901_1",
+          "question": "Mục tiêu chính của bài 'Cấu trúc trang HTML' là gì?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "B",
+          "explanation": "Bài học hướng tới hiểu khái niệm và biết áp dụng vào thực tế."
+        },
+        {
+          "id": "q901_2",
+          "question": "Khi học Tin học, thói quen nào là tốt?",
+          "options": [
+            "A. Chỉ ghi nhớ máy móc",
+            "B. Thực hành và kiểm tra kết quả",
+            "C. Bỏ qua lỗi",
+            "D. Chia sẻ mật khẩu"
+          ],
+          "answer": "B",
+          "explanation": "Thực hành giúp biến kiến thức thành kỹ năng thật."
+        },
+        {
+          "id": "q901_3",
+          "question": "Thông tin đáng tin cậy thường có đặc điểm nào?",
+          "options": [
+            "A. Không rõ nguồn",
+            "B. Có nguồn và ngày cập nhật",
+            "C. Viết toàn chữ hoa",
+            "D. Được gửi qua tin nhắn lạ"
+          ],
+          "answer": "B",
+          "explanation": "Nguồn và thời điểm cập nhật là dấu hiệu quan trọng để kiểm tra thông tin."
+        }
+      ]
+    },
+    {
+      "id": "q902",
+      "lesson_id": "l902",
+      "questions": [
+        {
+          "id": "q902_1",
+          "question": "Mục tiêu chính của bài 'Trang trí bằng CSS' là gì?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "B",
+          "explanation": "Bài học hướng tới hiểu khái niệm và biết áp dụng vào thực tế."
+        },
+        {
+          "id": "q902_2",
+          "question": "Khi học Tin học, thói quen nào là tốt?",
+          "options": [
+            "A. Chỉ ghi nhớ máy móc",
+            "B. Thực hành và kiểm tra kết quả",
+            "C. Bỏ qua lỗi",
+            "D. Chia sẻ mật khẩu"
+          ],
+          "answer": "B",
+          "explanation": "Thực hành giúp biến kiến thức thành kỹ năng thật."
+        },
+        {
+          "id": "q902_3",
+          "question": "Thông tin đáng tin cậy thường có đặc điểm nào?",
+          "options": [
+            "A. Không rõ nguồn",
+            "B. Có nguồn và ngày cập nhật",
+            "C. Viết toàn chữ hoa",
+            "D. Được gửi qua tin nhắn lạ"
+          ],
+          "answer": "B",
+          "explanation": "Nguồn và thời điểm cập nhật là dấu hiệu quan trọng để kiểm tra thông tin."
+        }
+      ]
+    },
+    {
+      "id": "q903",
+      "lesson_id": "l903",
+      "questions": [
+        {
+          "id": "q903_1",
+          "question": "Mục tiêu chính của bài 'Khái niệm bảng và bản ghi' là gì?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "B",
+          "explanation": "Bài học hướng tới hiểu khái niệm và biết áp dụng vào thực tế."
+        },
+        {
+          "id": "q903_2",
+          "question": "Khi học Tin học, thói quen nào là tốt?",
+          "options": [
+            "A. Chỉ ghi nhớ máy móc",
+            "B. Thực hành và kiểm tra kết quả",
+            "C. Bỏ qua lỗi",
+            "D. Chia sẻ mật khẩu"
+          ],
+          "answer": "B",
+          "explanation": "Thực hành giúp biến kiến thức thành kỹ năng thật."
+        },
+        {
+          "id": "q903_3",
+          "question": "Thông tin đáng tin cậy thường có đặc điểm nào?",
+          "options": [
+            "A. Không rõ nguồn",
+            "B. Có nguồn và ngày cập nhật",
+            "C. Viết toàn chữ hoa",
+            "D. Được gửi qua tin nhắn lạ"
+          ],
+          "answer": "B",
+          "explanation": "Nguồn và thời điểm cập nhật là dấu hiệu quan trọng để kiểm tra thông tin."
+        }
+      ]
+    },
+    {
+      "id": "q904",
+      "lesson_id": "l904",
+      "questions": [
+        {
+          "id": "q904_1",
+          "question": "Mục tiêu chính của bài 'Hàm trong Python' là gì?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "B",
+          "explanation": "Bài học hướng tới hiểu khái niệm và biết áp dụng vào thực tế."
+        },
+        {
+          "id": "q904_2",
+          "question": "Khi học Tin học, thói quen nào là tốt?",
+          "options": [
+            "A. Chỉ ghi nhớ máy móc",
+            "B. Thực hành và kiểm tra kết quả",
+            "C. Bỏ qua lỗi",
+            "D. Chia sẻ mật khẩu"
+          ],
+          "answer": "B",
+          "explanation": "Thực hành giúp biến kiến thức thành kỹ năng thật."
+        },
+        {
+          "id": "q904_3",
+          "question": "Thông tin đáng tin cậy thường có đặc điểm nào?",
+          "options": [
+            "A. Không rõ nguồn",
+            "B. Có nguồn và ngày cập nhật",
+            "C. Viết toàn chữ hoa",
+            "D. Được gửi qua tin nhắn lạ"
+          ],
+          "answer": "B",
+          "explanation": "Nguồn và thời điểm cập nhật là dấu hiệu quan trọng để kiểm tra thông tin."
+        }
+      ]
+    },
+    {
+      "id": "q905",
+      "lesson_id": "l905",
+      "questions": [
+        {
+          "id": "q905_1",
+          "question": "Mục tiêu chính của bài 'Bản đồ nghề công nghệ thông tin' là gì?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "B",
+          "explanation": "Bài học hướng tới hiểu khái niệm và biết áp dụng vào thực tế."
+        },
+        {
+          "id": "q905_2",
+          "question": "Khi học Tin học, thói quen nào là tốt?",
+          "options": [
+            "A. Chỉ ghi nhớ máy móc",
+            "B. Thực hành và kiểm tra kết quả",
+            "C. Bỏ qua lỗi",
+            "D. Chia sẻ mật khẩu"
+          ],
+          "answer": "B",
+          "explanation": "Thực hành giúp biến kiến thức thành kỹ năng thật."
+        },
+        {
+          "id": "q905_3",
+          "question": "Thông tin đáng tin cậy thường có đặc điểm nào?",
+          "options": [
+            "A. Không rõ nguồn",
+            "B. Có nguồn và ngày cập nhật",
+            "C. Viết toàn chữ hoa",
+            "D. Được gửi qua tin nhắn lạ"
+          ],
+          "answer": "B",
+          "explanation": "Nguồn và thời điểm cập nhật là dấu hiệu quan trọng để kiểm tra thông tin."
+        }
+      ]
+    }
+  ]
+}

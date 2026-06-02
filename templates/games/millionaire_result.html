@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Kết quả Triệu phú{% endblock %}
+{% block content %}
+<section class="quiz-shell">
+  <article class="panel result-card game-result {{ 'win' if result.won else 'lose' }}">
+    <h1>{{ "TOÀN THẮNG!" if result.won else "Kết thúc lượt chơi" }}</h1>
+    <p class="big-number">{{ "{:,}".format(result.score) }}</p>
+    <p>Đã đi tới câu {{ result.q_reached }} • Cấp độ {{ result.grade }}</p>
+    <div class="hero-actions">
+      <a class="btn-primary" href="{{ url_for('game.millionaire_intro') }}">🔄 Chơi lại</a>
+      <a class="btn-ghost" href="{{ url_for('game.hub') }}">🏠 Về Hub</a>
+    </div>
+  </article>
+  <section class="panel"><h2>Top 5 Triệu phú</h2>{% for row in leaderboard %}<p class="rank-row"><b>{{ loop.index }}</b>{{ row.user_name }}<span>{{ "{:,}".format(row.score) }}</span></p>{% endfor %}</section>
+</section>
+{% endblock %}

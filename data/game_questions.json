@@ -1,0 +1,904 @@
+{
+  "millionaire": [
+    {
+      "id": "mq601",
+      "grade": "6",
+      "difficulty": "easy",
+      "question": "CPU là viết tắt của cụm từ nào?",
+      "options": [
+        "Central Processing Unit",
+        "Computer Power Unit",
+        "Control Panel Unit",
+        "Core Processor Unit"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Central Processing Unit. Chủ đề liên quan: Máy tính.",
+      "topic": "Máy tính"
+    },
+    {
+      "id": "mq602",
+      "grade": "6",
+      "difficulty": "easy",
+      "question": "Đơn vị lưu trữ nhỏ nhất là gì?",
+      "options": [
+        "Byte",
+        "Kilobyte",
+        "Bit",
+        "Megabyte"
+      ],
+      "correct_index": 2,
+      "explanation": "Đáp án đúng là Bit. Chủ đề liên quan: Dữ liệu.",
+      "topic": "Dữ liệu"
+    },
+    {
+      "id": "mq603",
+      "grade": "6",
+      "difficulty": "easy",
+      "question": "Thiết bị nào dùng để nhập văn bản?",
+      "options": [
+        "Màn hình",
+        "Bàn phím",
+        "Máy in",
+        "Loa"
+      ],
+      "correct_index": 1,
+      "explanation": "Đáp án đúng là Bàn phím. Chủ đề liên quan: Phần cứng.",
+      "topic": "Phần cứng"
+    },
+    {
+      "id": "mq604",
+      "grade": "6",
+      "difficulty": "easy",
+      "question": "Phần mềm nào dùng để duyệt web?",
+      "options": [
+        "Paint",
+        "Chrome",
+        "Calculator",
+        "Notepad"
+      ],
+      "correct_index": 1,
+      "explanation": "Đáp án đúng là Chrome. Chủ đề liên quan: Internet.",
+      "topic": "Internet"
+    },
+    {
+      "id": "mq605",
+      "grade": "6",
+      "difficulty": "easy",
+      "question": "Tệp thường được lưu trong đâu để dễ quản lý?",
+      "options": [
+        "Thư mục",
+        "RAM",
+        "CPU",
+        "Chuột"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Thư mục. Chủ đề liên quan: Tệp và thư mục.",
+      "topic": "Tệp và thư mục"
+    },
+    {
+      "id": "mq606",
+      "grade": "6",
+      "difficulty": "medium",
+      "question": "8 bit bằng bao nhiêu byte?",
+      "options": [
+        "1 byte",
+        "2 byte",
+        "4 byte",
+        "8 byte"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là 1 byte. Chủ đề liên quan: Dữ liệu.",
+      "topic": "Dữ liệu"
+    },
+    {
+      "id": "mq607",
+      "grade": "6",
+      "difficulty": "medium",
+      "question": "Mật khẩu mạnh nên có đặc điểm nào?",
+      "options": [
+        "Ngắn dễ nhớ",
+        "Có chữ, số và ký tự đặc biệt",
+        "Là ngày sinh",
+        "Giống tên đăng nhập"
+      ],
+      "correct_index": 1,
+      "explanation": "Đáp án đúng là Có chữ, số và ký tự đặc biệt. Chủ đề liên quan: An toàn số.",
+      "topic": "An toàn số"
+    },
+    {
+      "id": "mq608",
+      "grade": "6",
+      "difficulty": "medium",
+      "question": "Để sao chép tệp, phím tắt thường dùng là gì?",
+      "options": [
+        "Ctrl + X",
+        "Ctrl + C",
+        "Ctrl + V",
+        "Ctrl + Z"
+      ],
+      "correct_index": 1,
+      "explanation": "Đáp án đúng là Ctrl + C. Chủ đề liên quan: Thư mục và tệp.",
+      "topic": "Thư mục và tệp"
+    },
+    {
+      "id": "mq609",
+      "grade": "6",
+      "difficulty": "medium",
+      "question": "Thông tin trên Internet cần được làm gì trước khi tin?",
+      "options": [
+        "Chia sẻ ngay",
+        "Kiểm tra nguồn",
+        "Bỏ qua tác giả",
+        "Tin nếu có nhiều màu"
+      ],
+      "correct_index": 1,
+      "explanation": "Đáp án đúng là Kiểm tra nguồn. Chủ đề liên quan: Internet.",
+      "topic": "Internet"
+    },
+    {
+      "id": "mq610",
+      "grade": "6",
+      "difficulty": "medium",
+      "question": "Biểu tượng thùng rác trong hệ điều hành dùng để làm gì?",
+      "options": [
+        "Lưu mật khẩu",
+        "Chứa tệp đã xóa tạm",
+        "Tăng tốc mạng",
+        "In tài liệu"
+      ],
+      "correct_index": 1,
+      "explanation": "Đáp án đúng là Chứa tệp đã xóa tạm. Chủ đề liên quan: Hệ điều hành.",
+      "topic": "Hệ điều hành"
+    },
+    {
+      "id": "mq611",
+      "grade": "6",
+      "difficulty": "medium",
+      "question": "Dữ liệu dạng nhị phân chỉ gồm các ký hiệu nào?",
+      "options": [
+        "0 và 1",
+        "A và B",
+        "X và Y",
+        "1 và 2"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là 0 và 1. Chủ đề liên quan: Dữ liệu.",
+      "topic": "Dữ liệu"
+    },
+    {
+      "id": "mq612",
+      "grade": "6",
+      "difficulty": "hard",
+      "question": "RAM có đặc điểm nào?",
+      "options": [
+        "Lưu lâu dài khi tắt máy",
+        "Bộ nhớ tạm khi máy hoạt động",
+        "Thiết bị xuất hình ảnh",
+        "Phần mềm diệt virus"
+      ],
+      "correct_index": 1,
+      "explanation": "Đáp án đúng là Bộ nhớ tạm khi máy hoạt động. Chủ đề liên quan: Máy tính.",
+      "topic": "Máy tính"
+    },
+    {
+      "id": "mq613",
+      "grade": "6",
+      "difficulty": "hard",
+      "question": "Từ khóa tìm kiếm tốt thường như thế nào?",
+      "options": [
+        "Rất dài và mơ hồ",
+        "Ngắn, đúng trọng tâm",
+        "Không dấu câu",
+        "Toàn chữ in hoa"
+      ],
+      "correct_index": 1,
+      "explanation": "Đáp án đúng là Ngắn, đúng trọng tâm. Chủ đề liên quan: Internet.",
+      "topic": "Internet"
+    },
+    {
+      "id": "mq614",
+      "grade": "6",
+      "difficulty": "hard",
+      "question": "Thiết bị xuất dữ liệu hình ảnh là gì?",
+      "options": [
+        "Bàn phím",
+        "Màn hình",
+        "Chuột",
+        "Micro"
+      ],
+      "correct_index": 1,
+      "explanation": "Đáp án đúng là Màn hình. Chủ đề liên quan: Phần cứng.",
+      "topic": "Phần cứng"
+    },
+    {
+      "id": "mq615",
+      "grade": "6",
+      "difficulty": "hard",
+      "question": "Khi gặp link lạ yêu cầu mật khẩu, em nên làm gì?",
+      "options": [
+        "Nhập ngay",
+        "Gửi cho bạn bè",
+        "Kiểm tra và hỏi người lớn",
+        "Tải file đính kèm"
+      ],
+      "correct_index": 2,
+      "explanation": "Đáp án đúng là Kiểm tra và hỏi người lớn. Chủ đề liên quan: An toàn số.",
+      "topic": "An toàn số"
+    },
+    {
+      "id": "mq701",
+      "grade": "7",
+      "difficulty": "easy",
+      "question": "Công thức trong bảng tính thường bắt đầu bằng ký tự nào?",
+      "options": [
+        "@",
+        "=",
+        "#",
+        "&"
+      ],
+      "correct_index": 1,
+      "explanation": "Đáp án đúng là =. Chủ đề liên quan: Bảng tính.",
+      "topic": "Bảng tính"
+    },
+    {
+      "id": "mq702",
+      "grade": "7",
+      "difficulty": "easy",
+      "question": "Ô tính là giao điểm của gì?",
+      "options": [
+        "Hàng và cột",
+        "Slide và ảnh",
+        "Tệp và thư mục",
+        "Chuột và bàn phím"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Hàng và cột. Chủ đề liên quan: Bảng tính.",
+      "topic": "Bảng tính"
+    },
+    {
+      "id": "mq703",
+      "grade": "7",
+      "difficulty": "easy",
+      "question": "Hàm SUM trong bảng tính dùng để làm gì?",
+      "options": [
+        "Tính tổng",
+        "Tính trung bình",
+        "Đếm chữ",
+        "Sắp xếp"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Tính tổng. Chủ đề liên quan: Bảng tính.",
+      "topic": "Bảng tính"
+    },
+    {
+      "id": "mq704",
+      "grade": "7",
+      "difficulty": "easy",
+      "question": "Trang trình chiếu nên có văn bản như thế nào?",
+      "options": [
+        "Rất nhiều chữ",
+        "Ngắn gọn, rõ ý",
+        "Chỉ dùng màu đỏ",
+        "Không cần tiêu đề"
+      ],
+      "correct_index": 1,
+      "explanation": "Đáp án đúng là Ngắn gọn, rõ ý. Chủ đề liên quan: Trình chiếu.",
+      "topic": "Trình chiếu"
+    },
+    {
+      "id": "mq705",
+      "grade": "7",
+      "difficulty": "easy",
+      "question": "Mạng xã hội an toàn cần tránh điều gì?",
+      "options": [
+        "Tôn trọng người khác",
+        "Chia sẻ mật khẩu",
+        "Kiểm tra quyền riêng tư",
+        "Báo cáo nội dung xấu"
+      ],
+      "correct_index": 1,
+      "explanation": "Đáp án đúng là Chia sẻ mật khẩu. Chủ đề liên quan: Mạng xã hội.",
+      "topic": "Mạng xã hội"
+    },
+    {
+      "id": "mq706",
+      "grade": "7",
+      "difficulty": "medium",
+      "question": "Địa chỉ email hợp lệ thường chứa ký tự nào?",
+      "options": [
+        "#",
+        "@",
+        "$",
+        "%"
+      ],
+      "correct_index": 1,
+      "explanation": "Đáp án đúng là @. Chủ đề liên quan: Internet.",
+      "topic": "Internet"
+    },
+    {
+      "id": "mq707",
+      "grade": "7",
+      "difficulty": "medium",
+      "question": "Phishing là hình thức gì?",
+      "options": [
+        "Lừa đảo lấy thông tin",
+        "Tăng tốc máy",
+        "Sao lưu dữ liệu",
+        "Vẽ hình"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Lừa đảo lấy thông tin. Chủ đề liên quan: An toàn số.",
+      "topic": "An toàn số"
+    },
+    {
+      "id": "mq708",
+      "grade": "7",
+      "difficulty": "medium",
+      "question": "Trong thuật toán, rẽ nhánh dùng khi nào?",
+      "options": [
+        "Có điều kiện lựa chọn",
+        "Không cần dữ liệu",
+        "Chỉ để trang trí",
+        "Luôn lặp mãi"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Có điều kiện lựa chọn. Chủ đề liên quan: Thuật toán.",
+      "topic": "Thuật toán"
+    },
+    {
+      "id": "mq709",
+      "grade": "7",
+      "difficulty": "medium",
+      "question": "Hàm AVERAGE thường dùng để tính gì?",
+      "options": [
+        "Tổng",
+        "Trung bình",
+        "Giá trị lớn nhất",
+        "Số ký tự"
+      ],
+      "correct_index": 1,
+      "explanation": "Đáp án đúng là Trung bình. Chủ đề liên quan: Bảng tính.",
+      "topic": "Bảng tính"
+    },
+    {
+      "id": "mq710",
+      "grade": "7",
+      "difficulty": "medium",
+      "question": "Khi thiết kế slide, màu chữ cần thế nào so với nền?",
+      "options": [
+        "Tương phản rõ",
+        "Giống nền",
+        "Càng nhạt càng tốt",
+        "Không quan trọng"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Tương phản rõ. Chủ đề liên quan: Trình chiếu.",
+      "topic": "Trình chiếu"
+    },
+    {
+      "id": "mq711",
+      "grade": "7",
+      "difficulty": "medium",
+      "question": "Dữ liệu cá nhân nào không nên công khai?",
+      "options": [
+        "Sở thích môn học",
+        "Mật khẩu",
+        "Tên môn học",
+        "Tên trường trong bài tập"
+      ],
+      "correct_index": 1,
+      "explanation": "Đáp án đúng là Mật khẩu. Chủ đề liên quan: An toàn số.",
+      "topic": "An toàn số"
+    },
+    {
+      "id": "mq712",
+      "grade": "7",
+      "difficulty": "hard",
+      "question": "Lệnh IF trong bảng tính biểu diễn điều gì?",
+      "options": [
+        "Điều kiện",
+        "In ấn",
+        "Vẽ hình",
+        "Xóa tệp"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Điều kiện. Chủ đề liên quan: Bảng tính.",
+      "topic": "Bảng tính"
+    },
+    {
+      "id": "mq713",
+      "grade": "7",
+      "difficulty": "hard",
+      "question": "Bản quyền ảnh trên mạng có nghĩa là gì?",
+      "options": [
+        "Ảnh nào cũng dùng được",
+        "Cần tôn trọng quyền tác giả",
+        "Chỉ ảnh màu mới có quyền",
+        "Không liên quan học sinh"
+      ],
+      "correct_index": 1,
+      "explanation": "Đáp án đúng là Cần tôn trọng quyền tác giả. Chủ đề liên quan: Đạo đức số.",
+      "topic": "Đạo đức số"
+    },
+    {
+      "id": "mq714",
+      "grade": "7",
+      "difficulty": "hard",
+      "question": "Khi bị bắt nạt trên mạng, em nên làm gì?",
+      "options": [
+        "Im lặng chịu đựng",
+        "Lưu bằng chứng và báo người lớn",
+        "Đáp trả bằng lời xấu",
+        "Chia sẻ rộng rãi"
+      ],
+      "correct_index": 1,
+      "explanation": "Đáp án đúng là Lưu bằng chứng và báo người lớn. Chủ đề liên quan: Mạng xã hội.",
+      "topic": "Mạng xã hội"
+    },
+    {
+      "id": "mq715",
+      "grade": "7",
+      "difficulty": "hard",
+      "question": "Sắp xếp dữ liệu trong bảng tính giúp gì?",
+      "options": [
+        "Dễ quan sát và phân tích",
+        "Làm mất công thức",
+        "Xóa toàn bộ bảng",
+        "Tắt Internet"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Dễ quan sát và phân tích. Chủ đề liên quan: Bảng tính.",
+      "topic": "Bảng tính"
+    },
+    {
+      "id": "mq801",
+      "grade": "8",
+      "difficulty": "easy",
+      "question": "Trong Python, biến dùng để làm gì?",
+      "options": [
+        "Lưu giá trị",
+        "Tắt máy",
+        "Vẽ slide",
+        "Xóa trình duyệt"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Lưu giá trị. Chủ đề liên quan: Python.",
+      "topic": "Python"
+    },
+    {
+      "id": "mq802",
+      "grade": "8",
+      "difficulty": "easy",
+      "question": "Kiểu dữ liệu số nguyên trong Python là gì?",
+      "options": [
+        "str",
+        "int",
+        "bool",
+        "list"
+      ],
+      "correct_index": 1,
+      "explanation": "Đáp án đúng là int. Chủ đề liên quan: Python.",
+      "topic": "Python"
+    },
+    {
+      "id": "mq803",
+      "grade": "8",
+      "difficulty": "easy",
+      "question": "Câu lệnh nào dùng để in ra màn hình trong Python?",
+      "options": [
+        "input()",
+        "print()",
+        "show()",
+        "write()"
+      ],
+      "correct_index": 1,
+      "explanation": "Đáp án đúng là print(). Chủ đề liên quan: Python.",
+      "topic": "Python"
+    },
+    {
+      "id": "mq804",
+      "grade": "8",
+      "difficulty": "easy",
+      "question": "Vòng lặp for thường dùng khi nào?",
+      "options": [
+        "Lặp qua dãy giá trị",
+        "Chỉ chạy một lần",
+        "Đổi mật khẩu",
+        "Mở trình duyệt"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Lặp qua dãy giá trị. Chủ đề liên quan: Python.",
+      "topic": "Python"
+    },
+    {
+      "id": "mq805",
+      "grade": "8",
+      "difficulty": "easy",
+      "question": "Dữ liệu dạng bảng gồm những thành phần nào?",
+      "options": [
+        "Hàng và cột",
+        "Ảnh và âm thanh",
+        "CPU và RAM",
+        "Chuột và loa"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Hàng và cột. Chủ đề liên quan: Dữ liệu.",
+      "topic": "Dữ liệu"
+    },
+    {
+      "id": "mq806",
+      "grade": "8",
+      "difficulty": "medium",
+      "question": "Trong Python, input() trả về kiểu dữ liệu gì?",
+      "options": [
+        "int",
+        "str",
+        "bool",
+        "float"
+      ],
+      "correct_index": 1,
+      "explanation": "Đáp án đúng là str. Chủ đề liên quan: Python.",
+      "topic": "Python"
+    },
+    {
+      "id": "mq807",
+      "grade": "8",
+      "difficulty": "medium",
+      "question": "Biểu thức 5 % 2 cho kết quả gì?",
+      "options": [
+        "1",
+        "2",
+        "2.5",
+        "0"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là 1. Chủ đề liên quan: Python.",
+      "topic": "Python"
+    },
+    {
+      "id": "mq808",
+      "grade": "8",
+      "difficulty": "medium",
+      "question": "Danh sách trong Python được viết bằng dấu nào?",
+      "options": [
+        "{}",
+        "[]",
+        "()",
+        "<>"
+      ],
+      "correct_index": 1,
+      "explanation": "Đáp án đúng là []. Chủ đề liên quan: Python.",
+      "topic": "Python"
+    },
+    {
+      "id": "mq809",
+      "grade": "8",
+      "difficulty": "medium",
+      "question": "Bản quyền nội dung số yêu cầu điều gì?",
+      "options": [
+        "Ghi nguồn khi sử dụng",
+        "Luôn copy tự do",
+        "Xóa tên tác giả",
+        "Chỉ dùng cho game"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Ghi nguồn khi sử dụng. Chủ đề liên quan: Đạo đức số.",
+      "topic": "Đạo đức số"
+    },
+    {
+      "id": "mq810",
+      "grade": "8",
+      "difficulty": "medium",
+      "question": "Để chuyển chuỗi '8' thành số nguyên, dùng hàm nào?",
+      "options": [
+        "str()",
+        "int()",
+        "list()",
+        "bool()"
+      ],
+      "correct_index": 1,
+      "explanation": "Đáp án đúng là int(). Chủ đề liên quan: Python.",
+      "topic": "Python"
+    },
+    {
+      "id": "mq811",
+      "grade": "8",
+      "difficulty": "medium",
+      "question": "Câu lệnh if dùng để làm gì?",
+      "options": [
+        "Kiểm tra điều kiện",
+        "Lặp vô hạn",
+        "In mọi tệp",
+        "Tạo mật khẩu"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Kiểm tra điều kiện. Chủ đề liên quan: Python.",
+      "topic": "Python"
+    },
+    {
+      "id": "mq812",
+      "grade": "8",
+      "difficulty": "hard",
+      "question": "Thuật toán tốt nên có đặc điểm nào?",
+      "options": [
+        "Rõ ràng và kết thúc được",
+        "Càng mơ hồ càng hay",
+        "Không cần đầu vào",
+        "Chỉ viết bằng tiếng Anh"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Rõ ràng và kết thúc được. Chủ đề liên quan: Thuật toán.",
+      "topic": "Thuật toán"
+    },
+    {
+      "id": "mq813",
+      "grade": "8",
+      "difficulty": "hard",
+      "question": "Trong biểu đồ, trục thường giúp gì?",
+      "options": [
+        "Đọc giá trị dữ liệu",
+        "Tăng âm lượng",
+        "Mã hóa mật khẩu",
+        "Xóa bảng"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Đọc giá trị dữ liệu. Chủ đề liên quan: Dữ liệu.",
+      "topic": "Dữ liệu"
+    },
+    {
+      "id": "mq814",
+      "grade": "8",
+      "difficulty": "hard",
+      "question": "Lệnh range(1, 5) tạo ra các số nào?",
+      "options": [
+        "1,2,3,4",
+        "1,2,3,4,5",
+        "0,1,2,3,4",
+        "5"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là 1,2,3,4. Chủ đề liên quan: Python.",
+      "topic": "Python"
+    },
+    {
+      "id": "mq815",
+      "grade": "8",
+      "difficulty": "hard",
+      "question": "Lỗi cú pháp trong Python gọi là gì?",
+      "options": [
+        "SyntaxError",
+        "PasswordError",
+        "SlideError",
+        "MouseError"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là SyntaxError. Chủ đề liên quan: Python.",
+      "topic": "Python"
+    },
+    {
+      "id": "mq901",
+      "grade": "9",
+      "difficulty": "easy",
+      "question": "Thẻ HTML nào dùng cho tiêu đề lớn nhất?",
+      "options": [
+        "<p>",
+        "<h1>",
+        "<div>",
+        "<img>"
+      ],
+      "correct_index": 1,
+      "explanation": "Đáp án đúng là <h1>. Chủ đề liên quan: HTML.",
+      "topic": "HTML"
+    },
+    {
+      "id": "mq902",
+      "grade": "9",
+      "difficulty": "easy",
+      "question": "CSS dùng để làm gì?",
+      "options": [
+        "Trang trí giao diện",
+        "Lưu mật khẩu",
+        "Chạy hệ điều hành",
+        "Quét virus"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Trang trí giao diện. Chủ đề liên quan: CSS.",
+      "topic": "CSS"
+    },
+    {
+      "id": "mq903",
+      "grade": "9",
+      "difficulty": "easy",
+      "question": "Thuộc tính href thường dùng trong thẻ nào?",
+      "options": [
+        "<a>",
+        "<p>",
+        "<h1>",
+        "<body>"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là <a>. Chủ đề liên quan: HTML.",
+      "topic": "HTML"
+    },
+    {
+      "id": "mq904",
+      "grade": "9",
+      "difficulty": "easy",
+      "question": "Trong CSS, color quy định điều gì?",
+      "options": [
+        "Màu chữ",
+        "Kích thước tệp",
+        "Địa chỉ web",
+        "Mật khẩu"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Màu chữ. Chủ đề liên quan: CSS.",
+      "topic": "CSS"
+    },
+    {
+      "id": "mq905",
+      "grade": "9",
+      "difficulty": "easy",
+      "question": "Cơ sở dữ liệu giúp gì?",
+      "options": [
+        "Lưu trữ và truy xuất dữ liệu có tổ chức",
+        "Tăng độ sáng màn hình",
+        "Tạo virus",
+        "Tắt mạng"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Lưu trữ và truy xuất dữ liệu có tổ chức. Chủ đề liên quan: Cơ sở dữ liệu.",
+      "topic": "Cơ sở dữ liệu"
+    },
+    {
+      "id": "mq906",
+      "grade": "9",
+      "difficulty": "medium",
+      "question": "Thẻ nào dùng để chèn ảnh trong HTML?",
+      "options": [
+        "<img>",
+        "<link>",
+        "<table>",
+        "<span>"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là <img>. Chủ đề liên quan: HTML.",
+      "topic": "HTML"
+    },
+    {
+      "id": "mq907",
+      "grade": "9",
+      "difficulty": "medium",
+      "question": "Selector .box trong CSS chọn phần tử nào?",
+      "options": [
+        "Có id box",
+        "Có class box",
+        "Thẻ box",
+        "Tất cả phần tử"
+      ],
+      "correct_index": 1,
+      "explanation": "Đáp án đúng là Có class box. Chủ đề liên quan: CSS.",
+      "topic": "CSS"
+    },
+    {
+      "id": "mq908",
+      "grade": "9",
+      "difficulty": "medium",
+      "question": "Hàm trong lập trình giúp gì?",
+      "options": [
+        "Tái sử dụng đoạn lệnh",
+        "Xóa dữ liệu",
+        "Đổi màu màn hình",
+        "Tắt bàn phím"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Tái sử dụng đoạn lệnh. Chủ đề liên quan: Python.",
+      "topic": "Python"
+    },
+    {
+      "id": "mq909",
+      "grade": "9",
+      "difficulty": "medium",
+      "question": "Bản ghi trong cơ sở dữ liệu tương ứng với gì?",
+      "options": [
+        "Một hàng dữ liệu",
+        "Một màu chữ",
+        "Một mật khẩu",
+        "Một trình duyệt"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Một hàng dữ liệu. Chủ đề liên quan: Cơ sở dữ liệu.",
+      "topic": "Cơ sở dữ liệu"
+    },
+    {
+      "id": "mq910",
+      "grade": "9",
+      "difficulty": "medium",
+      "question": "HTTPS an toàn hơn HTTP vì điều gì?",
+      "options": [
+        "Có mã hóa",
+        "Luôn nhanh hơn",
+        "Không cần mạng",
+        "Không có địa chỉ"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Có mã hóa. Chủ đề liên quan: An toàn mạng.",
+      "topic": "An toàn mạng"
+    },
+    {
+      "id": "mq911",
+      "grade": "9",
+      "difficulty": "medium",
+      "question": "Nghề UI/UX liên quan nhiều đến việc gì?",
+      "options": [
+        "Thiết kế trải nghiệm người dùng",
+        "Sửa ổ cứng",
+        "Lắp CPU",
+        "Đào tiền ảo"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Thiết kế trải nghiệm người dùng. Chủ đề liên quan: Nghề CNTT.",
+      "topic": "Nghề CNTT"
+    },
+    {
+      "id": "mq912",
+      "grade": "9",
+      "difficulty": "hard",
+      "question": "AI là viết tắt của cụm từ nào?",
+      "options": [
+        "Artificial Intelligence",
+        "Auto Internet",
+        "Active Input",
+        "Advanced Image"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Artificial Intelligence. Chủ đề liên quan: Nghề CNTT.",
+      "topic": "Nghề CNTT"
+    },
+    {
+      "id": "mq913",
+      "grade": "9",
+      "difficulty": "hard",
+      "question": "Trong HTML, cấu trúc danh sách không thứ tự dùng thẻ nào?",
+      "options": [
+        "<ul>",
+        "<ol>",
+        "<table>",
+        "<form>"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là <ul>. Chủ đề liên quan: HTML.",
+      "topic": "HTML"
+    },
+    {
+      "id": "mq914",
+      "grade": "9",
+      "difficulty": "hard",
+      "question": "Trong CSS, margin là gì?",
+      "options": [
+        "Khoảng cách bên ngoài phần tử",
+        "Màu nền",
+        "Kiểu chữ",
+        "Đường dẫn ảnh"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Khoảng cách bên ngoài phần tử. Chủ đề liên quan: CSS.",
+      "topic": "CSS"
+    },
+    {
+      "id": "mq915",
+      "grade": "9",
+      "difficulty": "hard",
+      "question": "Chuyên viên an ninh mạng thường làm gì?",
+      "options": [
+        "Bảo vệ hệ thống và dữ liệu",
+        "Trang trí slide",
+        "Soạn văn bản",
+        "Vẽ poster"
+      ],
+      "correct_index": 0,
+      "explanation": "Đáp án đúng là Bảo vệ hệ thống và dữ liệu. Chủ đề liên quan: Nghề CNTT.",
+      "topic": "Nghề CNTT"
+    }
+  ]
+}

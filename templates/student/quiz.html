@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Trắc nghiệm{% endblock %}
+{% block content %}
+<section class="quiz-shell">
+  <form class="panel quiz-card" method="post" data-quiz>
+    <div class="quiz-head"><h1>{{ lesson.title }}</h1><span data-countdown="60">60s</span></div>
+    {% for question in quiz.questions %}
+      <fieldset class="question-card">
+        <legend>Câu {{ loop.index }}/{{ quiz.questions|length }}: {{ question.question }}</legend>
+        {% for option in question.options %}
+          <label class="choice"><input type="radio" name="{{ question.id }}" value="{{ option[:1] }}" required>{{ option }}</label>
+        {% endfor %}
+      </fieldset>
+    {% endfor %}
+    <button class="btn-primary full" type="submit">Xem kết quả</button>
+  </form>
+</section>
+{% endblock %}

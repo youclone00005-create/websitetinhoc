@@ -1,0 +1,27 @@
+{
+  "scores": [
+    {
+      "game": "millionaire",
+      "score": 0,
+      "won": false,
+      "grade": "all",
+      "used_lifelines": [
+        "fifty_fifty"
+      ],
+      "id": "gs_1eb8c5da",
+      "user_id": "u001",
+      "user_name": "Nguyễn Văn An",
+      "played_at": "2026-06-02T19:28:31"
+    },
+    {
+      "game": "virus",
+      "won": false,
+      "difficulty": "easy",
+      "elapsed_s": 0,
+      "id": "gs_79fd93f2",
+      "user_id": "u001",
+      "user_name": "Nguyễn Văn An",
+      "played_at": "2026-06-02T19:28:31"
+    }
+  ]
+}

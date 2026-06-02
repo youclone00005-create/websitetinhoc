@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Báo cáo{% endblock %}
+{% block content %}
+<section class="content-stack">
+  <div class="page-heading"><span class="eyebrow">Báo cáo</span><h1>Tổng hợp chất lượng học tập</h1></div>
+  <div class="two-col"><section class="panel"><h2>Tiến độ lớp</h2><canvas data-bar data-values="{{ class_completion|join(',') }}"></canvas></section><section class="panel"><h2>Điểm quiz theo tuần</h2><canvas data-line data-values="{{ quiz_weeks|join(',') }}"></canvas></section></div>
+  <div class="three-col"><section class="panel"><h2>Lab</h2><p>{{ lab_submissions|length }} bài nộp toàn hệ thống.</p></section><section class="panel"><h2>Thi đấu</h2><p>{{ contest_ac }} bài đạt AC.</p></section><section class="panel"><h2>Top học sinh</h2>{% for student in top_students %}<p>{{ loop.index }}. {{ student.name }} • {{ student.points + student.contest_score }}đ</p>{% endfor %}</section></div>
+</section>
+{% endblock %}

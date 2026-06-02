@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Kết quả trắc nghiệm{% endblock %}
+{% block content %}
+<section class="quiz-shell">
+  <article class="panel result-card">
+    <h1>{{ result.score }}/{{ result.total }}</h1>
+    <p>{{ "Xuất sắc!" if result.score / result.total >= 0.8 else "Cố thêm một vòng nữa là đẹp." }}</p>
+    {% for question in quiz.questions %}
+      <div class="answer-row">
+        <strong>{{ question.question }}</strong>
+        <span>Đáp án đúng: {{ question.answer }}</span>
+        <p>{{ question.explanation }}</p>
+      </div>
+    {% endfor %}
+    <div class="hero-actions">
+      <a class="btn-primary" href="{{ url_for('student.quiz', lesson_id=lesson.id) }}">Làm lại</a>
+      <a class="btn-ghost" href="{{ url_for('student.lessons', grade=lesson.grade) }}">Tiếp tục học</a>
+    </div>
+  </article>
+</section>
+{% endblock %}

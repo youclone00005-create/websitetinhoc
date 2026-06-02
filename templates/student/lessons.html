@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Bài học{% endblock %}
+{% block content %}
+<section class="content-stack">
+  <div class="page-heading"><span class="eyebrow">Bài học</span><h1>Kho bài học lớp {{ grade }}</h1></div>
+  <div class="tab-buttons inline">{% for item in ["6","7","8","9"] %}<a class="{{ 'active' if item == grade else '' }}" href="{{ url_for('student.lessons', grade=item) }}">Lớp {{ item }}</a>{% endfor %}</div>
+  {% for topic, lessons in topics.items() %}
+    <section class="panel">
+      <h2>{{ topic }}</h2>
+      <div class="lesson-grid">
+        {% for lesson in lessons %}
+          <article class="lesson-card grade-{{ lesson.grade }}">
+            {% if lesson.id in completed %}<span class="done-badge">✓</span>{% endif %}
+            <span>Lớp {{ lesson.grade }}</span>
+            <h3>{{ lesson.title }}</h3>
+            <p>{{ lesson.theory|striptags|truncate(120) }}</p>
+            <a class="btn-primary small" href="{{ url_for('student.lesson_detail', lesson_id=lesson.id) }}">Vào học →</a>
+          </article>
+        {% endfor %}
+      </div>
+    </section>
+  {% endfor %}
+</section>
+{% endblock %}

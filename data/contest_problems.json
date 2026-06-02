@@ -1,0 +1,58 @@
+{
+  "problems": [
+    {
+      "id": "p001",
+      "title": "Tổng hai số",
+      "difficulty": "easy",
+      "description": "Nhập hai số nguyên a, b. In ra tổng a + b.",
+      "input_format": "Một dòng chứa hai số nguyên.",
+      "output_format": "Một số nguyên là tổng.",
+      "examples": [
+        {
+          "input": "3 5",
+          "output": "8"
+        }
+      ],
+      "test_cases": [
+        {
+          "input": "3 5",
+          "output": "8"
+        },
+        {
+          "input": "-1 1",
+          "output": "0"
+        }
+      ],
+      "tags": [
+        "toán học",
+        "cơ bản"
+      ],
+      "points": 10
+    },
+    {
+      "id": "p002",
+      "title": "Đếm số chẵn",
+      "difficulty": "medium",
+      "description": "Cho n số nguyên. Đếm bao nhiêu số chẵn.",
+      "input_format": "Dòng 1 là n, dòng 2 gồm n số.",
+      "output_format": "Số lượng số chẵn.",
+      "examples": [
+        {
+          "input": "5\n1 2 4 5 6",
+          "output": "3"
+        }
+      ],
+      "test_cases": [
+        {
+          "input": "5\n1 2 4 5 6",
+          "output": "3"
+        }
+      ],
+      "tags": [
+        "vòng lặp",
+        "mảng"
+      ],
+      "points": 20
+    }
+  ]
+}

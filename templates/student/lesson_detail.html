@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}{{ lesson.title }}{% endblock %}
+{% block content %}
+<section class="lesson-detail">
+  <article class="panel prose-panel">
+    <p class="breadcrumb">Bài học › Lớp {{ lesson.grade }} › {{ lesson.topic }}</p>
+    <h1>{{ lesson.title }}</h1>
+    <span class="topic-pill grade-{{ lesson.grade }}">Lớp {{ lesson.grade }}</span>
+    <div class="theory">{{ lesson.theory|safe }}</div>
+    {% if lesson.images %}<img class="lesson-image" src="{{ lesson.images[0] }}" alt="Minh họa bài học">{% endif %}
+    {% if lesson.video_url %}<div class="video-box"><iframe src="{{ lesson.video_url }}" title="{{ lesson.title }}" allowfullscreen></iframe></div>{% endif %}
+    <div class="hero-actions">
+      {% if previous_lesson %}<a class="btn-ghost" href="{{ url_for('student.lesson_detail', lesson_id=previous_lesson.id) }}">← Bài trước</a>{% endif %}
+      {% if next_lesson %}<a class="btn-ghost" href="{{ url_for('student.lesson_detail', lesson_id=next_lesson.id) }}">Bài tiếp theo →</a>{% endif %}
+    </div>
+  </article>
+  <aside class="side-panel sticky">
+    <h2>Mục lục</h2>
+    <p>1. Mục tiêu bài học</p><p>2. Nội dung chính</p><p>3. Ví dụ thực tế</p>
+    <div class="circle-progress">{{ "100" if completed else "60" }}%</div>
+    <form method="post"><button class="btn-primary full" type="submit">{{ "Làm lại trắc nghiệm" if completed else "Đã đọc xong" }}</button></form>
+    {% if quiz %}<a class="btn-ghost full" href="{{ url_for('student.quiz', lesson_id=lesson.id) }}">Làm trắc nghiệm</a>{% endif %}
+  </aside>
+</section>
+{% endblock %}

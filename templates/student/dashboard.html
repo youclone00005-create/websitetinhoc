@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Dashboard học sinh{% endblock %}
+{% block content %}
+<section class="dashboard-layout">
+  <aside class="side-panel">
+    <span class="avatar-large" style="background: {{ user.avatar_color }}">{{ user.name[:1] }}</span>
+    <h2>{{ user.name }}</h2>
+    <p>Lớp {{ user.class_name }} • {{ user.points }} XP</p>
+    <nav>
+      <a class="active" href="{{ url_for('student.dashboard') }}"><i class="fa-solid fa-gauge"></i> Dashboard</a>
+      <a href="{{ url_for('student.lessons') }}"><i class="fa-solid fa-book"></i> Bài học</a>
+      <a href="{{ url_for('student.documents') }}"><i class="fa-solid fa-folder"></i> Tài liệu</a>
+      <a href="{{ url_for('student.lab') }}"><i class="fa-solid fa-flask"></i> Phòng Lab</a>
+      <a href="{{ url_for('student.contest') }}"><i class="fa-solid fa-trophy"></i> Thi đấu</a>
+      <a href="{{ url_for('game.hub') }}"><i class="fa-solid fa-gamepad"></i> Game</a>
+      <a href="{{ url_for('student.career') }}"><i class="fa-solid fa-compass"></i> Hướng nghiệp</a>
+      <a href="{{ url_for('student.profile') }}"><i class="fa-solid fa-user"></i> Hồ sơ</a>
+    </nav>
+  </aside>
+  <div class="content-stack">
+    <div class="page-heading"><span class="eyebrow">Học sinh</span><h1>Chào {{ user.name }} 👋</h1></div>
+    <div class="stat-grid">
+      <article><i class="fa-solid fa-book-open"></i><strong>{{ stats.completed }}/{{ stats.total_lessons }}</strong><span>Bài đã học</span><div class="mini-progress"><b style="width: {{ stats.completion }}%"></b></div></article>
+      <article><i class="fa-solid fa-circle-check"></i><strong>{{ stats.quiz_done }}</strong><span>Quiz hoàn thành</span><div class="mini-progress"><b style="width: {{ stats.quiz_average }}%"></b></div></article>
+      <article><i class="fa-solid fa-flask"></i><strong>{{ stats.labs }}</strong><span>Lab đã nộp</span><div class="mini-progress"><b style="width: 65%"></b></div></article>
+      <article><i class="fa-solid fa-trophy"></i><strong>{{ stats.contest_score }}</strong><span>Điểm thi đấu</span><div class="mini-progress"><b style="width: 50%"></b></div></article>
+    </div>
+    <div class="two-col">
+      <section class="panel"><h2>Tiến độ theo lớp</h2><p>Lớp {{ user.grade }} đã hoàn thành {{ stats.completion }}% bài học.</p><div class="big-progress"><b style="width: {{ stats.completion }}%"></b></div></section>
+      <section class="panel"><h2>Hoạt động gần đây</h2>{% for item in activities %}<p class="timeline"><i class="fa-solid {{ item.icon }}"></i>{{ item.text }}</p>{% else %}<p>Chưa có hoạt động mới.</p>{% endfor %}</section>
+    </div>
+    <section class="panel"><h2>Bảng xếp hạng lớp</h2><div class="table-wrap"><table><tr><th>#</th><th>Học sinh</th><th>Lớp</th><th>XP</th></tr>{% for item in leaderboard %}<tr><td>{{ loop.index }}</td><td>{{ item.name }}</td><td>{{ item.class_name }}</td><td>{{ item.points }}</td></tr>{% endfor %}</table></div></section>
+    <section class="card-row">{% for lesson in recommended %}<article class="lesson-card"><span>Lớp {{ lesson.grade }}</span><h3>{{ lesson.title }}</h3><p>{{ lesson.topic }}</p><a class="btn-ghost small" href="{{ url_for('student.lesson_detail', lesson_id=lesson.id) }}">Học ngay →</a></article>{% endfor %}</section>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Phòng Lab{% endblock %}
+{% block content %}
+<section class="content-stack">
+  <div class="page-heading"><span class="eyebrow">Thực hành trực tiếp</span><h1>🧪 Phòng Lab Thực Hành</h1><p>Chọn một Lab để luyện kỹ năng số và nộp bài cho giáo viên.</p></div>
+  <div class="lab-grid">
+    {% for key, name in lab_types.items() %}
+      <article class="lab-card {{ key }}"><i class="fa-solid fa-flask"></i><h3>{{ name }}</h3><p>{{ assignments|selectattr("lab_type","equalto",key)|list|length }} bài đang giao</p><a class="btn-primary small" href="{{ url_for('student.lab_detail', lab_type=key) }}">Vào Lab</a></article>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

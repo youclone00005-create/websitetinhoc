@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Lab Python{% endblock %}
+{% block content %}
+<section class="lab-workspace">
+  <form class="panel" method="post">
+    <h1>Lab Python</h1>
+    <label>Bài tập<select name="assignment_id">{% for item in assignments %}<option value="{{ item.id }}">{{ item.title }}</option>{% endfor %}</select></label>
+    <textarea class="code-editor" name="code" data-python-code rows="16">for i in range(5):
+    print(i)</textarea>
+    <div class="hero-actions"><button class="btn-ghost" type="button" data-run-python>▶ Chạy</button><button class="btn-primary" type="submit">Nộp bài</button></div>
+  </form>
+  <section class="panel terminal"><h2>Output</h2><pre data-python-output>Chưa chạy chương trình.</pre><p>{% for item in assignments %}<strong>{{ item.title }}</strong>: {{ item.description }}<br>{% endfor %}</p></section>
+</section>
+{% endblock %}

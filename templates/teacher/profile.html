@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block title %}Hồ sơ giáo viên{% endblock %}
+{% block content %}
+<section class="two-col">
+  <form class="panel profile-card" method="post"><span class="avatar-large">{{ user.name[:1] }}</span><h1>{{ user.name }}</h1><label>Họ tên<input name="name" value="{{ user.name }}"></label><label>Email<input name="email" value="{{ user.email }}"></label><label>Trường<input name="school" value="{{ user.school }}"></label><label>Môn dạy<input name="subject" value="{{ user.subject }}"></label><label>Mật khẩu cũ<input name="old_password" type="password"></label><label>Mật khẩu mới<input name="new_password" type="password"></label><button class="btn-primary full">Lưu hồ sơ</button></form>
+  <section class="content-stack"><article class="panel"><h2>Thống kê cá nhân</h2><p>{{ stats.lessons }} bài học đã tạo</p><p>{{ stats.documents }} tài liệu đã đăng</p><p>{{ stats.graded }} bài Lab đã chấm</p></article></section>
+</section>
+{% endblock %}

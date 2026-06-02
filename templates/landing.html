@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+{% block title %}PIXEL EDU - Học Tin học THCS{% endblock %}
+{% block main_class %}landing-shell{% endblock %}
+{% block content %}
+<section class="hero-section">
+  <div class="hero-copy">
+    <span class="badge-line">✦ NỀN TẢNG HỌC TẬP #1 VIỆT NAM</span>
+    <h1>Chinh phục Tin học <span>THCS cùng PIXEL EDU</span></h1>
+    <p>Học lý thuyết, luyện trắc nghiệm, thực hành Lab và khám phá nghề CNTT trong một không gian công nghệ giàu cảm hứng.</p>
+    <div class="hero-actions">
+      <a class="btn-primary" href="{{ url_for('auth.register') }}"><i class="fa-solid fa-rocket"></i> Bắt đầu học</a>
+      <a class="btn-ghost" href="#features"><i class="fa-solid fa-play"></i> Xem giới thiệu</a>
+    </div>
+    <div class="hero-stats">
+      <strong>1,200+</strong><span>Bài học</span>
+      <strong>4,500+</strong><span>Học sinh</span>
+      <strong>98%</strong><span>Hài lòng</span>
+    </div>
+  </div>
+  <div class="dashboard-mockup">
+    <div class="mockup-bar"></div>
+    <div class="mockup-grid">
+      <span></span><span></span><span></span><span></span>
+    </div>
+    <div class="mockup-chart"></div>
+  </div>
+</section>
+
+<section class="stats-bar" data-counters>
+  <div><i class="fa-solid fa-graduation-cap"></i><strong data-count="320">0</strong><span>Bài học</span></div>
+  <div><i class="fa-solid fa-folder-open"></i><strong data-count="1200">0</strong><span>Tài liệu</span></div>
+  <div><i class="fa-solid fa-flask"></i><strong data-count="85">0</strong><span>Bài Lab</span></div>
+  <div><i class="fa-solid fa-trophy"></i><strong data-count="200">0</strong><span>Bài thi đấu</span></div>
+</section>
+
+<section id="features" class="section-block">
+  <div class="section-heading">
+    <span class="eyebrow">Tính năng nổi bật</span>
+    <h2>Học tập đủ nhịp, thực hành đủ sâu</h2>
+  </div>
+  <div class="feature-grid">
+    <article class="feature-card green"><i class="fa-solid fa-book-open"></i><h3>Học tập & Trắc nghiệm</h3><p>Bài học theo lớp, quiz có tính giờ và phân tích kết quả.</p></article>
+    <article class="feature-card cyan"><i class="fa-solid fa-folder"></i><h3>Kho Tài Liệu</h3><p>Tài liệu, video, bộ đề và dự án mẫu được lọc theo lớp.</p></article>
+    <article class="feature-card purple"><i class="fa-solid fa-flask"></i><h3>Phòng Lab</h3><p>Scratch, Python, HTML, Internet và máy tính cơ bản.</p></article>
+    <article class="feature-card orange"><i class="fa-solid fa-shield-halved"></i><h3>Lập trình Thi đấu</h3><p>Bài tập thuật toán, nộp bài và bảng xếp hạng.</p></article>
+    <article class="feature-card pink wide"><i class="fa-solid fa-compass"></i><h3>Hướng nghiệp CNTT</h3><p>Khám phá nghề công nghệ qua trắc nghiệm và lộ trình kỹ năng.</p></article>
+  </div>
+</section>
+
+<section id="classes" class="section-block">
+  <div class="section-heading"><span class="eyebrow">Lớp học</span><h2>Chủ đề theo khối THCS</h2></div>
+  <div class="tab-panel" data-tabs>
+    <div class="tab-buttons">
+      {% for grade in ["6", "7", "8", "9"] %}
+        <button class="{{ 'active' if loop.first else '' }}" data-tab="grade-{{ grade }}">Lớp {{ grade }}</button>
+      {% endfor %}
+    </div>
+    {% set topics = {
+      "6": ["Thông tin và dữ liệu", "Máy tính", "Internet", "Thuật toán"],
+      "7": ["Mạng xã hội", "Bảng tính", "Trình chiếu", "An toàn số"],
+      "8": ["Dữ liệu", "Python", "Đồ họa", "Bản quyền"],
+      "9": ["HTML", "CSS", "Cơ sở dữ liệu", "Nghề CNTT"]
+    } %}
+    {% for grade, items in topics.items() %}
+      <div class="tab-content {{ 'active' if loop.first else '' }}" id="grade-{{ grade }}">
+        {% for item in items %}<span class="topic-pill grade-{{ grade }}">{{ item }}</span>{% endfor %}
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section-block">
+  <div class="testimonial-grid">
+    <article><span class="avatar-mini">A</span><h3>Nguyễn Văn An</h3><p>Lớp 6A1 • 350 XP</p><em>“Lab Python làm mình hiểu vòng lặp nhanh hơn.”</em></article>
+    <article><span class="avatar-mini">K</span><h3>Lê Minh Khôi</h3><p>Lớp 7A2 • 420 XP</p><em>“Bảng xếp hạng làm việc luyện tập vui hơn.”</em></article>
+    <article><span class="avatar-mini">B</span><h3>Trần Bảo Ngọc</h3><p>Lớp 9A3 • 510 XP</p><em>“Phần hướng nghiệp giúp mình biết nên học gì tiếp.”</em></article>
+  </div>
+</section>
+
+<section class="cta-band">
+  <h2>Sẵn sàng khởi động chưa?</h2>
+  <div>
+    <a class="btn-primary" href="{{ url_for('auth.register') }}?role=student">Đăng ký học sinh</a>
+    <a class="btn-ghost" href="{{ url_for('auth.register') }}?role=teacher">Đăng ký giáo viên</a>
+  </div>
+</section>
+{% endblock %}

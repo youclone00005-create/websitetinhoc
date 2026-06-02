@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Kho tài liệu{% endblock %}
+{% block content %}
+<section class="filter-layout">
+  <aside class="side-panel">
+    <h2>Bộ lọc</h2>
+    <form>
+      <label>Tìm kiếm<input name="q" value="{{ filters.q }}" placeholder="Tên tài liệu"></label>
+      <label>Lớp<select name="grade"><option value="">Tất cả</option>{% for grade in ["6","7","8","9"] %}<option value="{{ grade }}" {{ "selected" if filters.grade == grade else "" }}>Lớp {{ grade }}</option>{% endfor %}</select></label>
+      <label>Loại<select name="type"><option value="">Tất cả</option><option value="pdf">PDF</option><option value="video">Video</option><option value="drive">Drive</option><option value="exam">Bộ đề</option></select></label>
+      <button class="btn-primary full">Lọc</button><a class="btn-ghost full" href="{{ url_for('student.documents') }}">Xóa bộ lọc</a>
+    </form>
+  </aside>
+  <div class="content-stack">
+    <div class="page-heading"><span class="eyebrow">Tài liệu</span><h1>Kho tài nguyên học tập</h1></div>
+    <div class="document-grid">{% for doc in documents %}<article class="document-card {{ doc.type }}"><i class="fa-solid fa-file-lines"></i><h3>{{ doc.title }}</h3><p>{{ doc.description }}</p><span>{{ doc.grades|join(", ") }}</span><a class="btn-ghost small" href="{{ doc.url }}" target="_blank">Xem tài liệu →</a></article>{% else %}<p>Không có tài liệu phù hợp.</p>{% endfor %}</div>
+  </div>
+</section>
+{% endblock %}

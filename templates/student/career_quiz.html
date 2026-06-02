@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Trắc nghiệm nghề nghiệp{% endblock %}
+{% block content %}
+<section class="quiz-shell">
+  {% if result %}
+    <article class="panel result-card"><h1>{{ result.name }}</h1><p>{{ result.description }}</p><p>{{ result.salary }}</p><a class="btn-primary" href="{{ url_for('student.career') }}">Khám phá nghề này</a></article>
+  {% else %}
+    <form class="panel quiz-card" method="post">
+      <h1>Bạn phù hợp với nghề gì?</h1>
+      {% for question in questions %}
+        <fieldset class="question-card"><legend>{{ loop.index }}. {{ question.question }}</legend>{% for option in question.options %}<label class="choice"><input type="radio" name="{{ question.id }}" value="{{ option.career }}" required>{{ option.label }}</label>{% endfor %}</fieldset>
+      {% endfor %}
+      <button class="btn-primary full">Xem kết quả</button>
+    </form>
+  {% endif %}
+</section>
+{% endblock %}

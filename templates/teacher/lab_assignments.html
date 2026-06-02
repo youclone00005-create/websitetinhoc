@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Quản lý Phòng Lab{% endblock %}
+{% block content %}
+<section class="content-stack">
+  <div class="page-heading"><span class="eyebrow">Phòng Lab</span><h1>Giao bài thực hành</h1></div>
+  <div class="two-col">
+    <form class="panel" method="post"><h2>Tạo bài giao</h2><input type="hidden" name="action" value="create"><label>Loại Lab<select name="lab_type">{% for key, name in lab_types.items() %}<option value="{{ key }}">{{ name }}</option>{% endfor %}</select></label><label>Tên bài<input name="title" required></label><label>Mô tả yêu cầu<textarea name="description" rows="5"></textarea></label><label>Deadline<input name="deadline" type="datetime-local"></label><label>Lớp áp dụng<div class="check-row">{% for grade in ["6","7","8","9"] %}<label><input type="checkbox" name="grades" value="{{ grade }}"> {{ grade }}</label>{% endfor %}</div></label><button class="btn-primary full">Giao bài</button></form>
+    <section class="panel"><h2>Bài đã giao</h2>{% for item in assignments %}<article class="answer-row"><strong>{{ item.title }}</strong><p>{{ lab_types[item.lab_type] }} • Lớp {{ item.grades|join(", ") }} • {{ item.deadline }}</p><p>{{ item.description }}</p><form method="post"><input type="hidden" name="action" value="delete"><input type="hidden" name="assignment_id" value="{{ item.id }}"><button class="btn-ghost small">Xóa</button></form></article>{% else %}<p>Chưa có bài giao.</p>{% endfor %}</section>
+  </div>
+</section>
+{% endblock %}

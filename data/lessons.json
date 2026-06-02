@@ -1,0 +1,324 @@
+{
+  "lessons": [
+    {
+      "id": "l601",
+      "grade": "6",
+      "topic": "Thông tin và dữ liệu",
+      "title": "Thông tin trong máy tính",
+      "theory": "\n    <h2>Mục tiêu bài học</h2>\n    <p>Trong bài <strong>Thông tin trong máy tính</strong>, học sinh lớp 6 hiểu được kiến thức cốt lõi của chủ đề thông tin và dữ liệu và biết áp dụng vào tình huống học tập hằng ngày.</p>\n    <div class=\"note-box\">Hãy đọc chậm, thử ví dụ nhỏ và ghi lại điều em thấy thú vị nhất.</div>\n    <h2>Nội dung chính</h2>\n    <p>Tin học không chỉ là sử dụng máy tính. Môn học giúp em tổ chức thông tin, giải quyết vấn đề, giao tiếp an toàn và sáng tạo sản phẩm số.</p>\n    <ul>\n      <li>Nhận biết khái niệm quan trọng trong bài.</li>\n      <li>Thực hành bằng ví dụ gần gũi với lớp học.</li>\n      <li>Tự đánh giá bằng câu hỏi trắc nghiệm cuối bài.</li>\n    </ul>\n    <h2>Ví dụ thực tế</h2>\n    <p>Khi tìm tài liệu học tập, em cần chọn từ khóa chính xác, kiểm tra nguồn thông tin và lưu lại kết quả theo thư mục rõ ràng.</p>\n    ",
+      "images": [
+        "https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+      ],
+      "video_url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "order": 1,
+      "quiz_id": "q601",
+      "created_by": "t001",
+      "created_at": "2026-06-02",
+      "updated_at": "2026-06-02"
+    },
+    {
+      "id": "l602",
+      "grade": "6",
+      "topic": "Máy tính và cộng đồng",
+      "title": "Các bộ phận của máy tính",
+      "theory": "\n    <h2>Mục tiêu bài học</h2>\n    <p>Trong bài <strong>Các bộ phận của máy tính</strong>, học sinh lớp 6 hiểu được kiến thức cốt lõi của chủ đề máy tính và cộng đồng và biết áp dụng vào tình huống học tập hằng ngày.</p>\n    <div class=\"note-box\">Hãy đọc chậm, thử ví dụ nhỏ và ghi lại điều em thấy thú vị nhất.</div>\n    <h2>Nội dung chính</h2>\n    <p>Tin học không chỉ là sử dụng máy tính. Môn học giúp em tổ chức thông tin, giải quyết vấn đề, giao tiếp an toàn và sáng tạo sản phẩm số.</p>\n    <ul>\n      <li>Nhận biết khái niệm quan trọng trong bài.</li>\n      <li>Thực hành bằng ví dụ gần gũi với lớp học.</li>\n      <li>Tự đánh giá bằng câu hỏi trắc nghiệm cuối bài.</li>\n    </ul>\n    <h2>Ví dụ thực tế</h2>\n    <p>Khi tìm tài liệu học tập, em cần chọn từ khóa chính xác, kiểm tra nguồn thông tin và lưu lại kết quả theo thư mục rõ ràng.</p>\n    ",
+      "images": [
+        "https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+      ],
+      "video_url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "order": 2,
+      "quiz_id": "q602",
+      "created_by": "t001",
+      "created_at": "2026-06-02",
+      "updated_at": "2026-06-02"
+    },
+    {
+      "id": "l603",
+      "grade": "6",
+      "topic": "Internet",
+      "title": "Tìm kiếm thông tin an toàn",
+      "theory": "\n    <h2>Mục tiêu bài học</h2>\n    <p>Trong bài <strong>Tìm kiếm thông tin an toàn</strong>, học sinh lớp 6 hiểu được kiến thức cốt lõi của chủ đề internet và biết áp dụng vào tình huống học tập hằng ngày.</p>\n    <div class=\"note-box\">Hãy đọc chậm, thử ví dụ nhỏ và ghi lại điều em thấy thú vị nhất.</div>\n    <h2>Nội dung chính</h2>\n    <p>Tin học không chỉ là sử dụng máy tính. Môn học giúp em tổ chức thông tin, giải quyết vấn đề, giao tiếp an toàn và sáng tạo sản phẩm số.</p>\n    <ul>\n      <li>Nhận biết khái niệm quan trọng trong bài.</li>\n      <li>Thực hành bằng ví dụ gần gũi với lớp học.</li>\n      <li>Tự đánh giá bằng câu hỏi trắc nghiệm cuối bài.</li>\n    </ul>\n    <h2>Ví dụ thực tế</h2>\n    <p>Khi tìm tài liệu học tập, em cần chọn từ khóa chính xác, kiểm tra nguồn thông tin và lưu lại kết quả theo thư mục rõ ràng.</p>\n    ",
+      "images": [
+        "https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+      ],
+      "video_url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "order": 3,
+      "quiz_id": "q603",
+      "created_by": "t001",
+      "created_at": "2026-06-02",
+      "updated_at": "2026-06-02"
+    },
+    {
+      "id": "l604",
+      "grade": "6",
+      "topic": "Thuật toán",
+      "title": "Mô tả thuật toán bằng lời",
+      "theory": "\n    <h2>Mục tiêu bài học</h2>\n    <p>Trong bài <strong>Mô tả thuật toán bằng lời</strong>, học sinh lớp 6 hiểu được kiến thức cốt lõi của chủ đề thuật toán và biết áp dụng vào tình huống học tập hằng ngày.</p>\n    <div class=\"note-box\">Hãy đọc chậm, thử ví dụ nhỏ và ghi lại điều em thấy thú vị nhất.</div>\n    <h2>Nội dung chính</h2>\n    <p>Tin học không chỉ là sử dụng máy tính. Môn học giúp em tổ chức thông tin, giải quyết vấn đề, giao tiếp an toàn và sáng tạo sản phẩm số.</p>\n    <ul>\n      <li>Nhận biết khái niệm quan trọng trong bài.</li>\n      <li>Thực hành bằng ví dụ gần gũi với lớp học.</li>\n      <li>Tự đánh giá bằng câu hỏi trắc nghiệm cuối bài.</li>\n    </ul>\n    <h2>Ví dụ thực tế</h2>\n    <p>Khi tìm tài liệu học tập, em cần chọn từ khóa chính xác, kiểm tra nguồn thông tin và lưu lại kết quả theo thư mục rõ ràng.</p>\n    ",
+      "images": [
+        "https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+      ],
+      "video_url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "order": 4,
+      "quiz_id": "q604",
+      "created_by": "t001",
+      "created_at": "2026-06-02",
+      "updated_at": "2026-06-02"
+    },
+    {
+      "id": "l605",
+      "grade": "6",
+      "topic": "Ứng dụng tin học",
+      "title": "Soạn thảo văn bản đầu tiên",
+      "theory": "\n    <h2>Mục tiêu bài học</h2>\n    <p>Trong bài <strong>Soạn thảo văn bản đầu tiên</strong>, học sinh lớp 6 hiểu được kiến thức cốt lõi của chủ đề ứng dụng tin học và biết áp dụng vào tình huống học tập hằng ngày.</p>\n    <div class=\"note-box\">Hãy đọc chậm, thử ví dụ nhỏ và ghi lại điều em thấy thú vị nhất.</div>\n    <h2>Nội dung chính</h2>\n    <p>Tin học không chỉ là sử dụng máy tính. Môn học giúp em tổ chức thông tin, giải quyết vấn đề, giao tiếp an toàn và sáng tạo sản phẩm số.</p>\n    <ul>\n      <li>Nhận biết khái niệm quan trọng trong bài.</li>\n      <li>Thực hành bằng ví dụ gần gũi với lớp học.</li>\n      <li>Tự đánh giá bằng câu hỏi trắc nghiệm cuối bài.</li>\n    </ul>\n    <h2>Ví dụ thực tế</h2>\n    <p>Khi tìm tài liệu học tập, em cần chọn từ khóa chính xác, kiểm tra nguồn thông tin và lưu lại kết quả theo thư mục rõ ràng.</p>\n    ",
+      "images": [
+        "https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+      ],
+      "video_url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "order": 5,
+      "quiz_id": "q605",
+      "created_by": "t001",
+      "created_at": "2026-06-02",
+      "updated_at": "2026-06-02"
+    },
+    {
+      "id": "l701",
+      "grade": "7",
+      "topic": "Mạng xã hội",
+      "title": "Văn hóa giao tiếp số",
+      "theory": "\n    <h2>Mục tiêu bài học</h2>\n    <p>Trong bài <strong>Văn hóa giao tiếp số</strong>, học sinh lớp 7 hiểu được kiến thức cốt lõi của chủ đề mạng xã hội và biết áp dụng vào tình huống học tập hằng ngày.</p>\n    <div class=\"note-box\">Hãy đọc chậm, thử ví dụ nhỏ và ghi lại điều em thấy thú vị nhất.</div>\n    <h2>Nội dung chính</h2>\n    <p>Tin học không chỉ là sử dụng máy tính. Môn học giúp em tổ chức thông tin, giải quyết vấn đề, giao tiếp an toàn và sáng tạo sản phẩm số.</p>\n    <ul>\n      <li>Nhận biết khái niệm quan trọng trong bài.</li>\n      <li>Thực hành bằng ví dụ gần gũi với lớp học.</li>\n      <li>Tự đánh giá bằng câu hỏi trắc nghiệm cuối bài.</li>\n    </ul>\n    <h2>Ví dụ thực tế</h2>\n    <p>Khi tìm tài liệu học tập, em cần chọn từ khóa chính xác, kiểm tra nguồn thông tin và lưu lại kết quả theo thư mục rõ ràng.</p>\n    ",
+      "images": [
+        "https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+      ],
+      "video_url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "order": 6,
+      "quiz_id": "q701",
+      "created_by": "t001",
+      "created_at": "2026-06-02",
+      "updated_at": "2026-06-02"
+    },
+    {
+      "id": "l702",
+      "grade": "7",
+      "topic": "Bảng tính",
+      "title": "Làm quen với ô tính và công thức",
+      "theory": "\n    <h2>Mục tiêu bài học</h2>\n    <p>Trong bài <strong>Làm quen với ô tính và công thức</strong>, học sinh lớp 7 hiểu được kiến thức cốt lõi của chủ đề bảng tính và biết áp dụng vào tình huống học tập hằng ngày.</p>\n    <div class=\"note-box\">Hãy đọc chậm, thử ví dụ nhỏ và ghi lại điều em thấy thú vị nhất.</div>\n    <h2>Nội dung chính</h2>\n    <p>Tin học không chỉ là sử dụng máy tính. Môn học giúp em tổ chức thông tin, giải quyết vấn đề, giao tiếp an toàn và sáng tạo sản phẩm số.</p>\n    <ul>\n      <li>Nhận biết khái niệm quan trọng trong bài.</li>\n      <li>Thực hành bằng ví dụ gần gũi với lớp học.</li>\n      <li>Tự đánh giá bằng câu hỏi trắc nghiệm cuối bài.</li>\n    </ul>\n    <h2>Ví dụ thực tế</h2>\n    <p>Khi tìm tài liệu học tập, em cần chọn từ khóa chính xác, kiểm tra nguồn thông tin và lưu lại kết quả theo thư mục rõ ràng.</p>\n    ",
+      "images": [
+        "https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+      ],
+      "video_url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "order": 7,
+      "quiz_id": "q702",
+      "created_by": "t001",
+      "created_at": "2026-06-02",
+      "updated_at": "2026-06-02"
+    },
+    {
+      "id": "l703",
+      "grade": "7",
+      "topic": "Trình chiếu",
+      "title": "Thiết kế slide rõ ràng",
+      "theory": "\n    <h2>Mục tiêu bài học</h2>\n    <p>Trong bài <strong>Thiết kế slide rõ ràng</strong>, học sinh lớp 7 hiểu được kiến thức cốt lõi của chủ đề trình chiếu và biết áp dụng vào tình huống học tập hằng ngày.</p>\n    <div class=\"note-box\">Hãy đọc chậm, thử ví dụ nhỏ và ghi lại điều em thấy thú vị nhất.</div>\n    <h2>Nội dung chính</h2>\n    <p>Tin học không chỉ là sử dụng máy tính. Môn học giúp em tổ chức thông tin, giải quyết vấn đề, giao tiếp an toàn và sáng tạo sản phẩm số.</p>\n    <ul>\n      <li>Nhận biết khái niệm quan trọng trong bài.</li>\n      <li>Thực hành bằng ví dụ gần gũi với lớp học.</li>\n      <li>Tự đánh giá bằng câu hỏi trắc nghiệm cuối bài.</li>\n    </ul>\n    <h2>Ví dụ thực tế</h2>\n    <p>Khi tìm tài liệu học tập, em cần chọn từ khóa chính xác, kiểm tra nguồn thông tin và lưu lại kết quả theo thư mục rõ ràng.</p>\n    ",
+      "images": [
+        "https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+      ],
+      "video_url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "order": 8,
+      "quiz_id": "q703",
+      "created_by": "t001",
+      "created_at": "2026-06-02",
+      "updated_at": "2026-06-02"
+    },
+    {
+      "id": "l704",
+      "grade": "7",
+      "topic": "Thuật toán",
+      "title": "Rẽ nhánh trong thuật toán",
+      "theory": "\n    <h2>Mục tiêu bài học</h2>\n    <p>Trong bài <strong>Rẽ nhánh trong thuật toán</strong>, học sinh lớp 7 hiểu được kiến thức cốt lõi của chủ đề thuật toán và biết áp dụng vào tình huống học tập hằng ngày.</p>\n    <div class=\"note-box\">Hãy đọc chậm, thử ví dụ nhỏ và ghi lại điều em thấy thú vị nhất.</div>\n    <h2>Nội dung chính</h2>\n    <p>Tin học không chỉ là sử dụng máy tính. Môn học giúp em tổ chức thông tin, giải quyết vấn đề, giao tiếp an toàn và sáng tạo sản phẩm số.</p>\n    <ul>\n      <li>Nhận biết khái niệm quan trọng trong bài.</li>\n      <li>Thực hành bằng ví dụ gần gũi với lớp học.</li>\n      <li>Tự đánh giá bằng câu hỏi trắc nghiệm cuối bài.</li>\n    </ul>\n    <h2>Ví dụ thực tế</h2>\n    <p>Khi tìm tài liệu học tập, em cần chọn từ khóa chính xác, kiểm tra nguồn thông tin và lưu lại kết quả theo thư mục rõ ràng.</p>\n    ",
+      "images": [
+        "https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+      ],
+      "video_url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "order": 9,
+      "quiz_id": "q704",
+      "created_by": "t001",
+      "created_at": "2026-06-02",
+      "updated_at": "2026-06-02"
+    },
+    {
+      "id": "l705",
+      "grade": "7",
+      "topic": "An toàn số",
+      "title": "Bảo vệ tài khoản cá nhân",
+      "theory": "\n    <h2>Mục tiêu bài học</h2>\n    <p>Trong bài <strong>Bảo vệ tài khoản cá nhân</strong>, học sinh lớp 7 hiểu được kiến thức cốt lõi của chủ đề an toàn số và biết áp dụng vào tình huống học tập hằng ngày.</p>\n    <div class=\"note-box\">Hãy đọc chậm, thử ví dụ nhỏ và ghi lại điều em thấy thú vị nhất.</div>\n    <h2>Nội dung chính</h2>\n    <p>Tin học không chỉ là sử dụng máy tính. Môn học giúp em tổ chức thông tin, giải quyết vấn đề, giao tiếp an toàn và sáng tạo sản phẩm số.</p>\n    <ul>\n      <li>Nhận biết khái niệm quan trọng trong bài.</li>\n      <li>Thực hành bằng ví dụ gần gũi với lớp học.</li>\n      <li>Tự đánh giá bằng câu hỏi trắc nghiệm cuối bài.</li>\n    </ul>\n    <h2>Ví dụ thực tế</h2>\n    <p>Khi tìm tài liệu học tập, em cần chọn từ khóa chính xác, kiểm tra nguồn thông tin và lưu lại kết quả theo thư mục rõ ràng.</p>\n    ",
+      "images": [
+        "https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+      ],
+      "video_url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "order": 10,
+      "quiz_id": "q705",
+      "created_by": "t001",
+      "created_at": "2026-06-02",
+      "updated_at": "2026-06-02"
+    },
+    {
+      "id": "l801",
+      "grade": "8",
+      "topic": "Dữ liệu",
+      "title": "Biểu diễn dữ liệu bằng bảng",
+      "theory": "\n    <h2>Mục tiêu bài học</h2>\n    <p>Trong bài <strong>Biểu diễn dữ liệu bằng bảng</strong>, học sinh lớp 8 hiểu được kiến thức cốt lõi của chủ đề dữ liệu và biết áp dụng vào tình huống học tập hằng ngày.</p>\n    <div class=\"note-box\">Hãy đọc chậm, thử ví dụ nhỏ và ghi lại điều em thấy thú vị nhất.</div>\n    <h2>Nội dung chính</h2>\n    <p>Tin học không chỉ là sử dụng máy tính. Môn học giúp em tổ chức thông tin, giải quyết vấn đề, giao tiếp an toàn và sáng tạo sản phẩm số.</p>\n    <ul>\n      <li>Nhận biết khái niệm quan trọng trong bài.</li>\n      <li>Thực hành bằng ví dụ gần gũi với lớp học.</li>\n      <li>Tự đánh giá bằng câu hỏi trắc nghiệm cuối bài.</li>\n    </ul>\n    <h2>Ví dụ thực tế</h2>\n    <p>Khi tìm tài liệu học tập, em cần chọn từ khóa chính xác, kiểm tra nguồn thông tin và lưu lại kết quả theo thư mục rõ ràng.</p>\n    ",
+      "images": [
+        "https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+      ],
+      "video_url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "order": 11,
+      "quiz_id": "q801",
+      "created_by": "t001",
+      "created_at": "2026-06-02",
+      "updated_at": "2026-06-02"
+    },
+    {
+      "id": "l802",
+      "grade": "8",
+      "topic": "Lập trình",
+      "title": "Biến và kiểu dữ liệu trong Python",
+      "theory": "\n    <h2>Mục tiêu bài học</h2>\n    <p>Trong bài <strong>Biến và kiểu dữ liệu trong Python</strong>, học sinh lớp 8 hiểu được kiến thức cốt lõi của chủ đề lập trình và biết áp dụng vào tình huống học tập hằng ngày.</p>\n    <div class=\"note-box\">Hãy đọc chậm, thử ví dụ nhỏ và ghi lại điều em thấy thú vị nhất.</div>\n    <h2>Nội dung chính</h2>\n    <p>Tin học không chỉ là sử dụng máy tính. Môn học giúp em tổ chức thông tin, giải quyết vấn đề, giao tiếp an toàn và sáng tạo sản phẩm số.</p>\n    <ul>\n      <li>Nhận biết khái niệm quan trọng trong bài.</li>\n      <li>Thực hành bằng ví dụ gần gũi với lớp học.</li>\n      <li>Tự đánh giá bằng câu hỏi trắc nghiệm cuối bài.</li>\n    </ul>\n    <h2>Ví dụ thực tế</h2>\n    <p>Khi tìm tài liệu học tập, em cần chọn từ khóa chính xác, kiểm tra nguồn thông tin và lưu lại kết quả theo thư mục rõ ràng.</p>\n    ",
+      "images": [
+        "https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+      ],
+      "video_url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "order": 12,
+      "quiz_id": "q802",
+      "created_by": "t001",
+      "created_at": "2026-06-02",
+      "updated_at": "2026-06-02"
+    },
+    {
+      "id": "l803",
+      "grade": "8",
+      "topic": "Lập trình",
+      "title": "Vòng lặp for cơ bản",
+      "theory": "\n    <h2>Mục tiêu bài học</h2>\n    <p>Trong bài <strong>Vòng lặp for cơ bản</strong>, học sinh lớp 8 hiểu được kiến thức cốt lõi của chủ đề lập trình và biết áp dụng vào tình huống học tập hằng ngày.</p>\n    <div class=\"note-box\">Hãy đọc chậm, thử ví dụ nhỏ và ghi lại điều em thấy thú vị nhất.</div>\n    <h2>Nội dung chính</h2>\n    <p>Tin học không chỉ là sử dụng máy tính. Môn học giúp em tổ chức thông tin, giải quyết vấn đề, giao tiếp an toàn và sáng tạo sản phẩm số.</p>\n    <ul>\n      <li>Nhận biết khái niệm quan trọng trong bài.</li>\n      <li>Thực hành bằng ví dụ gần gũi với lớp học.</li>\n      <li>Tự đánh giá bằng câu hỏi trắc nghiệm cuối bài.</li>\n    </ul>\n    <h2>Ví dụ thực tế</h2>\n    <p>Khi tìm tài liệu học tập, em cần chọn từ khóa chính xác, kiểm tra nguồn thông tin và lưu lại kết quả theo thư mục rõ ràng.</p>\n    ",
+      "images": [
+        "https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+      ],
+      "video_url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "order": 13,
+      "quiz_id": "q803",
+      "created_by": "t001",
+      "created_at": "2026-06-02",
+      "updated_at": "2026-06-02"
+    },
+    {
+      "id": "l804",
+      "grade": "8",
+      "topic": "Đồ họa",
+      "title": "Thiết kế poster số",
+      "theory": "\n    <h2>Mục tiêu bài học</h2>\n    <p>Trong bài <strong>Thiết kế poster số</strong>, học sinh lớp 8 hiểu được kiến thức cốt lõi của chủ đề đồ họa và biết áp dụng vào tình huống học tập hằng ngày.</p>\n    <div class=\"note-box\">Hãy đọc chậm, thử ví dụ nhỏ và ghi lại điều em thấy thú vị nhất.</div>\n    <h2>Nội dung chính</h2>\n    <p>Tin học không chỉ là sử dụng máy tính. Môn học giúp em tổ chức thông tin, giải quyết vấn đề, giao tiếp an toàn và sáng tạo sản phẩm số.</p>\n    <ul>\n      <li>Nhận biết khái niệm quan trọng trong bài.</li>\n      <li>Thực hành bằng ví dụ gần gũi với lớp học.</li>\n      <li>Tự đánh giá bằng câu hỏi trắc nghiệm cuối bài.</li>\n    </ul>\n    <h2>Ví dụ thực tế</h2>\n    <p>Khi tìm tài liệu học tập, em cần chọn từ khóa chính xác, kiểm tra nguồn thông tin và lưu lại kết quả theo thư mục rõ ràng.</p>\n    ",
+      "images": [
+        "https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+      ],
+      "video_url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "order": 14,
+      "quiz_id": "q804",
+      "created_by": "t001",
+      "created_at": "2026-06-02",
+      "updated_at": "2026-06-02"
+    },
+    {
+      "id": "l805",
+      "grade": "8",
+      "topic": "Đạo đức số",
+      "title": "Bản quyền nội dung số",
+      "theory": "\n    <h2>Mục tiêu bài học</h2>\n    <p>Trong bài <strong>Bản quyền nội dung số</strong>, học sinh lớp 8 hiểu được kiến thức cốt lõi của chủ đề đạo đức số và biết áp dụng vào tình huống học tập hằng ngày.</p>\n    <div class=\"note-box\">Hãy đọc chậm, thử ví dụ nhỏ và ghi lại điều em thấy thú vị nhất.</div>\n    <h2>Nội dung chính</h2>\n    <p>Tin học không chỉ là sử dụng máy tính. Môn học giúp em tổ chức thông tin, giải quyết vấn đề, giao tiếp an toàn và sáng tạo sản phẩm số.</p>\n    <ul>\n      <li>Nhận biết khái niệm quan trọng trong bài.</li>\n      <li>Thực hành bằng ví dụ gần gũi với lớp học.</li>\n      <li>Tự đánh giá bằng câu hỏi trắc nghiệm cuối bài.</li>\n    </ul>\n    <h2>Ví dụ thực tế</h2>\n    <p>Khi tìm tài liệu học tập, em cần chọn từ khóa chính xác, kiểm tra nguồn thông tin và lưu lại kết quả theo thư mục rõ ràng.</p>\n    ",
+      "images": [
+        "https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+      ],
+      "video_url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "order": 15,
+      "quiz_id": "q805",
+      "created_by": "t001",
+      "created_at": "2026-06-02",
+      "updated_at": "2026-06-02"
+    },
+    {
+      "id": "l901",
+      "grade": "9",
+      "topic": "Web",
+      "title": "Cấu trúc trang HTML",
+      "theory": "\n    <h2>Mục tiêu bài học</h2>\n    <p>Trong bài <strong>Cấu trúc trang HTML</strong>, học sinh lớp 9 hiểu được kiến thức cốt lõi của chủ đề web và biết áp dụng vào tình huống học tập hằng ngày.</p>\n    <div class=\"note-box\">Hãy đọc chậm, thử ví dụ nhỏ và ghi lại điều em thấy thú vị nhất.</div>\n    <h2>Nội dung chính</h2>\n    <p>Tin học không chỉ là sử dụng máy tính. Môn học giúp em tổ chức thông tin, giải quyết vấn đề, giao tiếp an toàn và sáng tạo sản phẩm số.</p>\n    <ul>\n      <li>Nhận biết khái niệm quan trọng trong bài.</li>\n      <li>Thực hành bằng ví dụ gần gũi với lớp học.</li>\n      <li>Tự đánh giá bằng câu hỏi trắc nghiệm cuối bài.</li>\n    </ul>\n    <h2>Ví dụ thực tế</h2>\n    <p>Khi tìm tài liệu học tập, em cần chọn từ khóa chính xác, kiểm tra nguồn thông tin và lưu lại kết quả theo thư mục rõ ràng.</p>\n    ",
+      "images": [
+        "https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+      ],
+      "video_url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "order": 16,
+      "quiz_id": "q901",
+      "created_by": "t001",
+      "created_at": "2026-06-02",
+      "updated_at": "2026-06-02"
+    },
+    {
+      "id": "l902",
+      "grade": "9",
+      "topic": "Web",
+      "title": "Trang trí bằng CSS",
+      "theory": "\n    <h2>Mục tiêu bài học</h2>\n    <p>Trong bài <strong>Trang trí bằng CSS</strong>, học sinh lớp 9 hiểu được kiến thức cốt lõi của chủ đề web và biết áp dụng vào tình huống học tập hằng ngày.</p>\n    <div class=\"note-box\">Hãy đọc chậm, thử ví dụ nhỏ và ghi lại điều em thấy thú vị nhất.</div>\n    <h2>Nội dung chính</h2>\n    <p>Tin học không chỉ là sử dụng máy tính. Môn học giúp em tổ chức thông tin, giải quyết vấn đề, giao tiếp an toàn và sáng tạo sản phẩm số.</p>\n    <ul>\n      <li>Nhận biết khái niệm quan trọng trong bài.</li>\n      <li>Thực hành bằng ví dụ gần gũi với lớp học.</li>\n      <li>Tự đánh giá bằng câu hỏi trắc nghiệm cuối bài.</li>\n    </ul>\n    <h2>Ví dụ thực tế</h2>\n    <p>Khi tìm tài liệu học tập, em cần chọn từ khóa chính xác, kiểm tra nguồn thông tin và lưu lại kết quả theo thư mục rõ ràng.</p>\n    ",
+      "images": [
+        "https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+      ],
+      "video_url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "order": 17,
+      "quiz_id": "q902",
+      "created_by": "t001",
+      "created_at": "2026-06-02",
+      "updated_at": "2026-06-02"
+    },
+    {
+      "id": "l903",
+      "grade": "9",
+      "topic": "Cơ sở dữ liệu",
+      "title": "Khái niệm bảng và bản ghi",
+      "theory": "\n    <h2>Mục tiêu bài học</h2>\n    <p>Trong bài <strong>Khái niệm bảng và bản ghi</strong>, học sinh lớp 9 hiểu được kiến thức cốt lõi của chủ đề cơ sở dữ liệu và biết áp dụng vào tình huống học tập hằng ngày.</p>\n    <div class=\"note-box\">Hãy đọc chậm, thử ví dụ nhỏ và ghi lại điều em thấy thú vị nhất.</div>\n    <h2>Nội dung chính</h2>\n    <p>Tin học không chỉ là sử dụng máy tính. Môn học giúp em tổ chức thông tin, giải quyết vấn đề, giao tiếp an toàn và sáng tạo sản phẩm số.</p>\n    <ul>\n      <li>Nhận biết khái niệm quan trọng trong bài.</li>\n      <li>Thực hành bằng ví dụ gần gũi với lớp học.</li>\n      <li>Tự đánh giá bằng câu hỏi trắc nghiệm cuối bài.</li>\n    </ul>\n    <h2>Ví dụ thực tế</h2>\n    <p>Khi tìm tài liệu học tập, em cần chọn từ khóa chính xác, kiểm tra nguồn thông tin và lưu lại kết quả theo thư mục rõ ràng.</p>\n    ",
+      "images": [
+        "https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+      ],
+      "video_url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "order": 18,
+      "quiz_id": "q903",
+      "created_by": "t001",
+      "created_at": "2026-06-02",
+      "updated_at": "2026-06-02"
+    },
+    {
+      "id": "l904",
+      "grade": "9",
+      "topic": "Lập trình",
+      "title": "Hàm trong Python",
+      "theory": "\n    <h2>Mục tiêu bài học</h2>\n    <p>Trong bài <strong>Hàm trong Python</strong>, học sinh lớp 9 hiểu được kiến thức cốt lõi của chủ đề lập trình và biết áp dụng vào tình huống học tập hằng ngày.</p>\n    <div class=\"note-box\">Hãy đọc chậm, thử ví dụ nhỏ và ghi lại điều em thấy thú vị nhất.</div>\n    <h2>Nội dung chính</h2>\n    <p>Tin học không chỉ là sử dụng máy tính. Môn học giúp em tổ chức thông tin, giải quyết vấn đề, giao tiếp an toàn và sáng tạo sản phẩm số.</p>\n    <ul>\n      <li>Nhận biết khái niệm quan trọng trong bài.</li>\n      <li>Thực hành bằng ví dụ gần gũi với lớp học.</li>\n      <li>Tự đánh giá bằng câu hỏi trắc nghiệm cuối bài.</li>\n    </ul>\n    <h2>Ví dụ thực tế</h2>\n    <p>Khi tìm tài liệu học tập, em cần chọn từ khóa chính xác, kiểm tra nguồn thông tin và lưu lại kết quả theo thư mục rõ ràng.</p>\n    ",
+      "images": [
+        "https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+      ],
+      "video_url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "order": 19,
+      "quiz_id": "q904",
+      "created_by": "t001",
+      "created_at": "2026-06-02",
+      "updated_at": "2026-06-02"
+    },
+    {
+      "id": "l905",
+      "grade": "9",
+      "topic": "Nghề nghiệp CNTT",
+      "title": "Bản đồ nghề công nghệ thông tin",
+      "theory": "\n    <h2>Mục tiêu bài học</h2>\n    <p>Trong bài <strong>Bản đồ nghề công nghệ thông tin</strong>, học sinh lớp 9 hiểu được kiến thức cốt lõi của chủ đề nghề nghiệp cntt và biết áp dụng vào tình huống học tập hằng ngày.</p>\n    <div class=\"note-box\">Hãy đọc chậm, thử ví dụ nhỏ và ghi lại điều em thấy thú vị nhất.</div>\n    <h2>Nội dung chính</h2>\n    <p>Tin học không chỉ là sử dụng máy tính. Môn học giúp em tổ chức thông tin, giải quyết vấn đề, giao tiếp an toàn và sáng tạo sản phẩm số.</p>\n    <ul>\n      <li>Nhận biết khái niệm quan trọng trong bài.</li>\n      <li>Thực hành bằng ví dụ gần gũi với lớp học.</li>\n      <li>Tự đánh giá bằng câu hỏi trắc nghiệm cuối bài.</li>\n    </ul>\n    <h2>Ví dụ thực tế</h2>\n    <p>Khi tìm tài liệu học tập, em cần chọn từ khóa chính xác, kiểm tra nguồn thông tin và lưu lại kết quả theo thư mục rõ ràng.</p>\n    ",
+      "images": [
+        "https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+      ],
+      "video_url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "order": 20,
+      "quiz_id": "q905",
+      "created_by": "t001",
+      "created_at": "2026-06-02",
+      "updated_at": "2026-06-02"
+    }
+  ]
+}

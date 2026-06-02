@@ -1,0 +1,42 @@
+{
+  "assignments": [
+    {
+      "id": "la001",
+      "teacher_id": "t001",
+      "lab_type": "python",
+      "title": "In bảng cửu chương",
+      "description": "Viết chương trình in bảng cửu chương từ 2 đến 9.",
+      "deadline": "2026-12-31T23:59",
+      "grades": [
+        "8",
+        "9"
+      ],
+      "created_at": "2026-06-02T19:05:55"
+    },
+    {
+      "id": "la002",
+      "teacher_id": "t001",
+      "lab_type": "html",
+      "title": "Trang giới thiệu bản thân",
+      "description": "Tạo trang HTML có tiêu đề, ảnh minh họa và ba đoạn văn.",
+      "deadline": "2026-12-31T23:59",
+      "grades": [
+        "9"
+      ],
+      "created_at": "2026-06-02T19:05:55"
+    },
+    {
+      "id": "la003",
+      "teacher_id": "t001",
+      "lab_type": "scratch",
+      "title": "Mèo kể chuyện",
+      "description": "Tạo dự án Scratch có nhân vật, lời thoại và chuyển cảnh.",
+      "deadline": "2026-12-31T23:59",
+      "grades": [
+        "6",
+        "7"
+      ],
+      "created_at": "2026-06-02T19:05:55"
+    }
+  ]
+}

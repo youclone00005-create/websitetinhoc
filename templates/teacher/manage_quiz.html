@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Quản lý trắc nghiệm{% endblock %}
+{% block content %}
+<section class="content-stack">
+  <div class="page-heading"><span class="eyebrow">Trắc nghiệm</span><h1>{{ lesson.title }}</h1></div>
+  <div class="two-col">
+    <form class="panel" method="post"><h2>Thêm câu hỏi</h2><input type="hidden" name="action" value="create"><label>Câu hỏi<textarea name="question" rows="3" required></textarea></label><label>Đáp án A<input name="option_a" required></label><label>Đáp án B<input name="option_b" required></label><label>Đáp án C<input name="option_c" required></label><label>Đáp án D<input name="option_d" required></label><label>Đáp án đúng<select name="answer"><option>A</option><option>B</option><option>C</option><option>D</option></select></label><label>Giải thích<textarea name="explanation" rows="3"></textarea></label><button class="btn-primary full">Lưu câu hỏi</button></form>
+    <section class="panel"><h2>Câu hỏi hiện tại</h2>{% for question in quiz.questions %}<article class="answer-row"><strong>{{ question.question }}</strong><p>{{ question.options|join(" | ") }}</p><span>Đáp án: {{ question.answer }}</span><form method="post"><input type="hidden" name="action" value="delete"><input type="hidden" name="question_id" value="{{ question.id }}"><button class="btn-ghost small">Xóa</button></form></article>{% else %}<p>Chưa có câu hỏi.</p>{% endfor %}</section>
+  </div>
+</section>
+{% endblock %}

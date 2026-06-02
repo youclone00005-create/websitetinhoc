@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Đang chơi Triệu phú{% endblock %}
+{% block body_class %}immersive-game{% endblock %}
+{% block main_class %}game-play-shell{% endblock %}
+{% block content %}
+<section class="millionaire-play" data-millionaire>
+  <header class="game-play-head">
+    <a class="brand" href="{{ url_for('game.hub') }}"><span>PIXEL</span> GAME</a>
+    <a class="btn-ghost small" href="{{ url_for('game.millionaire_quit') }}">❌ Bỏ cuộc</a>
+  </header>
+  <div class="timer-line"><span data-millionaire-timer>30s</span><b data-millionaire-timer-bar></b></div>
+  <div class="millionaire-status">
+    <span>Câu <b data-q-number>{{ q_number }}</b> / {{ total }}</span>
+    <span>💰 Đang có: <b data-score>{{ "{:,}".format(score) }}</b> điểm</span>
+  </div>
+  <article class="millionaire-question">
+    <h1 data-question-text>{{ question.question }}</h1>
+    <div class="answer-grid" data-answer-grid>
+      {% for option in question.options %}
+        <button class="answer-btn" data-answer-index="{{ loop.index0 }}"><strong>{{ ["A","B","C","D"][loop.index0] }}.</strong> <span>{{ option }}</span></button>
+      {% endfor %}
+    </div>
+  </article>
+  <div class="lifeline-row">
+    <button data-lifeline="fifty_fifty">50:50</button>
+    <button data-lifeline="ask_class">🙋 Hỏi lớp</button>
+    <button data-lifeline="call_friend">📞 Gọi bạn</button>
+  </div>
+  <div class="prize-ladder">
+    {% for prize in prizes %}
+      <span class="{{ 'current' if loop.index == q_number else '' }} {{ 'safe' if loop.index0 in safe_points else '' }}">{{ "{:,}".format(prize) }}</span>
+    {% endfor %}
+  </div>
+  <dialog class="game-modal" data-game-modal><div data-modal-content></div><button class="btn-primary small" data-close-modal>Đã hiểu</button></dialog>
+</section>
+{% endblock %}

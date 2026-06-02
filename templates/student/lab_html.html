@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Lab HTML{% endblock %}
+{% block content %}
+<section class="lab-workspace">
+  <form class="panel" method="post">
+    <h1>Lab HTML</h1>
+    <label>Bài tập<select name="assignment_id">{% for item in assignments %}<option value="{{ item.id }}">{{ item.title }}</option>{% endfor %}</select></label>
+    <div class="toolbar"><button type="button" data-insert="<strong></strong>">B</button><button type="button" data-insert="<em></em>">I</button><button type="button" data-insert="<a href=''></a>"><i class="fa-solid fa-link"></i></button></div>
+    <textarea class="code-editor" name="html" data-html-code rows="16"><h1>Xin chào</h1>
+<p>Đây là trang giới thiệu của em.</p></textarea>
+    <button class="btn-primary full" type="submit">Nộp bài</button>
+  </form>
+  <section class="panel"><h2>Preview</h2><iframe class="html-preview" data-html-preview></iframe></section>
+</section>
+{% endblock %}

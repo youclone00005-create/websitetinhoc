@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block title %}Hướng nghiệp CNTT{% endblock %}
+{% block content %}
+<section class="content-stack">
+  <div class="page-heading career-hero"><span class="eyebrow">Hướng nghiệp</span><h1>🧭 Khám phá Nghề nghiệp CNTT</h1><a class="btn-primary" href="{{ url_for('student.career_quiz') }}">Làm trắc nghiệm nghề nghiệp</a></div>
+  <div class="feature-grid">{% for career in careers %}<article class="feature-card"><i class="fa-solid fa-compass"></i><h3>{{ career.name }}</h3><p>{{ career.description }}</p><span>{{ career.salary }}</span><div>{% for skill in career.skills %}<span class="topic-pill">{{ skill }}</span>{% endfor %}</div></article>{% endfor %}</div>
+</section>
+{% endblock %}

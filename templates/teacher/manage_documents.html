@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Quản lý tài liệu{% endblock %}
+{% block content %}
+<section class="content-stack">
+  <div class="page-heading"><span class="eyebrow">Quản lý</span><h1>Kho tài liệu</h1></div>
+  <div class="two-col">
+    <form class="panel" method="post"><h2>Thêm tài liệu</h2><input type="hidden" name="action" value="create"><label>Tên tài liệu<input name="title" required></label><label>Loại<select name="type"><option value="pdf">PDF</option><option value="video">Video YouTube</option><option value="drive">Google Drive</option><option value="exam">Bộ đề</option><option value="project">Dự án mẫu</option></select></label><label>Link URL<input name="url" required></label><label>Lớp áp dụng<div class="check-row">{% for grade in ["6","7","8","9"] %}<label><input type="checkbox" name="grades" value="{{ grade }}"> {{ grade }}</label>{% endfor %}</div></label><label>Mô tả<textarea name="description" rows="4"></textarea></label><button class="btn-primary full">Lưu tài liệu</button></form>
+    <section class="panel"><h2>Danh sách tài liệu</h2><div class="table-wrap"><table><tr><th>Tên</th><th>Lớp</th><th>Loại</th><th>Link</th><th></th></tr>{% for doc in documents %}<tr><td>{{ doc.title }}</td><td>{{ doc.grades|join(",") }}</td><td>{{ doc.type }}</td><td><a href="{{ doc.url }}" target="_blank">Mở</a></td><td>{% if doc.uploaded_by == user.id %}<form method="post"><input type="hidden" name="action" value="delete"><input type="hidden" name="document_id" value="{{ doc.id }}"><button>Xóa</button></form>{% endif %}</td></tr>{% endfor %}</table></div></section>
+  </div>
+</section>
+{% endblock %}

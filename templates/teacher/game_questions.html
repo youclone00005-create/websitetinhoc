@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% block title %}Quản lý câu hỏi Game{% endblock %}
+{% block content %}
+<section class="content-stack">
+  <div class="page-heading">
+    <span class="eyebrow">Game</span>
+    <h1>Ngân hàng câu hỏi Triệu phú</h1>
+  </div>
+  <div class="two-col">
+    <form class="panel" method="post">
+      <h2>{{ "Sửa câu hỏi" if edit_question else "Thêm câu hỏi" }}</h2>
+      <input type="hidden" name="action" value="{{ 'update' if edit_question else 'create' }}">
+      <input type="hidden" name="question_id" value="{{ edit_question.id if edit_question else '' }}">
+      <label>Lớp
+        <select name="grade">
+          {% for grade in ["6","7","8","9"] %}
+            <option value="{{ grade }}" {{ "selected" if edit_question and edit_question.grade == grade else "" }}>Lớp {{ grade }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <label>Độ khó
+        <select name="difficulty">
+          {% for value, label in [("easy","Dễ"),("medium","Trung bình"),("hard","Khó")] %}
+            <option value="{{ value }}" {{ "selected" if edit_question and edit_question.difficulty == value else "" }}>{{ label }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <label>Chủ đề<input name="topic" value="{{ edit_question.topic if edit_question else '' }}"></label>
+      <label>Câu hỏi<textarea name="question" rows="3" required>{{ edit_question.question if edit_question else '' }}</textarea></label>
+      {% set opts = edit_question.options if edit_question else ["", "", "", ""] %}
+      <label>Đáp án A<input name="option_a" value="{{ opts[0] }}" required></label>
+      <label>Đáp án B<input name="option_b" value="{{ opts[1] }}" required></label>
+      <label>Đáp án C<input name="option_c" value="{{ opts[2] }}" required></label>
+      <label>Đáp án D<input name="option_d" value="{{ opts[3] }}" required></label>
+      <label>Đáp án đúng
+        <select name="correct_index">
+          {% for index in range(4) %}
+            <option value="{{ index }}" {{ "selected" if edit_question and edit_question.correct_index == index else "" }}>{{ ["A","B","C","D"][index] }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <label>Giải thích<textarea name="explanation" rows="3">{{ edit_question.explanation if edit_question else '' }}</textarea></label>
+      <button class="btn-primary full">Lưu câu hỏi</button>
+    </form>
+    <section class="panel">
+      <h2>Danh sách câu hỏi</h2>
+      <form class="filter-row">
+        <select name="grade"><option value="">Tất cả lớp</option>{% for grade in ["6","7","8","9"] %}<option value="{{ grade }}">Lớp {{ grade }}</option>{% endfor %}</select>
+        <select name="difficulty"><option value="">Tất cả độ khó</option><option value="easy">Dễ</option><option value="medium">Trung bình</option><option value="hard">Khó</option></select>
+        <button class="btn-ghost small">Lọc</button>
+      </form>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Lớp</th><th>Độ khó</th><th>Câu hỏi</th><th>Đúng</th><th></th></tr>
+          {% for question in questions %}
+            <tr>
+              <td>{{ question.grade }}</td>
+              <td>{{ question.difficulty }}</td>
+              <td>{{ question.question }}</td>
+              <td>{{ ["A","B","C","D"][question.correct_index] }}</td>
+              <td>
+                <a href="{{ url_for('teacher.game_questions', edit=question.id) }}">Sửa</a>
+                <form class="inline-form" method="post">
+                  <input type="hidden" name="action" value="delete">
+                  <input type="hidden" name="question_id" value="{{ question.id }}">
+                  <button>Xóa</button>
+                </form>
+              </td>
+            </tr>
+          {% endfor %}
+        </table>
+      </div>
+    </section>
+  </div>
+</section>
+{% endblock %}

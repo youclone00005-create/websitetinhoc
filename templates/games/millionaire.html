@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Ai là triệu phú Tin học{% endblock %}
+{% block content %}
+<section class="game-intro millionaire-stage">
+  <a class="btn-ghost small" href="{{ url_for('game.hub') }}">← Về Game Hub</a>
+  <div class="game-hero">
+    <span class="eyebrow gold">Game show kiến thức</span>
+    <h1>💰 Ai là triệu phú Tin học</h1>
+    <p>Chọn cấp độ, trả lời 15 câu và leo thang đến 10.000.000 điểm.</p>
+  </div>
+  <section class="panel">
+    <h2>Chọn cấp độ</h2>
+    <div class="tab-buttons inline">
+      {% for grade in ["6","7","8","9"] %}<a href="{{ url_for('game.millionaire_play', grade=grade) }}">Lớp {{ grade }}</a>{% endfor %}
+      <a class="active" href="{{ url_for('game.millionaire_play', grade='all') }}">Tổng hợp tất cả</a>
+    </div>
+  </section>
+  <div class="two-col">
+    <section class="panel">
+      <h2>Luật chơi</h2>
+      <details open><summary>15 câu hỏi từ dễ đến khó</summary><p>5 câu dễ, 6 câu trung bình, 4 câu khó.</p></details>
+      <details open><summary>3 quyền trợ giúp</summary><p>50:50, hỏi cả lớp và gọi bạn thân.</p></details>
+      <details open><summary>Mốc an toàn</summary><p>Câu 5 và câu 10 giúp bảo toàn điểm khi trả lời sai.</p></details>
+    </section>
+    <section class="panel">
+      <h2>Điểm cao của bạn</h2>
+      <p class="big-number">{{ "{:,}".format(personal_best) }}</p>
+      <h3>Top 3</h3>
+      {% for row in top_three %}<p class="rank-row"><b>{{ loop.index }}</b>{{ row.user_name }}<span>{{ "{:,}".format(row.score) }}</span></p>{% else %}<p>Chưa có điểm cao.</p>{% endfor %}
+    </section>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}Khu Vực Game{% endblock %}
+{% block content %}
+<section class="game-shell">
+  <a class="btn-ghost small" href="{{ url_for('student.dashboard') }}">← Quay về Dashboard</a>
+  <div class="game-hero">
+    <span class="eyebrow">Học qua trò chơi</span>
+    <h1>🎮 Khu Vực Game</h1>
+    <p>Vừa vui vừa ghi điểm XP với các thử thách Tin học THCS.</p>
+  </div>
+  <div class="game-card-grid">
+    <article class="game-card millionaire-card">
+      <i class="fa-solid fa-coins"></i>
+      <h2>Ai là triệu phú Tin học</h2>
+      <p>15 câu hỏi leo thang điểm, 3 quyền trợ giúp và mốc an toàn.</p>
+      <div class="game-meta"><span>{{ question_count }} câu hỏi</span><span>Điểm cao: {{ "{:,}".format(personal_best.millionaire) }}</span></div>
+      <a class="btn-primary" href="{{ url_for('game.millionaire_intro') }}">🚀 Chơi ngay</a>
+    </article>
+    <article class="game-card virus-card">
+      <i class="fa-solid fa-bug"></i>
+      <h2>Truy tìm Virus Máy tính</h2>
+      <p>Dò virus trên lưới ô, cắm cờ và học kiến thức bảo mật.</p>
+      <div class="game-meta"><span>{{ map_count }} bản đồ</span><span>{{ personal_best.virus_wins }} lần thắng</span></div>
+      <a class="btn-primary" href="{{ url_for('game.virus_intro') }}">🚀 Chơi ngay</a>
+    </article>
+  </div>
+  <div class="two-col">
+    <section class="panel">
+      <h2>Top 5 Triệu phú</h2>
+      {% for row in leaderboard.millionaire %}<p class="rank-row"><b>{{ loop.index }}</b>{{ row.user_name }}<span>{{ "{:,}".format(row.score) }}</span></p>{% else %}<p>Chưa có lượt chơi.</p>{% endfor %}
+    </section>
+    <section class="panel">
+      <h2>Top 5 Virus Hunter</h2>
+      {% for row in leaderboard.virus %}<p class="rank-row"><b>{{ loop.index }}</b>{{ row.user_name }}<span>{{ row.wins }} thắng</span></p>{% else %}<p>Chưa có lượt thắng.</p>{% endfor %}
+    </section>
+  </div>
+  <section class="panel">
+    <h2>Thành tích cá nhân</h2>
+    <span class="badge-earned">🎮 Người chơi mới</span>
+    <span class="badge-earned">💰 Triệu phú Tin học</span>
+    <span class="badge-earned">🛡 Thợ săn Virus</span>
+    <a class="btn-ghost small" href="{{ url_for('game.leaderboard') }}">Xem bảng xếp hạng đầy đủ</a>
+  </section>
+</section>
+{% endblock %}

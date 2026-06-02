@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Virus Hunter{% endblock %}
+{% block content %}
+<section class="game-intro virus-stage">
+  <a class="btn-ghost small" href="{{ url_for('game.hub') }}">← Về Game Hub</a>
+  <div class="game-hero">
+    <span class="eyebrow danger">Bảo mật máy tính</span>
+    <h1>🦠 VIRUS HUNTER</h1>
+    <p>Bảo vệ máy tính bằng suy luận: click mở ô, Shift+Click để cắm cờ.</p>
+  </div>
+  <div class="difficulty-grid">
+    <a class="panel" href="{{ url_for('game.virus_play', difficulty='easy') }}"><h2>🟢 Dễ</h2><p>Lưới 6×6, 5 virus</p></a>
+    <a class="panel" href="{{ url_for('game.virus_play', difficulty='medium') }}"><h2>🟡 Trung bình</h2><p>Lưới 8×8, 10 virus</p></a>
+    <a class="panel" href="{{ url_for('game.virus_play', difficulty='hard') }}"><h2>🔴 Khó</h2><p>Lưới 10×10, 18 virus</p></a>
+  </div>
+  <div class="two-col">
+    <section class="panel"><h2>Hướng dẫn</h2><p>🖱 Click = mở ô</p><p>🚩 Shift+Click = đặt cờ</p><p>🔢 Số = số virus xung quanh</p><p>📖 Đọc gợi ý bảo mật để suy luận.</p></section>
+    <section class="panel"><h2>Thống kê cá nhân</h2><p>Thắng: {{ stats.virus_wins }}</p><p>Lượt chơi: {{ stats.virus_plays }}</p><p>Tỷ lệ: {{ win_rate }}%</p></section>
+  </div>
+</section>
+{% endblock %}

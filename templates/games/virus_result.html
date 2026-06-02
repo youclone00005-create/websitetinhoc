@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Kết quả Virus Hunter{% endblock %}
+{% block content %}
+<section class="quiz-shell">
+  <article class="panel result-card game-result {{ 'win' if result.won else 'lose' }}">
+    <h1>{{ "VIRUS ĐÃ BỊ TIÊU DIỆT!" if result.won else "MÁY TÍNH BỊ NHIỄM VIRUS!" }}</h1>
+    <p>Thời gian: {{ result.elapsed_text }} • Độ khó: {{ result.difficulty }}</p>
+    <p>XP nhận được: +{{ result.xp }}</p>
+    <div class="hero-actions">
+      <a class="btn-primary" href="{{ url_for('game.virus_intro') }}">🔄 Chơi lại</a>
+      <a class="btn-ghost" href="{{ url_for('game.hub') }}">🏠 Về Hub</a>
+    </div>
+  </article>
+  <section class="panel"><h2>Kiến thức hôm nay</h2>{% for clue in clues %}<p class="timeline"><i class="fa-solid fa-shield-halved"></i>{{ clue.content }}</p>{% endfor %}</section>
+  <section class="panel"><h2>Top 5 Virus Hunter</h2>{% for row in leaderboard %}<p class="rank-row"><b>{{ loop.index }}</b>{{ row.user_name }}<span>{{ row.wins }} thắng</span></p>{% endfor %}</section>
+</section>
+{% endblock %}

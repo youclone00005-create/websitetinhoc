@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Đang chơi Virus Hunter{% endblock %}
+{% block body_class %}immersive-game{% endblock %}
+{% block main_class %}game-play-shell{% endblock %}
+{% block content %}
+<section class="virus-play" data-virus-game data-rows="{{ rows }}" data-cols="{{ cols }}" data-total-virus="{{ n_virus }}">
+  <header class="game-play-head">
+    <a class="brand" href="{{ url_for('game.hub') }}"><span>🦠 VIRUS</span> HUNTER</a>
+    <div><a class="btn-ghost small" href="{{ url_for('game.virus_intro') }}">🏳 Bỏ cuộc</a> <span class="btn-ghost small" data-virus-clock>00:00</span></div>
+  </header>
+  <div class="virus-layout">
+    <div class="virus-grid" data-virus-grid style="--rows: {{ rows }}; --cols: {{ cols }};">
+      {% for index in range(rows * cols) %}<button class="virus-cell hidden" data-cell="{{ index }}">?</button>{% endfor %}
+    </div>
+    <aside class="panel">
+      <h2>Thông số</h2>
+      <p>Độ khó: {{ difficulty }}</p>
+      <p>Virus còn: <span data-virus-left>{{ n_virus }}</span>/{{ n_virus }}</p>
+      <p>Ô đã mở: <span data-opened-count>0</span></p>
+      <p>Cờ đã đặt: <span data-flag-count>0</span></p>
+      <h2>Gợi ý kỹ thuật</h2>
+      {% for clue in clues %}<p class="timeline"><i class="fa-solid fa-shield-virus"></i>{{ clue.content }}</p>{% endfor %}
+    </aside>
+  </div>
+</section>
+{% endblock %}

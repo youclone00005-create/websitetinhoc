@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Quản lý thi đấu{% endblock %}
+{% block content %}
+<section class="content-stack">
+  <div class="page-heading"><span class="eyebrow">Thi đấu</span><h1>Quản lý bài lập trình</h1></div>
+  <div class="two-col">
+    <form class="panel" method="post"><h2>Thêm bài tập</h2><input type="hidden" name="action" value="create"><label>Tên bài<input name="title" required></label><label>Độ khó<select name="difficulty"><option value="easy">Dễ</option><option value="medium">Trung bình</option><option value="hard">Khó</option></select></label><label>Mô tả<textarea name="description" rows="4"></textarea></label><label>Input<textarea name="input_format" rows="2"></textarea></label><label>Output<textarea name="output_format" rows="2"></textarea></label><label>Ví dụ input<textarea name="example_input" rows="2"></textarea></label><label>Ví dụ output<textarea name="example_output" rows="2"></textarea></label><label>Test input<textarea name="test_input" rows="2"></textarea></label><label>Test output<textarea name="test_output" rows="2"></textarea></label><label>Tag<input name="tags" placeholder="vòng lặp, mảng"></label><label>Điểm<input name="points" type="number" value="10"></label><button class="btn-primary full">Lưu bài</button></form>
+    <section class="panel"><h2>Bài tập</h2>{% for problem in problems %}<article class="answer-row"><strong>{{ problem.title }}</strong><p>{{ problem.difficulty }} • {{ problem.points }} điểm</p><form method="post"><input type="hidden" name="action" value="delete"><input type="hidden" name="problem_id" value="{{ problem.id }}"><button class="btn-ghost small">Xóa</button></form></article>{% endfor %}<h2>Bài nộp</h2>{% for item in submissions %}<p>{{ students.get(item.student_id, {}).get("name", item.student_id) }} • {{ item.language }} • {{ item.result }} • {{ item.points }}đ</p>{% endfor %}</section>
+  </div>
+</section>
+{% endblock %}

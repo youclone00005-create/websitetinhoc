@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}{{ lab_name }}{% endblock %}
+{% block content %}
+<section class="content-stack">
+  <div class="page-heading"><span class="eyebrow">Phòng Lab</span><h1>{{ lab_name }}</h1></div>
+  <div class="two-col">
+    <article class="panel"><h2>Hướng dẫn</h2><p>Đọc yêu cầu, thực hiện từng bước và nộp câu trả lời hoặc checklist để giáo viên nhận xét.</p>{% for item in assignments %}<details open><summary>{{ item.title }}</summary><p>{{ item.description }}</p><p>Deadline: {{ item.deadline }}</p></details>{% endfor %}</article>
+    <form class="panel" method="post"><h2>Nộp bài</h2><label>Bài tập<select name="assignment_id">{% for item in assignments %}<option value="{{ item.id }}">{{ item.title }}</option>{% endfor %}</select></label><label>Câu trả lời<textarea name="answer" rows="8"></textarea></label><button class="btn-primary full">Nộp bài</button></form>
+  </div>
+</section>
+{% endblock %}
