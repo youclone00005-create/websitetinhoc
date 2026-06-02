@@ -1,29 +1,344 @@
 {% extends "base.html" %}
+
 {% block title %}Đăng nhập - PIXEL EDU{% endblock %}
+
 {% block content %}
+<style>
+  /* ==========================================================================
+     DESIGN SYSTEM & LAYOUT RE-DESIGN
+     ========================================================================== */
+  :root {
+    --primary: #4f46e5;
+    --primary-hover: #4338ca;
+    --accent: #f95738;
+    --accent-hover: #e04627;
+    --text-main: #475569;
+    --text-title: #0f172a;
+    --bg-light: #f8fafc;
+    --bg-white: #ffffff;
+    --border-color: #e2e8f0;
+    --radius-lg: 16px;
+    --radius-md: 12px;
+    --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
+    --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Bố cục tổng thể chia đôi màn hình siêu mượt */
+  .auth-layout {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    background-color: var(--bg-white);
+    color: var(--text-main);
+  }
+
+  /* ==========================================================================
+     CỘT TRÁI: KHỐI NGHỆ THUẬT VÀ TRỰC QUAN (.auth-art)
+     ========================================================================== */
+  .auth-art {
+    background: radial-gradient(100% 100% at 100% 50%, rgba(79, 70, 229, 0.07) 0%, rgba(255, 255, 255, 0) 100%), var(--bg-light);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 80px;
+    position: relative;
+    border-right: 1px solid var(--border-color);
+  }
+
+  /* Hiệu ứng Orbit tinh tế cho Icon Laptop */
+  .code-orbit {
+    width: 64px;
+    height: 64px;
+    background: var(--bg-white);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 12px 20px -3px rgba(79, 70, 229, 0.12);
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.75rem;
+    color: var(--primary);
+    margin-bottom: 32px;
+    position: relative;
+  }
+  
+  .code-orbit::after {
+    content: '';
+    position: absolute;
+    inset: -4px;
+    border-radius: calc(var(--radius-md) + 4px);
+    border: 2px dashed rgba(79, 70, 229, 0.2);
+    animation: rotateOrbit 20s linear infinite;
+  }
+
+  @keyframes rotateOrbit {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  .auth-art h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--text-title);
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+    margin: 0 0 16px 0;
+  }
+
+  .auth-art p {
+    font-size: 1.1rem;
+    color: var(--text-main);
+    line-height: 1.6;
+    max-width: 440px;
+    margin: 0;
+  }
+
+  /* Decor bổ sung cho chân trang bên trái (tùy chọn ẩn hiện) */
+  .auth-art::before {
+    content: "⚡ Hệ thống quản lý học tập tối ưu cho học sinh THCS";
+    position: absolute;
+    bottom: 40px;
+    left: 80px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #94a3b8;
+  }
+
+  /* ==========================================================================
+     CỘT PHẢI: KHỐI THẺ ĐĂNG NHẬP (.auth-card)
+     ========================================================================== */
+  .auth-layout form.auth-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 64px 80px;
+    width: 100%;
+    max-width: 540px;
+    margin: 0 auto;
+    background: transparent;
+  }
+
+  /* Brand Logo PIXEL EDU */
+  .brand.centered {
+    display: flex;
+    align-items: center;
+    font-size: 1.65rem;
+    font-weight: 800;
+    color: var(--text-title);
+    text-decoration: none;
+    margin-bottom: 40px;
+    letter-spacing: -0.02em;
+  }
+  .brand.centered span {
+    background: linear-gradient(135deg, var(--primary) 0%, #c084fc 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-right: 4px;
+  }
+
+  .auth-card h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-title);
+    margin: 0 0 28px 0;
+  }
+
+  /* Tái cấu trúc cấu trúc hiển thị của Label & Input */
+  .auth-card label {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--text-title);
+    margin-bottom: 20px;
+    position: relative;
+  }
+
+  .auth-card input, 
+  .auth-card select {
+    margin-top: 8px;
+    padding: 12px 16px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 400;
+    color: var(--text-title);
+    background-color: var(--bg-white);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    transition: var(--transition);
+    outline: none;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .auth-card input::placeholder {
+    color: #94a3b8;
+  }
+
+  .auth-card input:focus,
+  .auth-card select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.1);
+  }
+
+  /* Xử lý Dropdown Vai trò sang xịn mịn hơn */
+  .auth-card select {
+    appearance: none;
+    -webkit-appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    background-size: 16px;
+    cursor: pointer;
+    padding-right: 40px;
+  }
+
+  /* Nút bấm Đăng nhập (.btn-primary.full) */
+  .btn-primary.full {
+    width: 100%;
+    background-color: var(--accent);
+    color: var(--bg-white);
+    border: none;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: 700;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: var(--transition);
+    margin-top: 12px;
+    box-shadow: 0 4px 12px rgba(249, 87, 56, 0.15);
+  }
+  
+  .btn-primary.full:hover {
+    background-color: var(--accent-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(249, 87, 56, 0.25);
+  }
+
+  /* Link đăng ký */
+  .auth-card p {
+    text-align: center;
+    font-size: 0.9rem;
+    margin-top: 24px;
+    color: #64748b;
+  }
+  .auth-card p a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .auth-card p a:hover {
+    text-decoration: underline;
+  }
+
+  /* ==========================================================================
+     KHỐI TÀI KHOẢN MẪU (.demo-accounts) CHỈN CHU
+     ========================================================================== */
+  .demo-accounts {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 32px;
+    background-color: var(--bg-light);
+    border: 1px dashed var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 16px;
+  }
+  
+  .demo-accounts::before {
+    content: "🔑 TÀI KHOẢN TRẢI NGHIỆM NHANH";
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: #64748b;
+    margin-bottom: 4px;
+  }
+
+  .demo-accounts span {
+    font-size: 0.825rem;
+    color: #475569;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .demo-accounts strong {
+    font-family: monospace;
+    font-size: 0.875rem;
+    color: var(--text-title);
+    background: #e2e8f0;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-weight: 600;
+  }
+
+  /* ==========================================================================
+     RESPONSIVE DESIGN (IPAD & MOBILE)
+     ========================================================================== */
+  @media (max-width: 1024px) {
+    .auth-layout {
+      grid-template-columns: 1fr;
+    }
+    .auth-art {
+      display: none; /* Ẩn cột nghệ thuật trên màn hình nhỏ để tăng độ tập trung */
+    }
+    .auth-layout form.auth-card {
+      padding: 40px 24px;
+      max-width: 440px;
+    }
+  }
+</style>
+
 <section class="auth-layout">
+  
   <div class="auth-art">
-    <div class="code-orbit"><i class="fa-solid fa-laptop-code"></i></div>
+    <div class="code-orbit">
+      <i class="fa-solid fa-laptop-code"></i>
+    </div>
     <h1>Chào mừng trở lại</h1>
-    <p>Vào lớp học số của bạn và tiếp tục hành trình Tin học THCS.</p>
+    <p>Vào lớp học số của bạn và tiếp tục hành trình khám phá Tin học THCS tuyệt vời cùng PIXEL EDU.</p>
   </div>
+
   <form class="auth-card" method="post">
-    <a class="brand centered" href="{{ url_for('landing') }}"><span>PIXEL</span> EDU</a>
+    <a class="brand centered" href="{{ url_for('landing') }}">
+      <span>PIXEL</span> EDU
+    </a>
+    
     <h2>Đăng nhập</h2>
-    <label>Email<input name="email" type="email" required placeholder="an@example.com"></label>
-    <label>Mật khẩu<input name="password" type="password" required placeholder="••••••"></label>
-    <label>Vai trò
-      <select name="role">
+    
+    <label for="email_input">Email
+      <input id="email_input" name="email" type="email" required placeholder="an@example.com" autocomplete="email">
+    </label>
+    
+    <label for="password_input">Mật khẩu
+      <input id="password_input" name="password" type="password" required placeholder="••••••••" autocomplete="current-password">
+    </label>
+    
+    <label for="role_select">Vai trò
+      <select id="role_select" name="role">
         <option value="student">Học sinh</option>
-        <option value="teacher">Giáo viên</option>
+        <option value="teacher">Giáo viên / Quản trị viên</option>
       </select>
     </label>
+    
     <button class="btn-primary full" type="submit">Đăng nhập</button>
+    
     <p>Chưa có tài khoản? <a href="{{ url_for('auth.register') }}">Đăng ký ngay</a></p>
+    
     <small class="demo-accounts">
-      <span>Tài khoản mẫu học sinh: <strong>an@example.com</strong> / <strong>123456</strong></span>
-      <span>Tài khoản mẫu giáo viên: <strong>binh@example.com</strong> / <strong>123456</strong></span>
+      <span>
+        <span>Học sinh: <strong>an@example.com</strong></span> 
+        <span>Mật khẩu: <strong>123456</strong></span>
+      </span>
+      <span>
+        <span>Giáo viên: <strong>binh@example.com</strong></span> 
+        <span>Mật khẩu: <strong>123456</strong></span>
+      </span>
     </small>
   </form>
+
 </section>
 {% endblock %}
