@@ -5,7 +5,10 @@
 <section class="hero-section">
   <div class="hero-copy">
     <span class="badge-line">✦ NỀN TẢNG HỌC TẬP #1 VIỆT NAM</span>
-    <h1>Chinh phục Tin học <span>THCS cùng PIXEL EDU</span></h1>
+    <h1 class="hero-title">
+      <span class="hero-line">Chinh phục Tin học</span>
+      <span class="hero-gradient">THCS cùng PIXEL EDU</span>
+    </h1>
     <p>Học lý thuyết, luyện trắc nghiệm, thực hành Lab và khám phá nghề CNTT trong một không gian công nghệ giàu cảm hứng.</p>
     <div class="hero-actions">
       <a class="btn-primary" href="{{ url_for('auth.register') }}"><i class="fa-solid fa-rocket"></i> Bắt đầu học</a>
@@ -18,11 +21,25 @@
     </div>
   </div>
   <div class="dashboard-mockup">
-    <div class="mockup-bar"></div>
-    <div class="mockup-grid">
-      <span></span><span></span><span></span><span></span>
+    <div class="mockup-bar">
+      <span>Dashboard học sinh</span>
+      <b>98% tiến độ</b>
     </div>
-    <div class="mockup-chart"></div>
+    <div class="mockup-grid">
+      <span><i class="fa-solid fa-book-open"></i><strong>24</strong><small>Bài đã học</small></span>
+      <span><i class="fa-solid fa-circle-check"></i><strong>18</strong><small>Quiz hoàn thành</small></span>
+      <span><i class="fa-solid fa-flask"></i><strong>07</strong><small>Lab đã nộp</small></span>
+      <span><i class="fa-solid fa-trophy"></i><strong>420</strong><small>Điểm thi đấu</small></span>
+    </div>
+    <div class="mockup-chart">
+      <div>
+        <strong>Tiến độ tuần này</strong>
+        <small>Python cơ bản • HTML • An toàn số</small>
+      </div>
+      <p><b style="width: 88%"></b></p>
+      <p><b style="width: 72%"></b></p>
+      <p><b style="width: 55%"></b></p>
+    </div>
   </div>
 </section>
 

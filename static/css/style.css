@@ -104,7 +104,24 @@ p { color: var(--text-muted); }
   align-items: center;
   gap: 3rem;
 }
-.hero-copy h1 span {
+.hero-title {
+  display: grid;
+  gap: 0.25rem;
+  margin: 1rem 0;
+  font-family: "Nunito", system-ui, sans-serif;
+  font-weight: 900;
+  letter-spacing: 0;
+  word-spacing: 0.14em;
+}
+.hero-title .hero-line,
+.hero-title .hero-gradient {
+  display: block;
+}
+.hero-title .hero-gradient {
+  font-family: "Orbitron", system-ui, sans-serif;
+  word-spacing: normal;
+}
+.hero-copy h1 .hero-gradient {
   display: block;
   color: transparent;
   background: linear-gradient(90deg, var(--accent-cyan), var(--accent-purple));
@@ -178,10 +195,68 @@ p { color: var(--text-muted); }
   background: rgba(0, 212, 255, 0.12);
   border: 1px solid rgba(0, 212, 255, 0.24);
 }
-.mockup-bar { height: 46px; margin-bottom: 1rem; }
+.mockup-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 46px;
+  margin-bottom: 1rem;
+  padding: 0.75rem 1rem;
+  color: var(--text-primary);
+  font-weight: 900;
+}
+.mockup-bar b {
+  color: var(--accent-cyan);
+  font-size: 0.85rem;
+}
 .mockup-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
-.mockup-grid span { height: 110px; }
-.mockup-chart { height: 130px; margin-top: 1rem; background: linear-gradient(135deg, rgba(0, 212, 255, 0.14), rgba(139, 92, 246, 0.16)); }
+.mockup-grid span {
+  display: grid;
+  align-content: center;
+  gap: 0.25rem;
+  min-height: 110px;
+  padding: 1rem;
+}
+.mockup-grid i {
+  color: var(--accent-cyan);
+  font-size: 1.25rem;
+}
+.mockup-grid strong {
+  color: white;
+  font-size: 1.8rem;
+  line-height: 1;
+}
+.mockup-grid small,
+.mockup-chart small {
+  color: var(--text-muted);
+  font-weight: 800;
+}
+.mockup-chart {
+  display: grid;
+  gap: 0.65rem;
+  min-height: 130px;
+  margin-top: 1rem;
+  padding: 1rem;
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.14), rgba(139, 92, 246, 0.16));
+}
+.mockup-chart strong {
+  display: block;
+  color: white;
+}
+.mockup-chart p {
+  height: 10px;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+}
+.mockup-chart b {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--accent-cyan), var(--accent-purple));
+}
 
 .stats-bar, .stat-grid, .feature-grid, .lesson-grid, .document-grid, .lab-grid, .problem-grid, .testimonial-grid, .card-row {
   display: grid;
@@ -282,6 +357,17 @@ p { color: var(--text-muted); }
   border: 1px solid var(--border-glow);
   border-radius: 18px;
   background: rgba(15, 23, 41, 0.92);
+}
+.demo-accounts {
+  display: grid;
+  gap: 0.25rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.demo-accounts strong {
+  color: var(--text-primary);
+  font-weight: 900;
 }
 label {
   display: grid;
