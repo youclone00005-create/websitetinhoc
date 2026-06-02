@@ -1,204 +1,791 @@
 {% extends "base.html" %}
 
-{% block title %}PIXEL EDU - Chinh phục Tin học THCS{% endblock %}
+{% block title %}PIXEL EDU - Nền tảng học Tin học THCS trực quan{% endblock %}
 
 {% block content %}
-<section class="edu-landing">
-  <div class="edu-hero">
-    <div class="edu-hero-content">
-      <div class="edu-eyebrow">
-        <i class="fa-solid fa-star"></i>
-        Nền tảng học Tin học THCS vui nhộn
-      </div>
-      <h1 class="edu-hero-title">
-        Chinh phục
-        <span>Tin học THCS</span>
-      </h1>
-      <p class="edu-hero-copy">
-        PIXEL EDU giúp học sinh học lập trình, an toàn số, thuật toán và hướng nghiệp bằng bài học ngắn,
-        lab thực hành, game luyện tập và lộ trình rõ ràng ngay trong website.
-      </p>
-      <div class="edu-actions">
-        <a class="edu-primary" href="{{ url_for('auth.register') }}">
-          Bắt đầu học ngay
-          <i class="fa-solid fa-arrow-right"></i>
-        </a>
-        <a class="edu-secondary" href="{{ url_for('auth.login') }}">
-          Đăng nhập tài khoản mẫu
-        </a>
-      </div>
-      <form class="edu-lead-form" action="{{ url_for('auth.register') }}" method="get">
-        <input name="email" type="email" placeholder="Nhập email để tạo tài khoản học thử" aria-label="Email học thử">
-        <button type="submit">Nhận lộ trình</button>
-      </form>
-    </div>
+<style>
+  /* ==========================================================================
+     DESIGN SYSTEM & VARIABLES
+     ========================================================================== */
+  :root {
+    --primary: #4f46e5;
+    --primary-hover: #4338ca;
+    --secondary: #0f172a;
+    --text-main: #334155;
+    --text-title: #0f172a;
+    --bg-light: #f8fafc;
+    --bg-white: #ffffff;
+    --border-color: #e2e8f0;
+    --radius-lg: 16px;
+    --radius-md: 12px;
+    --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
 
-    <div class="edu-hero-visual" aria-label="Minh họa học Tin học">
-      <div class="edu-device edu-photo-device">
-        <div class="edu-device-topbar">
-          <span></span>
-          <span></span>
-          <span></span>
-          <b>PIXEL LAB</b>
+  /* Reset nhẹ & Cấu trúc chính */
+  .edu-landing-wrapper {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    color: var(--text-main);
+    line-height: 1.6;
+    overflow-x: hidden;
+    background-color: var(--bg-white);
+  }
+
+  .edu-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* Tiêu đề dùng chung */
+  .section-heading {
+    margin-bottom: 56px;
+  }
+  .text-center { text-align: center; }
+  .sub-title {
+    display: inline-block;
+    font-size: 0.875rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--primary);
+    background: #eeebff;
+    padding: 6px 16px;
+    border-radius: 99px;
+    margin-bottom: 16px;
+  }
+  .main-title {
+    font-size: 2.25rem;
+    font-weight: 800;
+    color: var(--text-title);
+    letter-spacing: -0.02em;
+    margin-bottom: 16px;
+  }
+  .desc-title {
+    font-size: 1.125rem;
+    color: var(--text-main);
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  /* Bố cục Grid đa năng */
+  .grid-2-col { display: grid; grid-template-columns: repeat(2, 1fr); gap: 48px; }
+  .grid-3-col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+  .items-center { align-items: center; }
+  .bg-light { background-color: var(--bg-light); }
+  .edu-section { padding: 96px 0; }
+
+  /* ==========================================================================
+     1. HERO SECTION
+     ========================================================================== */
+  .edu-hero-section {
+    padding: 80px 0 120px 0;
+    position: relative;
+    background: radial-gradient(100% 100% at 50% 0%, rgba(79, 70, 229, 0.05) 0%, rgba(255, 255, 255, 0) 100%);
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 64px;
+    align-items: center;
+  }
+  .edu-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--bg-white);
+    border: 1px solid var(--border-color);
+    padding: 8px 16px;
+    border-radius: 99px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--text-title);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 24px;
+  }
+  .edu-badge i { color: #f59e0b; }
+  .edu-hero-title {
+    font-size: 3.5rem;
+    font-weight: 900;
+    line-height: 1.15;
+    color: var(--text-title);
+    letter-spacing: -0.03em;
+    margin-bottom: 24px;
+  }
+  .gradient-text {
+    background: linear-gradient(135deg, #4f46e5 0%, #c084fc 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .edu-hero-desc {
+    font-size: 1.25rem;
+    color: var(--text-main);
+    margin-bottom: 40px;
+  }
+
+  /* Form lấy email chuyển đổi cao */
+  .edu-hero-form {
+    display: flex;
+    gap: 12px;
+    background: var(--bg-white);
+    padding: 8px;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--border-color);
+    margin-bottom: 20px;
+    max-width: 540px;
+  }
+  .form-group-inner {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    padding-left: 12px;
+  }
+  .input-icon { color: #94a3b8; font-size: 1.15rem; }
+  .edu-hero-form input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 1rem;
+    color: var(--text-title);
+  }
+  .btn-primary-lg {
+    background: var(--primary);
+    color: var(--bg-white);
+    font-weight: 700;
+    padding: 14px 28px;
+    border-radius: calc(var(--radius-md) - 4px);
+    border: none;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: var(--transition);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .btn-primary-lg:hover { background: var(--primary-hover); transform: translateY(-1px); }
+
+  .edu-hero-secondary-actions {
+    font-size: 0.95rem;
+    margin-bottom: 48px;
+  }
+  .lnk-secondary {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+    margin-left: 6px;
+  }
+  .lnk-secondary:hover { text-decoration: underline; }
+
+  .edu-hero-features {
+    display: flex;
+    gap: 24px;
+    border-top: 1px solid var(--border-color);
+    padding-top: 24px;
+  }
+  .feat-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #475569;
+  }
+  .feat-item i { color: #10b981; }
+
+  /* Cột trực quan mô phỏng Browser */
+  .edu-hero-visual-wrapper { position: relative; }
+  .visual-glow-effect {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: rgba(192, 132, 252, 0.2);
+    filter: blur(80px);
+    border-radius: 50%;
+    top: 10%, right: 10%;
+    z-index: 1;
+  }
+  .edu-mockup-browser {
+    background: var(--bg-white);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+    position: relative;
+    z-index: 2;
+  }
+  .browser-header {
+    background: #f1f5f9;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+  }
+  .browser-dots { display: flex; gap: 6px; margin-right: 24px; }
+  .browser-dots span { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+  .browser-dots span:nth-child(1) { background: #ef4444; }
+  .browser-dots span:nth-child(2) { background: #f59e0b; }
+  .browser-dots span:nth-child(3) { background: #10b981; }
+  .browser-address-bar {
+    background: var(--bg-white);
+    flex: 1;
+    border-radius: 6px;
+    padding: 4px 12px;
+    font-size: 0.8rem;
+    color: #64748b;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid #e2e8f0;
+  }
+  .browser-body { padding: 16px; background: #fafafa; }
+  .main-preview-stage { position: relative; border-radius: var(--radius-md); overflow: hidden; margin-bottom: 16px; }
+  .img-main { width: 100%; height: 240px; object-fit: cover; display: block; }
+  
+  .badge-floating {
+    position: absolute;
+    padding: 8px 14px;
+    border-radius: 99px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    box-shadow: var(--shadow-md);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .badge-game { background: #fff3ea; color: #ea580c; bottom: 16px; right: 16px; }
+
+  .browser-footer-panel { display: flex; gap: 16px; align-items: flex-start; }
+  .avatar-mascot { width: 56px; height: auto; object-fit: contain; }
+  .code-snippet-card {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 16px;
+    border-radius: var(--radius-md);
+    flex: 1;
+    box-shadow: var(--shadow-sm);
+  }
+  .card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; border-bottom: 1px solid #334155; padding-bottom: 8px;}
+  .card-header h5 { margin: 0; font-size: 0.85rem; font-weight: 600; color: #94a3b8;}
+  .lang-tag { background: #38bdf8; color: #0369a1; font-size: 0.75rem; padding: 2px 8px; border-radius: 4px; font-weight: 700; }
+  .mock-code .line { height: 6px; background: #334155; border-radius: 3px; margin-bottom: 8px; }
+  .mock-code .w-3/4 { width: 75%; background: #38bdf8; }
+  .mock-code .w-1/2 { width: 50%; background: #a855f7; }
+  .mock-code .w-2/3 { width: 66%; background: #34d399; }
+  .mock-code .indent { margin-left: 16px; }
+
+  /* Thẻ widget trôi nổi ngoài màn hình chính */
+  .floating-widget {
+    position: absolute;
+    background: var(--bg-white);
+    border-radius: var(--radius-md);
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--border-color);
+    z-index: 3;
+    animation: floating 4s ease-in-out infinite;
+  }
+  .floating-widget h6 { margin: 0; font-size: 0.95rem; font-weight: 700; color: var(--text-title); }
+  .floating-widget p { margin: 0; font-size: 0.8rem; color: #64748b; white-space: nowrap; }
+  .icon-box { width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; }
+  
+  .bg-blue-100 { background: #dbeafe; } .text-blue-600 { color: #2563eb; }
+  .bg-purple-100 { background: #f3e8ff; } .text-purple-600 { color: #9333ea; }
+  
+  .widget-1 { top: 40px; left: -40px; }
+  .widget-2 { bottom: 40px; right: -20px; animation-delay: 2s; }
+
+  @keyframes floating {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-12px); }
+    100% { transform: translateY(0px); }
+  }
+
+  /* ==========================================================================
+     2. STATS SECTION
+     ========================================================================== */
+  .edu-stats-section {
+    background: var(--secondary);
+    color: var(--bg-white);
+    padding: 48px 0;
+  }
+  .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; text-align: center; }
+  .stat-card .stat-num {
+    font-size: 2.75rem;
+    font-weight: 900;
+    color: #38bdf8;
+    margin-bottom: 4px;
+    letter-spacing: -0.02em;
+  }
+  .stat-card .stat-label { font-size: 0.95rem; color: #94a3b8; margin: 0; }
+
+  /* ==========================================================================
+     3. METHODOLOGY (FEATURES)
+     ========================================================================== */
+  .interactive-card {
+    background: var(--bg-white);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 40px;
+    transition: var(--transition);
+    box-shadow: var(--shadow-sm);
+  }
+  .interactive-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--primary);
+  }
+  .card-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    margin-bottom: 24px;
+  }
+  .bg-emerald-50 { background: #ecfdf5; } .text-emerald-600 { color: #059669; }
+  .bg-indigo-50 { background: #eef2ff; } .text-indigo-600 { color: #4f46e5; }
+  .bg-rose-50 { background: #fff1f2; } .text-rose-600 { color: #e11d48; }
+
+  .interactive-card h3 { font-size: 1.35rem; font-weight: 700; color: var(--text-title); margin-bottom: 12px; }
+  .interactive-card p { margin: 0; color: #475569; font-size: 0.975rem; }
+
+  /* ==========================================================================
+     4. CLASSES / SUBJECT PILLS
+     ========================================================================== */
+  .section-desc { font-size: 1.125rem; color: #475569; }
+  .pill-cloud { display: flex; flex-wrap: wrap; gap: 14px; justify-content: flex-start; }
+  .pill-item {
+    background: var(--bg-light);
+    border: 1px solid var(--border-color);
+    padding: 12px 24px;
+    border-radius: 99px;
+    font-weight: 600;
+    color: var(--text-title);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1rem;
+    transition: var(--transition);
+  }
+  .pill-item:hover {
+    background: var(--bg-white);
+    border-color: var(--primary);
+    box-shadow: var(--shadow-sm);
+    transform: scale(1.03);
+  }
+  .text-blue-500 { color: #3b82f6; }
+  .text-emerald-500 { color: #10b981; }
+  .text-amber-500 { color: #f59e0b; }
+  .text-orange-500 { color: #f97316; }
+  .text-cyan-500 { color: #06b6d4; }
+
+  /* ==========================================================================
+     5. GALLERY / TRẢI NGHIỆM
+     ========================================================================== */
+  .gallery-item { margin: 0; background: var(--bg-white); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-sm); border: 1px solid var(--border-color); }
+  .img-zoom-hover { overflow: hidden; height: 200px; }
+  .img-zoom-hover img { width: 100%; height: 100%; object-fit: cover; transition: var(--transition); }
+  .gallery-item:hover .img-zoom-hover img { transform: scale(1.06); }
+  .gallery-item figcaption { padding: 24px; }
+  .gallery-item figcaption h5 { margin: 0 0 4px 0; font-size: 1.15rem; font-weight: 700; color: var(--text-title); }
+  .gallery-item figcaption p { margin: 0; font-size: 0.9rem; color: #64748b; }
+
+  /* ==========================================================================
+     6. ROADMAP TIMELINE (TRỤC ĐỨC CHUYÊN NGHIỆP)
+     ========================================================================== */
+  .roadmap-container { position: relative; }
+  .roadmap-timeline { position: relative; max-width: 800px; margin: 60px auto 0 auto; padding: 20px 0; }
+  .timeline-line {
+    position: absolute;
+    width: 4px;
+    background: #e2e8f0;
+    top: 0; bottom: 0; left: 40px;
+    z-index: 1;
+  }
+  .roadmap-step { position: relative; display: flex; gap: 40px; margin-bottom: 48px; z-index: 2; }
+  .roadmap-step:last-child { margin-bottom: 0; }
+  .step-badge {
+    width: 84px;
+    height: 36px;
+    border-radius: 99px;
+    color: white;
+    font-weight: 700;
+    font-size: 0.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: var(--shadow-sm);
+  }
+  .bg-emerald-500 { background: #10b981; }
+  .bg-indigo-500 { background: #4f46e5; }
+  .bg-purple-500 { background: #9333ea; }
+
+  .step-card {
+    background: var(--bg-white);
+    border: 1px solid var(--border-color);
+    padding: 28px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    flex: 1;
+  }
+  .step-icon { font-size: 1.75rem; flex-shrink: 0; line-height: 1; margin-top: 4px; }
+  .step-card h4 { margin: 0 0 8px 0; font-size: 1.25rem; font-weight: 700; color: var(--text-title); }
+  .step-card p { margin: 0; color: #475569; font-size: 0.95rem; }
+
+  /* ==========================================================================
+     7. FINAL CTA BLOCK
+     ========================================================================== */
+  .edu-final-cta {
+    margin: 48px auto;
+    max-width: 1152px;
+    background: linear-gradient(135deg, #4f46e5 0%, #312e81 100%);
+    border-radius: 24px;
+    padding: 80px 24px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    color: var(--bg-white);
+    box-shadow: var(--shadow-lg);
+  }
+  .cta-shapes-decor {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 50%;
+    top: -100px; left: -100px;
+  }
+  .cta-inner-content { position: relative; z-index: 2; max-width: 640px; margin: 0 auto; }
+  .edu-final-cta h2 { font-size: 2.5rem; font-weight: 800; margin-bottom: 16px; letter-spacing: -0.02em; line-height: 1.2; }
+  .edu-final-cta p { font-size: 1.15rem; color: #c7d2fe; margin-bottom: 40px; }
+  .cta-button-group { display: flex; gap: 16px; justify-content: center; }
+  
+  .btn-cta-primary, .btn-cta-secondary {
+    padding: 14px 32px;
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: var(--transition);
+  }
+  .btn-cta-primary { background: var(--bg-white); color: var(--primary); box-shadow: var(--shadow-md); }
+  .btn-cta-primary:hover { background: #f1f5f9; transform: translateY(-2px); }
+  .btn-cta-secondary { background: rgba(255, 255, 255, 0.1); color: var(--bg-white); border: 1px solid rgba(255, 255, 255, 0.2); }
+  .btn-cta-secondary:hover { background: rgba(255, 255, 255, 0.15); transform: translateY(-2px); }
+
+  /* ==========================================================================
+     RESPONSIVE DESIGN (TƯƠNG THÍCH MOBILE & TABLET)
+     ========================================================================== */
+  @media (max-width: 1024px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 48px; text-align: center; }
+    .edu-hero-form { margin-left: auto; margin-right: auto; }
+    .edu-hero-features { justify-content: center; }
+    .edu-hero-title { font-size: 2.75rem; }
+    .grid-3-col { grid-template-columns: repeat(2, 1fr); }
+    .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 40px; }
+  }
+
+  @media (max-width: 768px) {
+    .grid-2-col, .grid-3-col { grid-template-columns: 1fr; gap: 32px; }
+    .edu-section { padding: 64px 0; }
+    .edu-hero-title { font-size: 2.25rem; }
+    .edu-hero-form { flex-direction: column; padding: 12px; }
+    .form-group-inner { padding: 8px 0; border-bottom: 1px solid var(--border-color); }
+    .btn-primary-lg { width: 100%; justify-content: center; }
+    .timeline-line { left: 16px; }
+    .roadmap-step { gap: 16px; flex-direction: column; }
+    .step-card { flex-direction: column; gap: 12px; }
+    .cta-button-group { flex-direction: column; gap: 12px; }
+    .edu-final-cta h2 { font-size: 1.85rem; }
+    .pill-cloud { justify-content: center; }
+  }
+</style>
+
+<main class="edu-landing-wrapper">
+
+  <section class="edu-hero-section">
+    <div class="edu-container hero-grid">
+      
+      <div class="edu-hero-content">
+        <div class="edu-badge">
+          <i class="fa-solid fa-sparkles"></i>
+          <span>Nền tảng học Tin học THCS chuẩn đổi mới</span>
         </div>
-        <div class="edu-media-stage">
-          <img
-            class="edu-hero-photo"
-            src="{{ url_for('static', filename='img/khai-giang-cac-lop-tin-hoc-thieu-nhi-tai-ha-noi-1.jpg') }}"
-            alt="Học sinh học Tin học cùng máy tính"
-          >
-          <div class="edu-lesson-chip">
-            <i class="fa-solid fa-gamepad"></i>
-            Game luyện phản xạ
+        
+        <h1 class="edu-hero-title">
+          Học Tin học THCS <br>
+          <span class="gradient-text">Dễ hiểu, Vui vẻ & Rõ lộ trình</span>
+        </h1>
+        
+        <p class="edu-hero-desc">
+          Tích hợp trọn gói bài học lý thuyết, lab thực hành trực tuyến, trò chơi tư duy và định hướng nghề nghiệp chuẩn khung chương trình phổ thông mới.
+        </p>
+
+        <form class="edu-hero-form" action="{{ url_for('auth.register') }}" method="get">
+          <div class="form-group-inner">
+            <i class="fa-regular fa-envelope input-icon"></i>
+            <input name="email" type="email" placeholder="Nhập email của bạn..." required>
+          </div>
+          <button type="submit" class="btn-primary-lg">
+            Nhận lộ trình miễn phí <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </form>
+
+        <div class="edu-hero-secondary-actions">
+          <span>Hoặc trải nghiệm ngay:</span>
+          <a class="lnk-secondary" href="{{ url_for('auth.login') }}">Xem tài khoản mẫu (Demo)</a>
+        </div>
+
+        <div class="edu-hero-features">
+          <div class="feat-item"><i class="fa-solid fa-circle-check"></i> Bài học ngắn gọn</div>
+          <div class="feat-item"><i class="fa-solid fa-code"></i> Lab mở ngay trên web</div>
+          <div class="feat-item"><i class="fa-solid fa-compass"></i> Hướng nghiệp sớm</div>
+        </div>
+      </div>
+
+      <div class="edu-hero-visual-wrapper">
+        <div class="visual-glow-effect"></div>
+        
+        <div class="edu-mockup-browser">
+          <div class="browser-header">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <div class="browser-address-bar"><i class="fa-solid fa-lock text-emerald-500"></i> pixeledu.vn/lab</div>
+          </div>
+          
+          <div class="browser-body">
+            <div class="main-preview-stage">
+              <img class="img-main" src="{{ url_for('static', filename='img/khai-giang-cac-lop-tin-hoc-thieu-nhi-tai-ha-noi-1.jpg') }}" alt="Học sinh học Tin học">
+              <span class="badge-floating badge-game">
+                <i class="fa-solid fa-gamepad"></i> Game phản xạ
+              </span>
+            </div>
+            
+            <div class="browser-footer-panel">
+              <img class="avatar-mascot" src="{{ url_for('static', filename='img/pngegg-2021-04-19T010257.225.png') }}" alt="Mascot Pixel Edu">
+              <div class="code-snippet-card">
+                <div class="card-header">
+                  <span class="lang-tag">Python</span>
+                  <h5>Lab: Vẽ hình bằng vòng lặp</h5>
+                </div>
+                <div class="mock-code">
+                  <div class="line w-3/4"></div>
+                  <div class="line w-1/2 indent"></div>
+                  <div class="line w-2/3 indent"></div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
-        <div class="edu-device-bottom">
-          <img
-            class="edu-hero-character"
-            src="{{ url_for('static', filename='img/pngegg-2021-04-19T010257.225.png') }}"
-            alt="Nhân vật học sinh thực hành máy tính"
-          >
-          <div class="edu-screen-card">
-            <h3>Lab Python: vẽ hình bằng vòng lặp</h3>
-            <div class="edu-code-lines">
-              <span></span>
-              <span></span>
-              <span></span>
+
+        <div class="floating-widget widget-1">
+          <div class="icon-box bg-blue-100 text-blue-600"><i class="fa-solid fa-shield-halved"></i></div>
+          <div>
+            <h6>An toàn số</h6>
+            <p>Bảo vệ em trên Internet</p>
+          </div>
+        </div>
+        
+        <div class="floating-widget widget-2">
+          <div class="icon-box bg-purple-100 text-purple-600"><i class="fa-solid fa-chart-pie"></i></div>
+          <div>
+            <h6>Nghề nghiệp</h6>
+            <p>Gợi ý theo thế mạnh</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="edu-stats-section">
+    <div class="edu-container stats-grid">
+      <div class="stat-card">
+        <div class="stat-num">30+</div>
+        <p class="stat-label">Dự án mẫu thực tế từng module</p>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">05+</div>
+        <p class="stat-label">Trình biên dịch Lab chạy trực tiếp</p>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">Top 5</div>
+        <p class="stat-label">Ngành công nghệ gợi ý phù hợp</p>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">100%</div>
+        <p class="stat-label">Ngôn ngữ Tiếng Việt trực quan</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="edu-section bg-light">
+    <div class="edu-container">
+      <div class="section-heading text-center">
+        <span class="sub-title">Phương pháp Pixel</span>
+        <h2 class="main-title">Học đi đôi với hành qua 3 bước cốt lõi</h2>
+        <p class="desc-title">Nội dung được chia nhỏ theo mô hình micro-learning giúp các em không bị ngợp kiến thức.</p>
+      </div>
+
+      <div class="grid-3-col">
+        <article class="interactive-card">
+          <div class="card-icon bg-emerald-50 text-emerald-600">
+            <i class="fa-solid fa-book-open-reader"></i>
+          </div>
+          <h3>1. Tiếp thu trực quan</h3>
+          <p>Lý thuyết lược bỏ thuật ngữ khô khan, truyền tải bằng hình ảnh, infographic và ví dụ đời thực.</p>
+        </article>
+
+        <article class="interactive-card">
+          <div class="card-icon bg-indigo-50 text-indigo-600">
+            <i class="fa-solid fa-laptop-code"></i>
+          </div>
+          <h3>2. Thực hành tương tác</h3>
+          <p>Code Python, kéo thả Scratch hoặc giải đố thuật toán ngay tại chỗ mà không cần cài đặt phần mềm.</p>
+        </article>
+
+        <article class="interactive-card">
+          <div class="card-icon bg-rose-50 text-rose-600">
+            <i class="fa-solid fa-trophy"></i>
+          </div>
+          <h3>3. Thử thách bản thân</h3>
+          <p>Hệ thống mini-contest và bảng xếp hạng vui vẻ thúc đẩy tinh thần tự học, chinh phục thử thách khó.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="classes" class="edu-section">
+    <div class="edu-container grid-2-col items-center">
+      <div>
+        <span class="sub-title">Nội dung giảng dạy</span>
+        <h2 class="main-title">Bám sát chương trình phổ thông mới, mở rộng kỹ năng tương lai</h2>
+        <p class="section-desc">
+          Học sinh được trang bị toàn diện từ kỹ năng văn phòng thiết yếu, tư duy an toàn thông tin mạng xã hội cho đến tư duy máy tính cốt lõi của lập trình viên.
+        </p>
+      </div>
+      <div class="pill-cloud">
+        <span class="pill-item"><i class="fa-brands fa-python text-blue-500"></i> Lập trình Python</span>
+        <span class="pill-item"><i class="fa-solid fa-user-shield text-emerald-500"></i> An toàn Internet</span>
+        <span class="pill-item"><i class="fa-solid fa-diagram-project text-amber-500"></i> Thuật toán THCS</span>
+        <span class="pill-item"><i class="fa-solid fa-cubes text-orange-500"></i> Lập trình Scratch</span>
+        <span class="pill-item"><i class="fa-solid fa-file-invoice text-cyan-500"></i> Kỹ năng số cơ bản</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="edu-section bg-light">
+    <div class="edu-container">
+      <div class="section-heading text-center">
+        <span class="sub-title">Không gian trải nghiệm</span>
+        <h2 class="main-title">Giao diện truyền cảm hứng cho cả Thầy và Trò</h2>
+      </div>
+
+      <div class="grid-3-col">
+        <figure class="gallery-item">
+          <div class="img-zoom-hover">
+            <img src="{{ url_for('static', filename='img/hinh-nen-powerpoint-tin-hoc-thumbnail.jpg') }}" alt="Nền học Tin học">
+          </div>
+          <figcaption>
+            <h5>Bài học trực quan</h5>
+            <p>Slide sinh động, dễ tương tác</p>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <div class="img-zoom-hover">
+            <img src="{{ url_for('static', filename='img/tin-hoc-la-gi-1.jpg') }}" alt="Minh họa công nghệ thông tin">
+          </div>
+          <figcaption>
+            <h5>Kết nối công nghệ</h5>
+            <p>Mở rộng góc nhìn thế giới số</p>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <div class="img-zoom-hover">
+            <img src="{{ url_for('static', filename='img/pngtree-cartoon-kids-learning-with-laptops-illustration-png-image_14702306.png') }}" alt="Các bạn nhỏ học bằng laptop">
+          </div>
+          <figcaption>
+            <h5>Học cùng bạn bè</h5>
+            <p>Thi đua lành mạnh, phát triển nhóm</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="edu-section roadmap-container">
+    <div class="edu-container">
+      <div class="section-heading text-center">
+        <span class="sub-title">Lộ trình vững chắc</span>
+        <h2 class="main-title">3 chặng đường trưởng thành tại PIXEL EDU</h2>
+      </div>
+
+      <div class="roadmap-timeline">
+        <div class="timeline-line"></div>
+        
+        <div class="roadmap-step">
+          <div class="step-badge bg-emerald-500">Chặng 1</div>
+          <div class="step-card">
+            <div class="step-icon text-emerald-500"><i class="fa-solid fa-seedling"></i></div>
+            <div>
+              <h4>Khởi động & Làm quen</h4>
+              <p>Xây dựng nền tảng về tư duy số, nguyên tắc an toàn Internet và thành thạo các công cụ tin học căn bản.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="roadmap-step">
+          <div class="step-badge bg-indigo-500">Chặng 2</div>
+          <div class="step-card">
+            <div class="step-icon text-indigo-500"><i class="fa-solid fa-puzzle-piece"></i></div>
+            <div>
+              <h4>Thực hành chuyên sâu</h4>
+              <p>Khai phá tư duy giải quyết vấn đề qua thuật toán cơ bản, làm chủ Python và tạo ra các sản phẩm công nghệ cá nhân đầu tay.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="roadmap-step">
+          <div class="step-badge bg-purple-500">Chặng 3</div>
+          <div class="step-card">
+            <div class="step-icon text-purple-500"><i class="fa-solid fa-compass"></i></div>
+            <div>
+              <h4>Định hướng tương lai</h4>
+              <p>Phân tích điểm mạnh, gợi ý định hướng nghề nghiệp (Lập trình, Dữ liệu, Thiết kế...) dựa trên kết quả học tập thực tế.</p>
             </div>
           </div>
         </div>
       </div>
-      <div class="edu-floating-card two">
-        <i class="fa-solid fa-shield-halved"></i>
-        An toàn số
+    </div>
+  </section>
+
+  <section class="edu-final-cta">
+    <div class="cta-shapes-decor"></div>
+    <div class="cta-inner-content">
+      <h2>Sẵn sàng mở khóa tiềm năng công nghệ hôm nay?</h2>
+      <p>Đăng ký tài khoản miễn phí dành cho học sinh hoặc kích hoạt quyền quản trị lớp học dành cho giáo viên.</p>
+      
+      <div class="cta-button-group">
+        <a class="btn-cta-primary" href="{{ url_for('auth.register') }}">Tạo tài khoản học thử</a>
+        <a class="btn-cta-secondary" href="{{ url_for('auth.login') }}">Đăng nhập hệ thống</a>
       </div>
-      <div class="edu-floating-card three">
-        <i class="fa-solid fa-chart-simple"></i>
-        Gợi ý nghề nghiệp
-      </div>
-    </div>
-  </div>
-
-  <div class="landing-stats">
-    <div class="landing-stat">
-      <strong>30%+</strong>
-      <span>Dữ liệu mẫu thật cho từng module</span>
-    </div>
-    <div class="landing-stat">
-      <strong>5+</strong>
-      <span>Lab thực hành mở trong website</span>
-    </div>
-    <div class="landing-stat">
-      <strong>Top 5</strong>
-      <span>Ngành nghề phù hợp theo biểu đồ</span>
-    </div>
-    <div class="landing-stat">
-      <strong>100%</strong>
-      <span>Giao diện tiếng Việt UTF-8</span>
-    </div>
-  </div>
-
-  <section class="landing-method-section">
-    <p class="section-kicker">Cách học</p>
-    <h2 class="section-title">Học Tin học bằng trải nghiệm ngắn, rõ và có điểm vui.</h2>
-    <p class="section-copy">
-      Nội dung được chia thành bài học, tài liệu, phòng lab, cuộc thi, game và hướng nghiệp để học sinh
-      hiểu kiến thức rồi áp dụng ngay.
-    </p>
-    <div class="landing-method-grid">
-      <article class="method-card">
-        <i class="fa-solid fa-book-open-reader"></i>
-        <h3>Học theo bài</h3>
-        <p>Video, nội dung đọc và câu hỏi kiểm tra giúp học sinh nắm kiến thức nền tảng.</p>
-      </article>
-      <article class="method-card">
-        <i class="fa-solid fa-laptop-code"></i>
-        <h3>Làm lab thực hành</h3>
-        <p>Bài lab bám sát Tin học THCS, mở trực tiếp trong website để không bị rời luồng học.</p>
-      </article>
-      <article class="method-card">
-        <i class="fa-solid fa-trophy"></i>
-        <h3>Thử sức cuộc thi</h3>
-        <p>Đề bài dài hơn, mô tả rõ yêu cầu, input-output và gợi ý tư duy thuật toán.</p>
-      </article>
     </div>
   </section>
 
-  <section class="landing-image-band">
-    <div class="image-band-copy">
-      <p class="section-kicker">Không gian học tập</p>
-      <h2 class="section-title">Giao diện gần gũi hơn với học sinh THCS.</h2>
-      <p class="section-copy">
-        Các hình minh họa mới giúp trang bớt khô, dễ nhìn hơn và giữ đúng tinh thần học Tin học vui vẻ.
-      </p>
-    </div>
-    <div class="image-band-grid">
-      <figure>
-        <img src="{{ url_for('static', filename='img/hinh-nen-powerpoint-tin-hoc-thumbnail.jpg') }}" alt="Nền học Tin học">
-        <figcaption>Bài học trực quan</figcaption>
-      </figure>
-      <figure>
-        <img src="{{ url_for('static', filename='img/tin-hoc-la-gi-1.jpg') }}" alt="Minh họa công nghệ thông tin">
-        <figcaption>Kết nối công nghệ</figcaption>
-      </figure>
-      <figure>
-        <img src="{{ url_for('static', filename='img/pngtree-cartoon-kids-learning-with-laptops-illustration-png-image_14702306.png') }}" alt="Các bạn nhỏ học bằng laptop">
-        <figcaption>Học cùng bạn bè</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="roadmap-section">
-    <p class="section-kicker">Lộ trình</p>
-    <h2 class="section-title">Từ làm quen máy tính đến định hướng nghề công nghệ.</h2>
-    <div class="roadmap-grid">
-      <article class="roadmap-card">
-        <i class="fa-solid fa-seedling"></i>
-        <h3>Khởi động</h3>
-        <p>Làm quen tư duy số, an toàn Internet, sử dụng công cụ học tập và quản lý tệp.</p>
-      </article>
-      <article class="roadmap-card">
-        <i class="fa-solid fa-puzzle-piece"></i>
-        <h3>Thực hành</h3>
-        <p>Luyện thuật toán, Python cơ bản, bảng tính, xử lý dữ liệu và mini project.</p>
-      </article>
-      <article class="roadmap-card">
-        <i class="fa-solid fa-compass"></i>
-        <h3>Định hướng</h3>
-        <p>Làm trắc nghiệm sở thích để xem top ngành phù hợp và lộ trình học tiếp theo.</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="feature-section">
-    <p class="section-kicker">Tính năng</p>
-    <h2 class="section-title">Đủ công cụ cho học sinh và giáo viên trong một nơi.</h2>
-    <div class="feature-grid">
-      <article class="feature-card">
-        <i class="fa-solid fa-user-graduate"></i>
-        <h3>Không gian học sinh</h3>
-        <p>Xem bài học, tài liệu, game, cuộc thi, tiến độ và kết quả hướng nghiệp.</p>
-      </article>
-      <article class="feature-card">
-        <i class="fa-solid fa-chalkboard-user"></i>
-        <h3>Không gian giáo viên</h3>
-        <p>Quản lý lớp, bài học, tài liệu, bài lab, câu hỏi và theo dõi hoạt động học tập.</p>
-      </article>
-      <article class="feature-card">
-        <i class="fa-solid fa-window-restore"></i>
-        <h3>Mở trong website</h3>
-        <p>Tài liệu, link và nội dung học được ưu tiên hiển thị nội bộ để trải nghiệm liền mạch.</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="landing-cta">
-    <h2>Sẵn sàng biến Tin học thành môn học dễ mê?</h2>
-    <p>Đăng ký tài khoản học sinh hoặc đăng nhập giáo viên để bắt đầu quản lý nội dung.</p>
-    <div class="edu-actions" style="justify-content: center;">
-      <a class="edu-primary" href="{{ url_for('auth.register') }}">Tạo tài khoản</a>
-      <a class="edu-secondary" href="{{ url_for('auth.login') }}">Đăng nhập</a>
-    </div>
-  </section>
-</section>
+</main>
 {% endblock %}
