@@ -11,9 +11,17 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/monkey_theme.css') }}">
 </head>
 <body class="{% block body_class %}{% endblock %}">
   <canvas id="starfield" aria-hidden="true"></canvas>
+  {% if not session.get('user_id') %}
+    <div class="promo-bar">
+      <div class="promo-copy">PIXEL EDU - Lộ trình Tin học THCS toàn diện <strong>Ưu đãi học thử miễn phí trong tuần này</strong></div>
+      <div class="promo-countdown"><b>0</b><span>Ngày</span><b>10</b><span>Giờ</span><b>27</b><span>Phút</span><b>12</b><span>Giây</span></div>
+      <a class="promo-cta" href="{{ url_for('auth.register') }}">Nhận ưu đãi</a>
+    </div>
+  {% endif %}
   <header class="top-nav">
     <a class="brand" href="{{ url_for('landing') }}"><span>PIXEL</span> EDU <i class="fa-solid fa-bolt"></i></a>
     <button class="nav-toggle" type="button" data-menu-toggle aria-label="Mở menu"><i class="fa-solid fa-bars"></i></button>

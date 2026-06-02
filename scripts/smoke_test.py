@@ -32,6 +32,7 @@ with app.test_client() as client:
         "/student/lesson/l601",
         "/student/quiz/l601",
         "/student/documents",
+        "/student/documents/d001",
         "/student/lab",
         "/student/lab/python",
         "/student/lab/html",
@@ -58,6 +59,8 @@ with app.test_client() as client:
     assert client.post("/games/virus/flag", json={"index": 0}).status_code == 200
     assert client.post("/games/virus/flag", json={"index": 0}).status_code == 200
     assert client.post("/games/virus/reveal", json={"index": 1}).status_code == 200
+    career_payload = {f"cq{index}": "software" for index in range(1, 11)}
+    assert client.post("/student/career/quiz", data=career_payload).status_code == 200
 
     client.get("/auth/logout")
     login(client, "binh@example.com", "teacher")
@@ -66,6 +69,7 @@ with app.test_client() as client:
         "/teacher/lessons",
         "/teacher/lessons/l601/quiz",
         "/teacher/documents",
+        "/teacher/documents/d001",
         "/teacher/lab",
         "/teacher/grade_lab",
         "/teacher/contest",

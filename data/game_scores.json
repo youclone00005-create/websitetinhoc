@@ -8,20 +8,10 @@
       "used_lifelines": [
         "fifty_fifty"
       ],
-      "id": "gs_1eb8c5da",
+      "id": "gs_8c9682be",
       "user_id": "u001",
       "user_name": "Nguyễn Văn An",
-      "played_at": "2026-06-02T19:28:31"
-    },
-    {
-      "game": "virus",
-      "won": false,
-      "difficulty": "easy",
-      "elapsed_s": 0,
-      "id": "gs_79fd93f2",
-      "user_id": "u001",
-      "user_name": "Nguyễn Văn An",
-      "played_at": "2026-06-02T19:28:31"
+      "played_at": "2026-06-02T20:51:07"
     },
     {
       "game": "millionaire",
@@ -31,10 +21,80 @@
       "used_lifelines": [
         "fifty_fifty"
       ],
-      "id": "gs_34e37f49",
+      "id": "gs_ad54babd",
       "user_id": "u001",
       "user_name": "Nguyễn Văn An",
-      "played_at": "2026-06-02T19:39:06"
+      "played_at": "2026-06-02T21:00:55"
+    },
+    {
+      "game": "millionaire",
+      "score": 0,
+      "won": false,
+      "grade": "all",
+      "used_lifelines": [
+        "fifty_fifty"
+      ],
+      "id": "gs_d3d6f5cb",
+      "user_id": "u001",
+      "user_name": "Nguyễn Văn An",
+      "played_at": "2026-06-02T21:05:22"
+    },
+    {
+      "game": "millionaire",
+      "score": 0,
+      "won": false,
+      "grade": "all",
+      "used_lifelines": [
+        "fifty_fifty"
+      ],
+      "id": "gs_bc6b52ef",
+      "user_id": "u001",
+      "user_name": "Nguyễn Văn An",
+      "played_at": "2026-06-02T21:09:25"
+    },
+    {
+      "game": "virus",
+      "won": false,
+      "difficulty": "easy",
+      "elapsed_s": 0,
+      "id": "gs_d7a091e4",
+      "user_id": "u001",
+      "user_name": "Nguyễn Văn An",
+      "played_at": "2026-06-02T21:10:56"
+    },
+    {
+      "game": "virus",
+      "won": false,
+      "difficulty": "easy",
+      "elapsed_s": 2,
+      "id": "gs_8e69b128",
+      "user_id": "u001",
+      "user_name": "Nguyễn Văn An",
+      "played_at": "2026-06-02T21:16:37"
+    },
+    {
+      "game": "millionaire",
+      "score": 0,
+      "won": false,
+      "grade": "6",
+      "used_lifelines": [],
+      "id": "gs_42509994",
+      "user_id": "u001",
+      "user_name": "Nguyễn Văn An",
+      "played_at": "2026-06-02T21:20:36"
+    },
+    {
+      "game": "millionaire",
+      "score": 0,
+      "won": false,
+      "grade": "all",
+      "used_lifelines": [
+        "fifty_fifty"
+      ],
+      "id": "gs_69e2e9b0",
+      "user_id": "u001",
+      "user_name": "Nguyễn Văn An",
+      "played_at": "2026-06-02T21:25:36"
     }
   ]
 }

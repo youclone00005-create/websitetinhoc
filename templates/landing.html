@@ -1,104 +1,204 @@
 {% extends "base.html" %}
-{% block title %}PIXEL EDU - Học Tin học THCS{% endblock %}
-{% block main_class %}landing-shell{% endblock %}
+
+{% block title %}PIXEL EDU - Chinh phục Tin học THCS{% endblock %}
+
 {% block content %}
-<section class="hero-section">
-  <div class="hero-copy">
-    <span class="badge-line">✦ NỀN TẢNG HỌC TẬP #1 VIỆT NAM</span>
-    <h1 class="hero-title">
-      <span class="hero-line">Chinh phục Tin học</span>
-      <span class="hero-gradient">THCS cùng PIXEL EDU</span>
-    </h1>
-    <p>Học lý thuyết, luyện trắc nghiệm, thực hành Lab và khám phá nghề CNTT trong một không gian công nghệ giàu cảm hứng.</p>
-    <div class="hero-actions">
-      <a class="btn-primary" href="{{ url_for('auth.register') }}"><i class="fa-solid fa-rocket"></i> Bắt đầu học</a>
-      <a class="btn-ghost" href="#features"><i class="fa-solid fa-play"></i> Xem giới thiệu</a>
-    </div>
-    <div class="hero-stats">
-      <strong>1,200+</strong><span>Bài học</span>
-      <strong>4,500+</strong><span>Học sinh</span>
-      <strong>98%</strong><span>Hài lòng</span>
-    </div>
-  </div>
-  <div class="dashboard-mockup">
-    <div class="mockup-bar">
-      <span>Dashboard học sinh</span>
-      <b>98% tiến độ</b>
-    </div>
-    <div class="mockup-grid">
-      <span><i class="fa-solid fa-book-open"></i><strong>24</strong><small>Bài đã học</small></span>
-      <span><i class="fa-solid fa-circle-check"></i><strong>18</strong><small>Quiz hoàn thành</small></span>
-      <span><i class="fa-solid fa-flask"></i><strong>07</strong><small>Lab đã nộp</small></span>
-      <span><i class="fa-solid fa-trophy"></i><strong>420</strong><small>Điểm thi đấu</small></span>
-    </div>
-    <div class="mockup-chart">
-      <div>
-        <strong>Tiến độ tuần này</strong>
-        <small>Python cơ bản • HTML • An toàn số</small>
+<section class="edu-landing">
+  <div class="edu-hero">
+    <div class="edu-hero-content">
+      <div class="edu-eyebrow">
+        <i class="fa-solid fa-star"></i>
+        Nền tảng học Tin học THCS vui nhộn
       </div>
-      <p><b style="width: 88%"></b></p>
-      <p><b style="width: 72%"></b></p>
-      <p><b style="width: 55%"></b></p>
-    </div>
-  </div>
-</section>
-
-<section class="stats-bar" data-counters>
-  <div><i class="fa-solid fa-graduation-cap"></i><strong data-count="320">0</strong><span>Bài học</span></div>
-  <div><i class="fa-solid fa-folder-open"></i><strong data-count="1200">0</strong><span>Tài liệu</span></div>
-  <div><i class="fa-solid fa-flask"></i><strong data-count="85">0</strong><span>Bài Lab</span></div>
-  <div><i class="fa-solid fa-trophy"></i><strong data-count="200">0</strong><span>Bài thi đấu</span></div>
-</section>
-
-<section id="features" class="section-block">
-  <div class="section-heading">
-    <span class="eyebrow">Tính năng nổi bật</span>
-    <h2>Học tập đủ nhịp, thực hành đủ sâu</h2>
-  </div>
-  <div class="feature-grid">
-    <article class="feature-card green"><i class="fa-solid fa-book-open"></i><h3>Học tập & Trắc nghiệm</h3><p>Bài học theo lớp, quiz có tính giờ và phân tích kết quả.</p></article>
-    <article class="feature-card cyan"><i class="fa-solid fa-folder"></i><h3>Kho Tài Liệu</h3><p>Tài liệu, video, bộ đề và dự án mẫu được lọc theo lớp.</p></article>
-    <article class="feature-card purple"><i class="fa-solid fa-flask"></i><h3>Phòng Lab</h3><p>Scratch, Python, HTML, Internet và máy tính cơ bản.</p></article>
-    <article class="feature-card orange"><i class="fa-solid fa-shield-halved"></i><h3>Lập trình Thi đấu</h3><p>Bài tập thuật toán, nộp bài và bảng xếp hạng.</p></article>
-    <article class="feature-card pink wide"><i class="fa-solid fa-compass"></i><h3>Hướng nghiệp CNTT</h3><p>Khám phá nghề công nghệ qua trắc nghiệm và lộ trình kỹ năng.</p></article>
-  </div>
-</section>
-
-<section id="classes" class="section-block">
-  <div class="section-heading"><span class="eyebrow">Lớp học</span><h2>Chủ đề theo khối THCS</h2></div>
-  <div class="tab-panel" data-tabs>
-    <div class="tab-buttons">
-      {% for grade in ["6", "7", "8", "9"] %}
-        <button class="{{ 'active' if loop.first else '' }}" data-tab="grade-{{ grade }}">Lớp {{ grade }}</button>
-      {% endfor %}
-    </div>
-    {% set topics = {
-      "6": ["Thông tin và dữ liệu", "Máy tính", "Internet", "Thuật toán"],
-      "7": ["Mạng xã hội", "Bảng tính", "Trình chiếu", "An toàn số"],
-      "8": ["Dữ liệu", "Python", "Đồ họa", "Bản quyền"],
-      "9": ["HTML", "CSS", "Cơ sở dữ liệu", "Nghề CNTT"]
-    } %}
-    {% for grade, items in topics.items() %}
-      <div class="tab-content {{ 'active' if loop.first else '' }}" id="grade-{{ grade }}">
-        {% for item in items %}<span class="topic-pill grade-{{ grade }}">{{ item }}</span>{% endfor %}
+      <h1 class="edu-hero-title">
+        Chinh phục
+        <span>Tin học THCS</span>
+      </h1>
+      <p class="edu-hero-copy">
+        PIXEL EDU giúp học sinh học lập trình, an toàn số, thuật toán và hướng nghiệp bằng bài học ngắn,
+        lab thực hành, game luyện tập và lộ trình rõ ràng ngay trong website.
+      </p>
+      <div class="edu-actions">
+        <a class="edu-primary" href="{{ url_for('auth.register') }}">
+          Bắt đầu học ngay
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a class="edu-secondary" href="{{ url_for('auth.login') }}">
+          Đăng nhập tài khoản mẫu
+        </a>
       </div>
-    {% endfor %}
-  </div>
-</section>
+      <form class="edu-lead-form" action="{{ url_for('auth.register') }}" method="get">
+        <input name="email" type="email" placeholder="Nhập email để tạo tài khoản học thử" aria-label="Email học thử">
+        <button type="submit">Nhận lộ trình</button>
+      </form>
+    </div>
 
-<section class="section-block">
-  <div class="testimonial-grid">
-    <article><span class="avatar-mini">A</span><h3>Nguyễn Văn An</h3><p>Lớp 6A1 • 350 XP</p><em>“Lab Python làm mình hiểu vòng lặp nhanh hơn.”</em></article>
-    <article><span class="avatar-mini">K</span><h3>Lê Minh Khôi</h3><p>Lớp 7A2 • 420 XP</p><em>“Bảng xếp hạng làm việc luyện tập vui hơn.”</em></article>
-    <article><span class="avatar-mini">B</span><h3>Trần Bảo Ngọc</h3><p>Lớp 9A3 • 510 XP</p><em>“Phần hướng nghiệp giúp mình biết nên học gì tiếp.”</em></article>
+    <div class="edu-hero-visual" aria-label="Minh họa học Tin học">
+      <div class="edu-device edu-photo-device">
+        <div class="edu-device-topbar">
+          <span></span>
+          <span></span>
+          <span></span>
+          <b>PIXEL LAB</b>
+        </div>
+        <div class="edu-media-stage">
+          <img
+            class="edu-hero-photo"
+            src="{{ url_for('static', filename='img/khai-giang-cac-lop-tin-hoc-thieu-nhi-tai-ha-noi-1.jpg') }}"
+            alt="Học sinh học Tin học cùng máy tính"
+          >
+          <div class="edu-lesson-chip">
+            <i class="fa-solid fa-gamepad"></i>
+            Game luyện phản xạ
+          </div>
+        </div>
+        <div class="edu-device-bottom">
+          <img
+            class="edu-hero-character"
+            src="{{ url_for('static', filename='img/pngegg-2021-04-19T010257.225.png') }}"
+            alt="Nhân vật học sinh thực hành máy tính"
+          >
+          <div class="edu-screen-card">
+            <h3>Lab Python: vẽ hình bằng vòng lặp</h3>
+            <div class="edu-code-lines">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="edu-floating-card two">
+        <i class="fa-solid fa-shield-halved"></i>
+        An toàn số
+      </div>
+      <div class="edu-floating-card three">
+        <i class="fa-solid fa-chart-simple"></i>
+        Gợi ý nghề nghiệp
+      </div>
+    </div>
   </div>
-</section>
 
-<section class="cta-band">
-  <h2>Sẵn sàng khởi động chưa?</h2>
-  <div>
-    <a class="btn-primary" href="{{ url_for('auth.register') }}?role=student">Đăng ký học sinh</a>
-    <a class="btn-ghost" href="{{ url_for('auth.register') }}?role=teacher">Đăng ký giáo viên</a>
+  <div class="landing-stats">
+    <div class="landing-stat">
+      <strong>30%+</strong>
+      <span>Dữ liệu mẫu thật cho từng module</span>
+    </div>
+    <div class="landing-stat">
+      <strong>5+</strong>
+      <span>Lab thực hành mở trong website</span>
+    </div>
+    <div class="landing-stat">
+      <strong>Top 5</strong>
+      <span>Ngành nghề phù hợp theo biểu đồ</span>
+    </div>
+    <div class="landing-stat">
+      <strong>100%</strong>
+      <span>Giao diện tiếng Việt UTF-8</span>
+    </div>
   </div>
+
+  <section class="landing-method-section">
+    <p class="section-kicker">Cách học</p>
+    <h2 class="section-title">Học Tin học bằng trải nghiệm ngắn, rõ và có điểm vui.</h2>
+    <p class="section-copy">
+      Nội dung được chia thành bài học, tài liệu, phòng lab, cuộc thi, game và hướng nghiệp để học sinh
+      hiểu kiến thức rồi áp dụng ngay.
+    </p>
+    <div class="landing-method-grid">
+      <article class="method-card">
+        <i class="fa-solid fa-book-open-reader"></i>
+        <h3>Học theo bài</h3>
+        <p>Video, nội dung đọc và câu hỏi kiểm tra giúp học sinh nắm kiến thức nền tảng.</p>
+      </article>
+      <article class="method-card">
+        <i class="fa-solid fa-laptop-code"></i>
+        <h3>Làm lab thực hành</h3>
+        <p>Bài lab bám sát Tin học THCS, mở trực tiếp trong website để không bị rời luồng học.</p>
+      </article>
+      <article class="method-card">
+        <i class="fa-solid fa-trophy"></i>
+        <h3>Thử sức cuộc thi</h3>
+        <p>Đề bài dài hơn, mô tả rõ yêu cầu, input-output và gợi ý tư duy thuật toán.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="landing-image-band">
+    <div class="image-band-copy">
+      <p class="section-kicker">Không gian học tập</p>
+      <h2 class="section-title">Giao diện gần gũi hơn với học sinh THCS.</h2>
+      <p class="section-copy">
+        Các hình minh họa mới giúp trang bớt khô, dễ nhìn hơn và giữ đúng tinh thần học Tin học vui vẻ.
+      </p>
+    </div>
+    <div class="image-band-grid">
+      <figure>
+        <img src="{{ url_for('static', filename='img/hinh-nen-powerpoint-tin-hoc-thumbnail.jpg') }}" alt="Nền học Tin học">
+        <figcaption>Bài học trực quan</figcaption>
+      </figure>
+      <figure>
+        <img src="{{ url_for('static', filename='img/tin-hoc-la-gi-1.jpg') }}" alt="Minh họa công nghệ thông tin">
+        <figcaption>Kết nối công nghệ</figcaption>
+      </figure>
+      <figure>
+        <img src="{{ url_for('static', filename='img/pngtree-cartoon-kids-learning-with-laptops-illustration-png-image_14702306.png') }}" alt="Các bạn nhỏ học bằng laptop">
+        <figcaption>Học cùng bạn bè</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="roadmap-section">
+    <p class="section-kicker">Lộ trình</p>
+    <h2 class="section-title">Từ làm quen máy tính đến định hướng nghề công nghệ.</h2>
+    <div class="roadmap-grid">
+      <article class="roadmap-card">
+        <i class="fa-solid fa-seedling"></i>
+        <h3>Khởi động</h3>
+        <p>Làm quen tư duy số, an toàn Internet, sử dụng công cụ học tập và quản lý tệp.</p>
+      </article>
+      <article class="roadmap-card">
+        <i class="fa-solid fa-puzzle-piece"></i>
+        <h3>Thực hành</h3>
+        <p>Luyện thuật toán, Python cơ bản, bảng tính, xử lý dữ liệu và mini project.</p>
+      </article>
+      <article class="roadmap-card">
+        <i class="fa-solid fa-compass"></i>
+        <h3>Định hướng</h3>
+        <p>Làm trắc nghiệm sở thích để xem top ngành phù hợp và lộ trình học tiếp theo.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="feature-section">
+    <p class="section-kicker">Tính năng</p>
+    <h2 class="section-title">Đủ công cụ cho học sinh và giáo viên trong một nơi.</h2>
+    <div class="feature-grid">
+      <article class="feature-card">
+        <i class="fa-solid fa-user-graduate"></i>
+        <h3>Không gian học sinh</h3>
+        <p>Xem bài học, tài liệu, game, cuộc thi, tiến độ và kết quả hướng nghiệp.</p>
+      </article>
+      <article class="feature-card">
+        <i class="fa-solid fa-chalkboard-user"></i>
+        <h3>Không gian giáo viên</h3>
+        <p>Quản lý lớp, bài học, tài liệu, bài lab, câu hỏi và theo dõi hoạt động học tập.</p>
+      </article>
+      <article class="feature-card">
+        <i class="fa-solid fa-window-restore"></i>
+        <h3>Mở trong website</h3>
+        <p>Tài liệu, link và nội dung học được ưu tiên hiển thị nội bộ để trải nghiệm liền mạch.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="landing-cta">
+    <h2>Sẵn sàng biến Tin học thành môn học dễ mê?</h2>
+    <p>Đăng ký tài khoản học sinh hoặc đăng nhập giáo viên để bắt đầu quản lý nội dung.</p>
+    <div class="edu-actions" style="justify-content: center;">
+      <a class="edu-primary" href="{{ url_for('auth.register') }}">Tạo tài khoản</a>
+      <a class="edu-secondary" href="{{ url_for('auth.login') }}">Đăng nhập</a>
+    </div>
+  </section>
 </section>
 {% endblock %}

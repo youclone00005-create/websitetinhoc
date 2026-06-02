@@ -149,6 +149,18 @@ def documents():
     return render_template("student/documents.html", **student_context(), documents=docs, filters={"grade": grade, "type": doc_type, "q": query})
 
 
+@student_bp.route("/documents/<document_id>")
+@login_required
+@role_required("student")
+def document_detail(document_id):
+    documents_data = read_json("documents.json").get("documents", [])
+    document = next((doc for doc in documents_data if doc.get("id") == document_id), None)
+    if not document:
+        flash("Không tìm thấy tài liệu.", "danger")
+        return redirect(url_for("student.documents"))
+    return render_template("student/document_detail.html", **student_context(), document=document)
+
+
 @student_bp.route("/lab")
 @login_required
 @role_required("student")
@@ -273,15 +285,28 @@ def career():
 def career_quiz():
     data = read_json("career_quiz.json")
     result = None
+    top_results = []
     if request.method == "POST":
-        scores = {}
+        careers = {career.get("key"): career for career in data.get("careers", [])}
+        scores = {key: 0 for key in careers}
         for question in data.get("questions", []):
             career_key = request.form.get(question["id"])
-            scores[career_key] = scores.get(career_key, 0) + 1
+            if career_key:
+                scores[career_key] = scores.get(career_key, 0) + 1
+        total = max(sum(scores.values()), 1)
+        top_results = []
+        for key, score in sorted(scores.items(), key=lambda item: item[1], reverse=True)[:5]:
+            career = careers.get(key)
+            if career:
+                top_results.append({
+                    "career": career,
+                    "score": score,
+                    "percent": round(score / total * 100),
+                })
         top_key = max(scores, key=scores.get) if scores else "software"
-        result = next((career for career in data.get("careers", []) if career.get("key") == top_key), None)
+        result = careers.get(top_key)
         add_activity(session["user_id"], "Hoàn thành trắc nghiệm hướng nghiệp CNTT", "fa-compass")
-    return render_template("student/career_quiz.html", **student_context(), questions=data.get("questions", []), careers=data.get("careers", []), result=result)
+    return render_template("student/career_quiz.html", **student_context(), questions=data.get("questions", []), careers=data.get("careers", []), result=result, top_results=top_results)
 
 
 @student_bp.route("/profile", methods=["GET", "POST"])

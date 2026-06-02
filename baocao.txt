@@ -1,0 +1,76 @@
+BAO CAO CHUC NANG DU AN PIXEL EDU - WEBSITE HOC TIN HOC THCS
+
+1. Tong quan du an
+PIXEL EDU la website hoc tap mon Tin hoc THCS duoc xay dung bang Python Flask. He thong dung file JSON de luu du lieu, khong su dung co so du lieu SQL. Du an co hai vai tro chinh la Hoc sinh va Giao vien.
+
+2. Chuc nang trang chu
+Trang chu gioi thieu nen tang hoc tap PIXEL EDU, hien thi thong tin noi bat, cac tinh nang chinh, thong ke, cac lop hoc va loi keu goi dang ky. Trang nay giup nguoi dung hieu nhanh website dung de hoc Tin hoc, luyen tap, thuc hanh va kham pha nghe CNTT.
+
+3. Chuc nang dang ky va dang nhap
+Nguoi dung co the tao tai khoan hoc sinh hoac giao vien. Khi dang ky, thong tin duoc luu vao file users.json va mat khau duoc ma hoa. Khi dang nhap, he thong kiem tra email, mat khau va vai tro, sau do chuyen nguoi dung den dashboard phu hop.
+
+4. Phan quyen nguoi dung
+He thong tach ro quyen hoc sinh va giao vien. Hoc sinh chi duoc hoc bai, lam quiz, nop bai lab, choi game va xem tien do ca nhan. Giao vien duoc quan ly noi dung, tai lieu, bai lab, bai thi dau, cau hoi game, theo doi hoc sinh va xem bao cao.
+
+5. Dashboard hoc sinh
+Dashboard hoc sinh hien thi tong quan qua trinh hoc tap nhu so bai da hoc, quiz da lam, lab da nop, diem thi dau, tien do theo lop, hoat dong gan day, bang xep hang va bai hoc goi y. Chuc nang nay giup hoc sinh nam duoc tien do hoc cua minh.
+
+6. Dashboard giao vien
+Dashboard giao vien hien thi tong so hoc sinh, so bai lab cho cham, so bai hoc da tao, so tai lieu da dang, bang hoc sinh gan day, bieu do tien do va danh sach bai lab can xu ly. Chuc nang nay giup giao vien quan ly lop hoc va noi dung nhanh hon.
+
+7. Module bai hoc
+Hoc sinh co the xem danh sach bai hoc theo lop 6, 7, 8, 9. Moi bai hoc co chu de, noi dung ly thuyet, hinh minh hoa, video va nut lam trac nghiem. Giao vien co the them, sua, xoa bai hoc va quan ly cau hoi trac nghiem lien quan.
+
+8. Module trac nghiem
+Sau khi hoc bai, hoc sinh co the lam quiz theo bai. He thong hien cau hoi, dap an, tinh diem va hien phan giai thich sau khi nop bai. Ket qua quiz duoc luu de tinh tien do va diem trung binh.
+
+9. Module kho tai lieu
+Hoc sinh co the xem tai lieu hoc tap, video, link Google Drive va bo de theo lop hoac theo loai. Giao vien co the them tai lieu moi, sua hoac xoa tai lieu do minh dang. Chuc nang nay tao kho hoc lieu dung chung cho mon Tin hoc.
+
+10. Module phong Lab
+Hoc sinh co the thuc hanh trong cac phong Lab gom May tinh co ban, Internet, Scratch, Python va HTML. Lab Python co khung viet code va chay thu, Lab HTML co khung code va xem truoc, Lab Scratch co iframe lien ket Turbowarp. Hoc sinh co the nop bai de giao vien cham.
+
+11. Chuc nang giao bai va cham Lab
+Giao vien co the giao bai Lab theo loai Lab, deadline va lop ap dung. Khi hoc sinh nop bai, giao vien co the xem noi dung bai nop, nhap diem va nhan xet. Ket qua cham duoc luu trong lab_submissions.json.
+
+12. Module thi dau lap trinh
+Hoc sinh co the xem danh sach bai tap lap trinh, loc theo do kho, xem de bai, viet code va nop bai. He thong luu lich su nop bai, ket qua va diem. Giao vien co the them, sua, xoa bai thi dau va xem bai nop cua hoc sinh.
+
+13. Module huong nghiep CNTT
+Hoc sinh co the kham pha cac nhom nghe CNTT nhu lap trinh phan mem, tri tue nhan tao, an ninh mang, du lieu va thiet ke. He thong co trac nghiem huong nghiep de goi y nghe phu hop dua tren cau tra loi cua hoc sinh.
+
+14. Ho so hoc sinh
+Hoc sinh co the xem va sua thong tin ca nhan, doi mau avatar, xem thanh tich, bieu do tien do va lich su hoat dong gan day. Chuc nang nay giup hoc sinh theo doi qua trinh hoc tap cua rieng minh.
+
+15. Ho so giao vien
+Giao vien co the xem va cap nhat ho ten, email, truong cong tac, mon day va doi mat khau. He thong cung hien thong ke ca nhan nhu so bai hoc da tao, so tai lieu da dang va so bai Lab da cham.
+
+16. Quan ly hoc sinh
+Giao vien co the xem danh sach hoc sinh, tim kiem, loc theo lop, sap xep theo ten, diem hoac tien do. Giao vien cung co the xem chi tiet tung hoc sinh gom tien do bai hoc, ket qua quiz, bai Lab va ket qua thi dau.
+
+17. Bao cao tong hop
+Giao vien co the xem cac bao cao ve tien do lop, diem quiz, tinh hinh nop Lab, ket qua thi dau va top hoc sinh. Bao cao su dung bieu do Chart.js de ho tro giao vien danh gia tinh hinh hoc tap.
+
+18. Module Game
+He thong co khu vuc Game danh cho hoc sinh, giup hoc sinh hoc Tin hoc qua tro choi va nhan diem XP. Module Game gom Game Hub, bang xep hang, diem cao ca nhan va thanh tich.
+
+19. Game Ai la trieu phu Tin hoc
+Day la game trac nghiem gom 15 cau hoi tu de den kho. Hoc sinh chon cap do theo lop hoac tong hop, tra loi tung cau, su dung quyen tro giup 50:50, hoi ca lop va goi ban than. Diem dat duoc duoc luu vao lich su choi va bang xep hang.
+
+20. Game Truy tim Virus May tinh
+Day la game dang Minesweeper ve bao mat may tinh. Hoc sinh mo o tren luoi de tim vi tri virus, dat co bang Shift+Click va doc goi y ky thuat ve virus, firewall, HTTPS, antivirus. Khi thang, hoc sinh nhan XP va duoc ghi nhan vao bang xep hang Virus Hunter.
+
+21. Quan ly cau hoi Game
+Giao vien co the them, sua, xoa cau hoi cho game Ai la trieu phu Tin hoc. Moi cau hoi gom lop, do kho, chu de, noi dung cau hoi, 4 dap an, dap an dung va giai thich.
+
+22. He thong XP va huy hieu
+Hoc sinh co diem XP tu qua trinh hoc, thi dau va choi game. He thong co cac huy hieu nhu bai hoc dau tien, quiz master, nguoi choi moi, trieu phu Tin hoc, tho san Virus. Chuc nang nay tao dong luc hoc tap va canh tranh lanh manh.
+
+23. Luu tru du lieu JSON
+Toan bo du lieu cua he thong duoc luu trong thu muc data, bao gom users, lessons, quizzes, progress, documents, lab submissions, contest problems, contest submissions, career quiz, game questions, virus maps, game scores va leaderboard.
+
+24. Kiem tra va deploy
+Du an co file requirements.txt, Procfile, render.yaml va .python-version de ho tro deploy len Render. He thong co smoke test trong scripts/smoke_test.py de kiem tra cac route chinh truoc khi deploy.
+
+25. Ket luan
+Du an PIXEL EDU gom day du cac chuc nang hoc tap, thuc hanh, quan ly, bao cao, thi dau, huong nghiep va game hoa. Website phu hop lam ban demo cho nen tang hoc Tin hoc THCS voi hai vai tro ro rang la hoc sinh va giao vien.

@@ -304,7 +304,7 @@ if (virusGame) {
   const renderCell = (index, value, revealVirus = false) => {
     const cell = grid.querySelector(`[data-cell="${index}"]`);
     if (!cell) return;
-    cell.classList.remove("hidden");
+    cell.classList.remove("covered");
     if (value === -1 || revealVirus) {
       cell.className = "virus-cell virus";
       cell.textContent = "🦠";
@@ -365,3 +365,15 @@ if (virusGame) {
     }
   });
 }
+
+document.querySelectorAll("[data-career-open]").forEach((button) => {
+  button.addEventListener("click", () => {
+    document.querySelector(`[data-career-modal="${button.dataset.careerOpen}"]`)?.showModal();
+  });
+});
+
+document.querySelectorAll("[data-career-close]").forEach((button) => {
+  button.addEventListener("click", () => {
+    button.closest("dialog")?.close();
+  });
+});

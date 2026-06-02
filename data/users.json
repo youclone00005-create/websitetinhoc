@@ -4,12 +4,12 @@
       "id": "u001",
       "name": "Nguyễn Văn An",
       "email": "an@example.com",
-      "password_hash": "scrypt:32768:8:1$BMB8nsqhKGqeoiqQ$dfdd99a2945433a2d79b7035107ac18f780aa5770b5a4446c3dead81d690cd5fc4e25b65eba1f336067ef2cd6be1eaca6788c6a415b989bb5a4b550deb4d178d",
+      "password_hash": "scrypt:32768:8:1$5u9POPK7UpmZNAkI$9eb5c6f0b12ff5c91dab46f8e1be0b56436102e1a85bfd2b4e2d64db627fa9ef243998e23b6bc48aba84eb74d56ec45c3f147228728e53a58941a5dee467cb05",
       "role": "student",
       "grade": "6",
       "class_name": "6A1",
       "avatar_color": "#00d4ff",
-      "created_at": "2026-06-02T19:05:55",
+      "created_at": "2026-06-02T20:29:12",
       "points": 370,
       "badges": [
         "first_lesson",
@@ -21,12 +21,12 @@
       "id": "u002",
       "name": "Lê Minh Khôi",
       "email": "khoi@example.com",
-      "password_hash": "scrypt:32768:8:1$DItARIl3RMVMzO4d$a93f158b810019975e32cb2ff735d2c2986f68145745a7693bf4d46128cb99a4b0e50651bbf56e2beaa787b4d88fd4962d79ae510a7a3d252f4faf2f1d26c2e3",
+      "password_hash": "scrypt:32768:8:1$e7ZnBI3SA4C2GRsj$329b18998611f8f5369a31c1b0af48b876be9d3f8214483b70b6899a2efd2166f6e99a01eda0dcb5320599bef3b18a23c176b5d9c916d1b567773fa0dae2a06f",
       "role": "student",
       "grade": "7",
       "class_name": "7A2",
       "avatar_color": "#10b981",
-      "created_at": "2026-06-02T19:05:55",
+      "created_at": "2026-06-02T20:29:12",
       "points": 420,
       "badges": [
         "first_lesson"
@@ -36,12 +36,12 @@
       "id": "t001",
       "name": "Trần Thị Bình",
       "email": "binh@example.com",
-      "password_hash": "scrypt:32768:8:1$WJafxyK66rzOjVQ2$344120cf803912cf0fd47b47ba235c666a0ca0ac3a28334e33ded3e8ede3c32c3fb887d41a97e8d6647c53ea72f717c310b0038f94a25c80896a2c47f61f2b93",
+      "password_hash": "scrypt:32768:8:1$eq2Ms0AeOmNgTTBM$07083c9714cf949b3fd8f24ab141aa0865f4cad489019b43486a96cb26531e5c8c134ef7d0eed91bd013a05c4b1fe2d0c6e0bc205249ff0e5ea85fb3fc9d7956",
       "role": "teacher",
       "subject": "Tin học",
       "school": "Trường THCS Pixel",
       "avatar_color": "#8b5cf6",
-      "created_at": "2026-06-02T19:05:55"
+      "created_at": "2026-06-02T20:29:12"
     }
   ]
 }

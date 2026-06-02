@@ -1,4 +1,5 @@
 from werkzeug.security import generate_password_hash
+from urllib.parse import quote_plus
 
 from utils import now_iso, today_text, write_json
 
@@ -52,6 +53,11 @@ def lesson_theory(grade, topic, title):
     """
 
 
+def lesson_video_url(grade, topic, title):
+    query = quote_plus(f"Tin học lớp {grade} {title} {topic} bài giảng")
+    return f"https://www.youtube.com/embed?listType=search&list={query}"
+
+
 def build_lessons_and_quizzes():
     lessons = []
     quizzes = []
@@ -67,7 +73,7 @@ def build_lessons_and_quizzes():
                 "title": title,
                 "theory": lesson_theory(grade, topic, title),
                 "images": ["https://images.unsplash.com/photo-1516321318423-f06f85e504b3"],
-                "video_url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+                "video_url": lesson_video_url(grade, topic, title),
                 "order": order,
                 "quiz_id": quiz_id,
                 "created_by": "t001",
@@ -258,15 +264,16 @@ def seed():
             "url": url,
             "grades": grades,
             "description": description,
+            "content": content,
             "uploaded_by": "t001",
             "created_at": today_text(),
         }
-        for index, (title, doc_type, url, grades, description) in enumerate([
-            ("Sách giáo khoa Tin học 6", "pdf", "https://hanhtrangso.nxbgd.vn", ["6"], "Tài liệu đọc thêm cho học sinh lớp 6."),
-            ("Video an toàn Internet", "video", "https://www.youtube.com", ["6", "7"], "Video gợi ý thảo luận về an toàn số."),
-            ("Bộ đề ôn tập Tin học 7", "exam", "https://drive.google.com", ["7"], "Câu hỏi ôn tập cuối học kỳ."),
-            ("Mẫu dự án HTML cá nhân", "drive", "https://drive.google.com", ["8", "9"], "Tệp mẫu để luyện thiết kế trang web."),
-            ("Từ khóa tìm kiếm hiệu quả", "pdf", "https://hanhtrangso.nxbgd.vn", ["6", "7", "8", "9"], "Mẹo tìm kiếm thông tin học tập."),
+        for index, (title, doc_type, url, grades, description, content) in enumerate([
+            ("Sách giáo khoa Tin học 6", "pdf", "", ["6"], "Tài liệu đọc thêm cho học sinh lớp 6.", "<h2>Thông tin và dữ liệu</h2><p>Tài liệu tóm tắt các khái niệm thông tin, dữ liệu, bit, byte và cách máy tính xử lý thông tin.</p><ul><li>Phân biệt thông tin và dữ liệu.</li><li>Nhận biết thiết bị vào, thiết bị ra.</li><li>Thực hành sắp xếp tệp trong thư mục.</li></ul>"),
+            ("Video an toàn Internet", "video", "https://www.youtube.com/embed?listType=search&list=an+to%C3%A0n+internet+cho+h%E1%BB%8Dc+sinh+THCS", ["6", "7"], "Video gợi ý thảo luận về an toàn số.", "<p>Video được nhúng trong website để học sinh xem trực tiếp, không mở tab ngoài.</p>"),
+            ("Bộ đề ôn tập Tin học 7", "exam", "", ["7"], "Câu hỏi ôn tập cuối học kỳ.", "<h2>Bộ đề ôn tập</h2><p>Gồm câu hỏi về bảng tính, trình chiếu, mạng xã hội và an toàn số.</p><ol><li>Nêu công dụng của hàm SUM.</li><li>Giải thích vì sao không nên chia sẻ mật khẩu.</li><li>Thiết kế bố cục slide cho bài thuyết trình 3 trang.</li></ol>"),
+            ("Mẫu dự án HTML cá nhân", "drive", "", ["8", "9"], "Tệp mẫu để luyện thiết kế trang web.", "<h2>Dự án mẫu</h2><p>Tạo trang giới thiệu bản thân gồm tiêu đề, ảnh, đoạn văn, danh sách sở thích và liên kết nội bộ.</p><pre>&lt;h1&gt;Xin chào&lt;/h1&gt;\n&lt;p&gt;Đây là trang của em.&lt;/p&gt;</pre>"),
+            ("Từ khóa tìm kiếm hiệu quả", "pdf", "", ["6", "7", "8", "9"], "Mẹo tìm kiếm thông tin học tập.", "<h2>Kỹ thuật tìm kiếm</h2><p>Dùng từ khóa ngắn, đúng trọng tâm; thêm dấu ngoặc kép khi cần tìm cụm chính xác; kiểm tra nguồn và ngày cập nhật.</p>"),
         ], start=1)
     ]
 
@@ -301,32 +308,118 @@ def seed():
             "grades": ["6", "7"],
             "created_at": now_iso(),
         },
+        {
+            "id": "la004",
+            "teacher_id": "t001",
+            "lab_type": "basic",
+            "title": "Sắp xếp thư mục học tập",
+            "description": "Tạo cây thư mục gồm Tin hoc, Bai hoc, Hinh anh, Bai nop; mô tả cách đặt tên tệp rõ ràng.",
+            "deadline": "2026-12-31T23:59",
+            "grades": ["6", "7"],
+            "created_at": now_iso(),
+        },
+        {
+            "id": "la005",
+            "teacher_id": "t001",
+            "lab_type": "internet",
+            "title": "Kiểm tra độ tin cậy của website",
+            "description": "Tìm một website học tập, kiểm tra tác giả, ngày cập nhật, giao thức HTTPS và ghi nhận xét.",
+            "deadline": "2026-12-31T23:59",
+            "grades": ["6", "7", "8", "9"],
+            "created_at": now_iso(),
+        },
+        {
+            "id": "la006",
+            "teacher_id": "t001",
+            "lab_type": "python",
+            "title": "Tính điểm trung bình môn",
+            "description": "Nhập ba điểm kiểm tra, tính điểm trung bình và in ra xếp loại Đạt hoặc Cần cố gắng.",
+            "deadline": "2026-12-31T23:59",
+            "grades": ["8", "9"],
+            "created_at": now_iso(),
+        },
+        {
+            "id": "la007",
+            "teacher_id": "t001",
+            "lab_type": "html",
+            "title": "Trang giới thiệu câu lạc bộ Tin học",
+            "description": "Thiết kế trang HTML có tiêu đề, lịch sinh hoạt, danh sách thành viên và biểu mẫu đăng ký.",
+            "deadline": "2026-12-31T23:59",
+            "grades": ["8", "9"],
+            "created_at": now_iso(),
+        },
+        {
+            "id": "la008",
+            "teacher_id": "t001",
+            "lab_type": "scratch",
+            "title": "Trò chơi né vật cản",
+            "description": "Tạo trò chơi Scratch có nhân vật chính, vật cản rơi xuống, điểm số và màn hình kết thúc.",
+            "deadline": "2026-12-31T23:59",
+            "grades": ["6", "7"],
+            "created_at": now_iso(),
+        },
     ]
 
     contest_problems = [
         {
             "id": "p001",
-            "title": "Tổng hai số",
+            "title": "Tổng điểm hai bài kiểm tra",
             "difficulty": "easy",
-            "description": "Nhập hai số nguyên a, b. In ra tổng a + b.",
-            "input_format": "Một dòng chứa hai số nguyên.",
-            "output_format": "Một số nguyên là tổng.",
-            "examples": [{"input": "3 5", "output": "8"}],
-            "test_cases": [{"input": "3 5", "output": "8"}, {"input": "-1 1", "output": "0"}],
-            "tags": ["toán học", "cơ bản"],
+            "description": "Trong lớp Tin học, mỗi học sinh có hai bài kiểm tra ngắn. Giáo viên muốn chương trình nhập điểm của hai bài và in ra tổng điểm để cập nhật nhanh vào bảng theo dõi. Hai điểm đều là số nguyên không âm. Nhiệm vụ của em là đọc hai số a và b, sau đó in ra a + b.",
+            "input_format": "Một dòng chứa hai số nguyên a và b, cách nhau bởi một dấu cách. Điều kiện: 0 ≤ a, b ≤ 100.",
+            "output_format": "In ra một số nguyên duy nhất là tổng điểm của hai bài kiểm tra.",
+            "examples": [{"input": "7 8", "output": "15"}],
+            "test_cases": [{"input": "7 8", "output": "15"}, {"input": "0 10", "output": "10"}],
+            "tags": ["toán học", "nhập xuất", "cơ bản"],
             "points": 10,
         },
         {
             "id": "p002",
-            "title": "Đếm số chẵn",
+            "title": "Đếm số chẵn trong danh sách điểm",
             "difficulty": "medium",
-            "description": "Cho n số nguyên. Đếm bao nhiêu số chẵn.",
-            "input_format": "Dòng 1 là n, dòng 2 gồm n số.",
-            "output_format": "Số lượng số chẵn.",
+            "description": "Một bảng điểm có n giá trị nguyên. Giáo viên muốn biết có bao nhiêu điểm là số chẵn để thống kê nhanh những điểm có thể chia đều thành các nhóm luyện tập. Em cần viết chương trình đọc n, sau đó đọc n số nguyên và đếm số lượng phần tử chia hết cho 2.",
+            "input_format": "Dòng 1 chứa số nguyên n. Dòng 2 chứa n số nguyên, mỗi số cách nhau một dấu cách. Điều kiện: 1 ≤ n ≤ 1000, các số có giá trị từ -10^6 đến 10^6.",
+            "output_format": "In ra số lượng số chẵn xuất hiện trong dãy.",
             "examples": [{"input": "5\n1 2 4 5 6", "output": "3"}],
-            "test_cases": [{"input": "5\n1 2 4 5 6", "output": "3"}],
-            "tags": ["vòng lặp", "mảng"],
+            "test_cases": [{"input": "5\n1 2 4 5 6", "output": "3"}, {"input": "4\n-2 -1 0 3", "output": "2"}],
+            "tags": ["vòng lặp", "mảng", "đếm"],
             "points": 20,
+        },
+        {
+            "id": "p003",
+            "title": "Mật khẩu đủ mạnh",
+            "difficulty": "medium",
+            "description": "Khi học an toàn số, học sinh được yêu cầu tự kiểm tra mật khẩu. Một mật khẩu được xem là đủ mạnh trong bài này nếu có ít nhất 8 ký tự, chứa ít nhất một chữ cái và ít nhất một chữ số. Hãy viết chương trình kiểm tra chuỗi nhập vào có đạt yêu cầu hay không.",
+            "input_format": "Một dòng chứa chuỗi mật khẩu không có khoảng trắng. Độ dài chuỗi không vượt quá 100 ký tự.",
+            "output_format": "In ra MANH nếu mật khẩu đạt yêu cầu, ngược lại in ra YEU.",
+            "examples": [{"input": "TinHoc2026", "output": "MANH"}],
+            "test_cases": [{"input": "TinHoc2026", "output": "MANH"}, {"input": "abcdefg", "output": "YEU"}],
+            "tags": ["chuỗi", "an toàn số", "điều kiện"],
+            "points": 25,
+        },
+        {
+            "id": "p004",
+            "title": "Tìm điểm cao nhất của lớp",
+            "difficulty": "easy",
+            "description": "Sau một bài trắc nghiệm Tin học, giáo viên có danh sách điểm của n học sinh. Em hãy giúp giáo viên tìm ra điểm cao nhất trong danh sách. Đây là bài luyện tập thao tác duyệt dãy và cập nhật giá trị lớn nhất.",
+            "input_format": "Dòng 1 chứa n. Dòng 2 chứa n số nguyên là điểm của học sinh. Điều kiện: 1 ≤ n ≤ 1000, 0 ≤ điểm ≤ 10.",
+            "output_format": "In ra điểm cao nhất.",
+            "examples": [{"input": "6\n7 9 5 10 8 10", "output": "10"}],
+            "test_cases": [{"input": "6\n7 9 5 10 8 10", "output": "10"}],
+            "tags": ["mảng", "max", "duyệt dãy"],
+            "points": 15,
+        },
+        {
+            "id": "p005",
+            "title": "Chuẩn hóa tên tệp bài nộp",
+            "difficulty": "hard",
+            "description": "Trong phòng Lab, học sinh thường đặt tên tệp lẫn chữ hoa và chữ thường. Để dễ quản lý, giáo viên muốn chuyển tên tệp về chữ thường và thay khoảng trắng bằng dấu gạch dưới. Em hãy viết chương trình nhận một dòng văn bản là tên tệp và in ra tên đã chuẩn hóa.",
+            "input_format": "Một dòng chứa tên tệp, có thể có khoảng trắng. Độ dài không quá 200 ký tự.",
+            "output_format": "In ra tên tệp sau khi chuyển toàn bộ về chữ thường và thay mỗi khoảng trắng bằng ký tự underscore _.",
+            "examples": [{"input": "Bai Nop Python 01.py", "output": "bai_nop_python_01.py"}],
+            "test_cases": [{"input": "Bai Nop Python 01.py", "output": "bai_nop_python_01.py"}],
+            "tags": ["chuỗi", "xử lý văn bản", "lab"],
+            "points": 35,
         },
     ]
 
@@ -338,6 +431,8 @@ def seed():
             "salary": "15-45 triệu/tháng",
             "description": "Xây dựng website, ứng dụng và công cụ số giải quyết nhu cầu thực tế.",
             "skills": ["Python", "HTML", "Tư duy thuật toán", "Làm việc nhóm"],
+            "subjects": ["Thuật toán", "Python", "HTML/CSS", "Dự án nhóm"],
+            "roadmap": ["Lớp 6-7: nắm chắc thuật toán, dữ liệu và thao tác máy tính.", "Lớp 8: luyện Python cơ bản, biến, điều kiện và vòng lặp.", "Lớp 9: học HTML/CSS, làm website cá nhân và dự án nhỏ.", "Sau THCS: học JavaScript, cơ sở dữ liệu và triển khai ứng dụng web."],
         },
         {
             "key": "ai",
@@ -346,6 +441,8 @@ def seed():
             "salary": "25-70 triệu/tháng",
             "description": "Huấn luyện mô hình để máy tính nhận biết, dự đoán và hỗ trợ con người.",
             "skills": ["Toán", "Python", "Dữ liệu", "Kiên nhẫn thử nghiệm"],
+            "subjects": ["Toán", "Python", "Dữ liệu", "Biểu đồ"],
+            "roadmap": ["Lớp 6-7: rèn tư duy logic và đọc hiểu dữ liệu đơn giản.", "Lớp 8: học Python, danh sách và xử lý số liệu.", "Lớp 9: làm quen biểu đồ, dữ liệu bảng và bài toán dự đoán.", "Sau THCS: học machine learning cơ bản, xác suất và dự án AI nhỏ."],
         },
         {
             "key": "security",
@@ -354,6 +451,8 @@ def seed():
             "salary": "20-60 triệu/tháng",
             "description": "Bảo vệ hệ thống, phát hiện rủi ro và hướng dẫn người dùng an toàn.",
             "skills": ["Mạng máy tính", "Bảo mật", "Quan sát", "Đạo đức nghề nghiệp"],
+            "subjects": ["An toàn số", "Internet", "Mạng máy tính", "Virus Hunter"],
+            "roadmap": ["Lớp 6-7: học mật khẩu mạnh, phishing và văn hóa mạng.", "Lớp 8: hiểu mã độc, sao lưu và kiểm tra nguồn tải phần mềm.", "Lớp 9: học HTTPS, firewall, quyền riêng tư và phân tích rủi ro.", "Sau THCS: học mạng máy tính, Linux, bảo mật web và CTF cơ bản."],
         },
         {
             "key": "design",
@@ -362,6 +461,28 @@ def seed():
             "salary": "15-50 triệu/tháng",
             "description": "Thiết kế trải nghiệm sản phẩm số dễ dùng, đẹp và phù hợp người học.",
             "skills": ["Thẩm mỹ", "Nghiên cứu người dùng", "Prototype", "Giao tiếp"],
+            "subjects": ["Trình chiếu", "HTML/CSS", "Mỹ thuật số", "Thuyết trình"],
+            "roadmap": ["Lớp 6-7: luyện bố cục, màu sắc và trình bày slide rõ ràng.", "Lớp 8: làm poster số, quan sát nhu cầu người dùng.", "Lớp 9: học HTML/CSS và dựng giao diện web đơn giản.", "Sau THCS: học Figma, wireframe, prototype và kiểm thử người dùng."],
+        },
+        {
+            "key": "data",
+            "name": "Chuyên viên phân tích dữ liệu",
+            "group": "Dữ liệu & Thiết kế",
+            "salary": "18-55 triệu/tháng",
+            "description": "Thu thập, làm sạch và phân tích dữ liệu để tìm ra xu hướng hỗ trợ quyết định.",
+            "skills": ["Bảng tính", "Python", "Biểu đồ", "Tư duy logic"],
+            "subjects": ["Bảng tính", "Dữ liệu", "Biểu đồ", "Python"],
+            "roadmap": ["Lớp 6-7: biết phân loại thông tin và đọc bảng dữ liệu.", "Lớp 8: luyện bảng tính, công thức và biểu đồ.", "Lớp 9: học Python xử lý danh sách và dữ liệu bảng.", "Sau THCS: học SQL, trực quan hóa dữ liệu và thống kê cơ bản."],
+        },
+        {
+            "key": "network",
+            "name": "Kỹ thuật viên mạng máy tính",
+            "group": "Hạ tầng công nghệ",
+            "salary": "14-40 triệu/tháng",
+            "description": "Lắp đặt, vận hành và xử lý sự cố mạng trong trường học, doanh nghiệp hoặc trung tâm dữ liệu.",
+            "skills": ["Mạng máy tính", "Thiết bị mạng", "Bảo trì", "Kiên nhẫn"],
+            "subjects": ["Internet", "Mạng máy tính", "Phần cứng", "An toàn số"],
+            "roadmap": ["Lớp 6-7: hiểu thiết bị máy tính, Internet và quy tắc dùng mạng.", "Lớp 8: học cách kiểm tra kết nối, trình duyệt và dịch vụ trực tuyến.", "Lớp 9: tìm hiểu địa chỉ IP, HTTPS, firewall và bảo trì cơ bản.", "Sau THCS: học cấu hình router, switch, Linux và chứng chỉ mạng nhập môn."],
         },
     ]
 
@@ -374,6 +495,8 @@ def seed():
                 {"label": "Khám phá dữ liệu thông minh", "career": "ai"},
                 {"label": "Bảo vệ tài khoản", "career": "security"},
                 {"label": "Thiết kế giao diện", "career": "design"},
+                {"label": "Phân tích số liệu", "career": "data"},
+                {"label": "Kết nối hệ thống mạng", "career": "network"},
             ],
         }
         for index, question in enumerate([

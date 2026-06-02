@@ -4,11 +4,12 @@
       "id": "d001",
       "title": "Sách giáo khoa Tin học 6",
       "type": "pdf",
-      "url": "https://hanhtrangso.nxbgd.vn",
+      "url": "",
       "grades": [
         "6"
       ],
       "description": "Tài liệu đọc thêm cho học sinh lớp 6.",
+      "content": "<h2>Thông tin và dữ liệu</h2><p>Tài liệu tóm tắt các khái niệm thông tin, dữ liệu, bit, byte và cách máy tính xử lý thông tin.</p><ul><li>Phân biệt thông tin và dữ liệu.</li><li>Nhận biết thiết bị vào, thiết bị ra.</li><li>Thực hành sắp xếp tệp trong thư mục.</li></ul>",
       "uploaded_by": "t001",
       "created_at": "2026-06-02"
     },
@@ -16,12 +17,13 @@
       "id": "d002",
       "title": "Video an toàn Internet",
       "type": "video",
-      "url": "https://www.youtube.com",
+      "url": "https://www.youtube.com/embed?listType=search&list=an+to%C3%A0n+internet+cho+h%E1%BB%8Dc+sinh+THCS",
       "grades": [
         "6",
         "7"
       ],
       "description": "Video gợi ý thảo luận về an toàn số.",
+      "content": "<p>Video được nhúng trong website để học sinh xem trực tiếp, không mở tab ngoài.</p>",
       "uploaded_by": "t001",
       "created_at": "2026-06-02"
     },
@@ -29,11 +31,12 @@
       "id": "d003",
       "title": "Bộ đề ôn tập Tin học 7",
       "type": "exam",
-      "url": "https://drive.google.com",
+      "url": "",
       "grades": [
         "7"
       ],
       "description": "Câu hỏi ôn tập cuối học kỳ.",
+      "content": "<h2>Bộ đề ôn tập</h2><p>Gồm câu hỏi về bảng tính, trình chiếu, mạng xã hội và an toàn số.</p><ol><li>Nêu công dụng của hàm SUM.</li><li>Giải thích vì sao không nên chia sẻ mật khẩu.</li><li>Thiết kế bố cục slide cho bài thuyết trình 3 trang.</li></ol>",
       "uploaded_by": "t001",
       "created_at": "2026-06-02"
     },
@@ -41,12 +44,13 @@
       "id": "d004",
       "title": "Mẫu dự án HTML cá nhân",
       "type": "drive",
-      "url": "https://drive.google.com",
+      "url": "",
       "grades": [
         "8",
         "9"
       ],
       "description": "Tệp mẫu để luyện thiết kế trang web.",
+      "content": "<h2>Dự án mẫu</h2><p>Tạo trang giới thiệu bản thân gồm tiêu đề, ảnh, đoạn văn, danh sách sở thích và liên kết nội bộ.</p><pre>&lt;h1&gt;Xin chào&lt;/h1&gt;\n&lt;p&gt;Đây là trang của em.&lt;/p&gt;</pre>",
       "uploaded_by": "t001",
       "created_at": "2026-06-02"
     },
@@ -54,7 +58,7 @@
       "id": "d005",
       "title": "Từ khóa tìm kiếm hiệu quả",
       "type": "pdf",
-      "url": "https://hanhtrangso.nxbgd.vn",
+      "url": "",
       "grades": [
         "6",
         "7",
@@ -62,6 +66,7 @@
         "9"
       ],
       "description": "Mẹo tìm kiếm thông tin học tập.",
+      "content": "<h2>Kỹ thuật tìm kiếm</h2><p>Dùng từ khóa ngắn, đúng trọng tâm; thêm dấu ngoặc kép khi cần tìm cụm chính xác; kiểm tra nguồn và ngày cập nhật.</p>",
       "uploaded_by": "t001",
       "created_at": "2026-06-02"
     }

@@ -1,8 +1,42 @@
 {% extends "base.html" %}
 {% block title %}{{ problem.title }}{% endblock %}
 {% block content %}
-<section class="lab-workspace">
-  <article class="panel prose-panel"><h1>{{ problem.title }}</h1><span class="topic-pill">{{ problem.difficulty }}</span><p>{{ problem.description }}</p><h2>Input</h2><pre>{{ problem.input_format }}</pre><h2>Output</h2><pre>{{ problem.output_format }}</pre><h2>Ví dụ</h2><pre>{{ problem.examples[0].input }} → {{ problem.examples[0].output }}</pre></article>
-  <form class="panel" method="post"><h2>Editor</h2><label>Ngôn ngữ<select name="language"><option>python</option><option>cpp</option></select></label><textarea class="code-editor" name="code" rows="14">print(input())</textarea><label>Output mẫu em chạy được<textarea name="sample_output" rows="3"></textarea></label><button class="btn-primary full">Nộp bài</button>{% if judge %}<p class="judge {{ judge.result }}">{{ judge.result }} • {{ judge.points }} điểm</p>{% endif %}<h3>Lịch sử</h3>{% for item in history %}<p>{{ item.submitted_at }} • {{ item.language }} • {{ item.result }} • {{ item.points }}đ</p>{% endfor %}</form>
+<section class="contest-detail-layout">
+  <article class="panel prose-panel contest-statement">
+    <a class="btn-ghost small" href="{{ url_for('student.contest') }}">← Quay lại đấu trường</a>
+    <h1>{{ problem.title }}</h1>
+    <div class="hero-actions">
+      <span class="topic-pill">{{ problem.difficulty }}</span>
+      {% for tag in problem.tags %}<span class="topic-pill">{{ tag }}</span>{% endfor %}
+      <span class="topic-pill">{{ problem.points }} điểm</span>
+    </div>
+    <h2>Mô tả bài toán</h2>
+    <p>{{ problem.description }}</p>
+    <h2>Dữ liệu vào</h2>
+    <pre>{{ problem.input_format }}</pre>
+    <h2>Dữ liệu ra</h2>
+    <pre>{{ problem.output_format }}</pre>
+    <h2>Ví dụ</h2>
+    {% for example in problem.examples %}
+      <div class="example-grid">
+        <div><h3>Input</h3><pre>{{ example.input }}</pre></div>
+        <div><h3>Output</h3><pre>{{ example.output }}</pre></div>
+      </div>
+    {% endfor %}
+  </article>
+  <aside class="content-stack">
+    <form class="panel" method="post">
+      <h2>Editor</h2>
+      <label>Ngôn ngữ<select name="language"><option>python</option><option>cpp</option></select></label>
+      <textarea class="code-editor" name="code" rows="14">print(input())</textarea>
+      <label>Output mẫu em chạy được<textarea name="sample_output" rows="3"></textarea></label>
+      <button class="btn-primary full">Nộp bài</button>
+      {% if judge %}<p class="judge {{ judge.result }}">{{ judge.result }} • {{ judge.points }} điểm • Đáp án mẫu: {{ judge.expected }}</p>{% endif %}
+    </form>
+    <section class="panel">
+      <h2>Lịch sử nộp bài</h2>
+      {% for item in history %}<p>{{ item.submitted_at }} • {{ item.language }} • {{ item.result }} • {{ item.points }}đ</p>{% else %}<p>Chưa có lần nộp nào.</p>{% endfor %}
+    </section>
+  </aside>
 </section>
 {% endblock %}

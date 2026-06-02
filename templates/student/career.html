@@ -3,6 +3,44 @@
 {% block content %}
 <section class="content-stack">
   <div class="page-heading career-hero"><span class="eyebrow">Hướng nghiệp</span><h1>🧭 Khám phá Nghề nghiệp CNTT</h1><a class="btn-primary" href="{{ url_for('student.career_quiz') }}">Làm trắc nghiệm nghề nghiệp</a></div>
-  <div class="feature-grid">{% for career in careers %}<article class="feature-card"><i class="fa-solid fa-compass"></i><h3>{{ career.name }}</h3><p>{{ career.description }}</p><span>{{ career.salary }}</span><div>{% for skill in career.skills %}<span class="topic-pill">{{ skill }}</span>{% endfor %}</div></article>{% endfor %}</div>
+  <div class="feature-grid career-card-grid">
+    {% for career in careers %}
+      <article class="feature-card career-card" data-career-card="{{ career.key }}">
+        <button class="career-card-button" type="button" data-career-open="{{ career.key }}">
+          <i class="fa-solid fa-compass"></i>
+          <h3>{{ career.name }}</h3>
+          <p>{{ career.description }}</p>
+          <span>{{ career.salary }}</span>
+          <div>{% for skill in career.skills %}<span class="topic-pill">{{ skill }}</span>{% endfor %}</div>
+        </button>
+      </article>
+      <dialog class="game-modal career-modal" data-career-modal="{{ career.key }}">
+        <div class="career-modal-content">
+          <header class="career-modal-header">
+            <span class="eyebrow">{{ career.group }}</span>
+            <h2>{{ career.name }}</h2>
+            <p>{{ career.description }}</p>
+          </header>
+          <div class="career-modal-meta">
+            <i class="fa-solid fa-sack-dollar"></i>
+            <p><strong>Mức lương tham khảo</strong><span>{{ career.salary }}</span></p>
+          </div>
+          <section class="career-modal-section">
+            <h3>Kỹ năng cần học</h3>
+            <div class="career-pill-row">{% for skill in career.skills %}<span class="topic-pill">{{ skill }}</span>{% endfor %}</div>
+          </section>
+          <section class="career-modal-section">
+            <h3>Môn THCS liên quan</h3>
+            <div class="career-pill-row">{% for subject in career.subjects %}<span class="topic-pill">{{ subject }}</span>{% endfor %}</div>
+          </section>
+          <section class="career-modal-section">
+            <h3>Lộ trình học tập</h3>
+            <ol class="career-roadmap">{% for step in career.roadmap %}<li>{{ step }}</li>{% endfor %}</ol>
+          </section>
+        </div>
+        <button class="career-modal-close" type="button" data-career-close aria-label="Đóng">×</button>
+      </dialog>
+    {% endfor %}
+  </div>
 </section>
 {% endblock %}

@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}{{ document.title }}{% endblock %}
+{% block content %}
+<section class="content-stack">
+  <a class="btn-ghost small" href="{{ url_for('student.documents') }}">← Quay lại kho tài liệu</a>
+  <article class="panel prose-panel document-viewer">
+    <span class="eyebrow">{{ document.type|upper }}</span>
+    <h1>{{ document.title }}</h1>
+    <p>{{ document.description }}</p>
+    <p><strong>Lớp áp dụng:</strong> {{ document.grades|join(", ") }}</p>
+    {% if document.url %}
+      <iframe class="internal-resource-frame" src="{{ document.url }}" title="{{ document.title }}" allowfullscreen></iframe>
+    {% endif %}
+    <div class="document-content">{{ document.content|safe }}</div>
+  </article>
+</section>
+{% endblock %}

@@ -202,6 +202,17 @@ def documents():
     return render_template("teacher/manage_documents.html", **teacher_context(), documents=docs)
 
 
+@teacher_bp.route("/documents/<document_id>")
+@login_required
+@role_required("teacher")
+def document_detail(document_id):
+    document = next((doc for doc in read_json("documents.json").get("documents", []) if doc.get("id") == document_id), None)
+    if not document:
+        flash("Không tìm thấy tài liệu.", "danger")
+        return redirect(url_for("teacher.documents"))
+    return render_template("teacher/document_detail.html", **teacher_context(), document=document)
+
+
 @teacher_bp.route("/lab", methods=["GET", "POST"])
 @login_required
 @role_required("teacher")

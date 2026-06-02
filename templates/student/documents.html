@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block title %}Kho tài liệu{% endblock %}
 {% block content %}
-<section class="filter-layout">
+<section class="documents-layout">
   <aside class="side-panel">
     <h2>Bộ lọc</h2>
     <form>
@@ -13,7 +13,24 @@
   </aside>
   <div class="content-stack">
     <div class="page-heading"><span class="eyebrow">Tài liệu</span><h1>Kho tài nguyên học tập</h1></div>
-    <div class="document-grid">{% for doc in documents %}<article class="document-card {{ doc.type }}"><i class="fa-solid fa-file-lines"></i><h3>{{ doc.title }}</h3><p>{{ doc.description }}</p><span>{{ doc.grades|join(", ") }}</span><a class="btn-ghost small" href="{{ doc.url }}" target="_blank">Xem tài liệu →</a></article>{% else %}<p>Không có tài liệu phù hợp.</p>{% endfor %}</div>
+    <div class="document-grid documents-page-grid">
+      {% for doc in documents %}
+        <article class="document-card {{ doc.type }}">
+          <div class="document-icon"><i class="fa-solid {{ 'fa-video' if doc.type == 'video' else 'fa-file-lines' }}"></i></div>
+          <div class="document-body">
+            <span class="topic-pill">{{ doc.type|upper }}</span>
+            <h3>{{ doc.title }}</h3>
+            <p>{{ doc.description }}</p>
+          </div>
+          <div class="document-footer">
+            <span>Lớp {{ doc.grades|join(", ") }}</span>
+            <a class="btn-ghost small" href="{{ url_for('student.document_detail', document_id=doc.id) }}">Xem tài liệu →</a>
+          </div>
+        </article>
+      {% else %}
+        <p>Không có tài liệu phù hợp.</p>
+      {% endfor %}
+    </div>
   </div>
 </section>
 {% endblock %}

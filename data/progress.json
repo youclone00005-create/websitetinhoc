@@ -3,17 +3,17 @@
     {
       "student_id": "u001",
       "lesson_id": "l601",
-      "completed_at": "2026-06-02T19:05:55"
+      "completed_at": "2026-06-02T20:29:12"
     },
     {
       "student_id": "u001",
       "lesson_id": "l602",
-      "completed_at": "2026-06-02T19:05:55"
+      "completed_at": "2026-06-02T20:29:12"
     },
     {
       "student_id": "u002",
       "lesson_id": "l701",
-      "completed_at": "2026-06-02T19:05:55"
+      "completed_at": "2026-06-02T20:29:12"
     }
   ],
   "quiz_results": [
@@ -25,7 +25,7 @@
       "score": 3,
       "total": 3,
       "answers": {},
-      "created_at": "2026-06-02T19:05:55"
+      "created_at": "2026-06-02T20:29:12"
     },
     {
       "id": "qr002",
@@ -35,23 +35,65 @@
       "score": 2,
       "total": 3,
       "answers": {},
-      "created_at": "2026-06-02T19:05:55"
+      "created_at": "2026-06-02T20:29:12"
     }
   ],
   "activities": [
+    {
+      "id": "act_e34da094",
+      "student_id": "u001",
+      "text": "Hoàn thành trắc nghiệm hướng nghiệp CNTT",
+      "icon": "fa-compass",
+      "created_at": "2026-06-02T21:25:36"
+    },
+    {
+      "id": "act_371e8129",
+      "student_id": "u001",
+      "text": "Hoàn thành trắc nghiệm hướng nghiệp CNTT",
+      "icon": "fa-compass",
+      "created_at": "2026-06-02T21:19:17"
+    },
+    {
+      "id": "act_a8761519",
+      "student_id": "u001",
+      "text": "Hoàn thành trắc nghiệm hướng nghiệp CNTT",
+      "icon": "fa-compass",
+      "created_at": "2026-06-02T21:09:25"
+    },
+    {
+      "id": "act_f5cb5619",
+      "student_id": "u001",
+      "text": "Hoàn thành trắc nghiệm hướng nghiệp CNTT",
+      "icon": "fa-compass",
+      "created_at": "2026-06-02T21:05:22"
+    },
+    {
+      "id": "act_28b512a8",
+      "student_id": "u001",
+      "text": "Hoàn thành trắc nghiệm hướng nghiệp CNTT",
+      "icon": "fa-compass",
+      "created_at": "2026-06-02T21:00:55"
+    },
+    {
+      "id": "act_95849bb8",
+      "student_id": "u001",
+      "text": "Hoàn thành trắc nghiệm hướng nghiệp CNTT",
+      "icon": "fa-compass",
+      "created_at": "2026-06-02T20:51:07"
+    },
     {
       "id": "act001",
       "student_id": "u001",
       "text": "Hoàn thành bài Thông tin trong máy tính",
       "icon": "fa-book-open",
-      "created_at": "2026-06-02T19:05:55"
+      "created_at": "2026-06-02T20:29:12"
     },
     {
       "id": "act002",
       "student_id": "u001",
       "text": "Làm trắc nghiệm đạt 3/3",
       "icon": "fa-circle-check",
-      "created_at": "2026-06-02T19:05:55"
+      "created_at": "2026-06-02T20:29:12"
     }
   ]
 }

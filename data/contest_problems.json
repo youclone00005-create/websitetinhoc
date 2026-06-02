@@ -2,40 +2,41 @@
   "problems": [
     {
       "id": "p001",
-      "title": "Tổng hai số",
+      "title": "Tổng điểm hai bài kiểm tra",
       "difficulty": "easy",
-      "description": "Nhập hai số nguyên a, b. In ra tổng a + b.",
-      "input_format": "Một dòng chứa hai số nguyên.",
-      "output_format": "Một số nguyên là tổng.",
+      "description": "Trong lớp Tin học, mỗi học sinh có hai bài kiểm tra ngắn. Giáo viên muốn chương trình nhập điểm của hai bài và in ra tổng điểm để cập nhật nhanh vào bảng theo dõi. Hai điểm đều là số nguyên không âm. Nhiệm vụ của em là đọc hai số a và b, sau đó in ra a + b.",
+      "input_format": "Một dòng chứa hai số nguyên a và b, cách nhau bởi một dấu cách. Điều kiện: 0 ≤ a, b ≤ 100.",
+      "output_format": "In ra một số nguyên duy nhất là tổng điểm của hai bài kiểm tra.",
       "examples": [
         {
-          "input": "3 5",
-          "output": "8"
+          "input": "7 8",
+          "output": "15"
         }
       ],
       "test_cases": [
         {
-          "input": "3 5",
-          "output": "8"
+          "input": "7 8",
+          "output": "15"
         },
         {
-          "input": "-1 1",
-          "output": "0"
+          "input": "0 10",
+          "output": "10"
         }
       ],
       "tags": [
         "toán học",
+        "nhập xuất",
         "cơ bản"
       ],
       "points": 10
     },
     {
       "id": "p002",
-      "title": "Đếm số chẵn",
+      "title": "Đếm số chẵn trong danh sách điểm",
       "difficulty": "medium",
-      "description": "Cho n số nguyên. Đếm bao nhiêu số chẵn.",
-      "input_format": "Dòng 1 là n, dòng 2 gồm n số.",
-      "output_format": "Số lượng số chẵn.",
+      "description": "Một bảng điểm có n giá trị nguyên. Giáo viên muốn biết có bao nhiêu điểm là số chẵn để thống kê nhanh những điểm có thể chia đều thành các nhóm luyện tập. Em cần viết chương trình đọc n, sau đó đọc n số nguyên và đếm số lượng phần tử chia hết cho 2.",
+      "input_format": "Dòng 1 chứa số nguyên n. Dòng 2 chứa n số nguyên, mỗi số cách nhau một dấu cách. Điều kiện: 1 ≤ n ≤ 1000, các số có giá trị từ -10^6 đến 10^6.",
+      "output_format": "In ra số lượng số chẵn xuất hiện trong dãy.",
       "examples": [
         {
           "input": "5\n1 2 4 5 6",
@@ -46,13 +47,100 @@
         {
           "input": "5\n1 2 4 5 6",
           "output": "3"
+        },
+        {
+          "input": "4\n-2 -1 0 3",
+          "output": "2"
         }
       ],
       "tags": [
         "vòng lặp",
-        "mảng"
+        "mảng",
+        "đếm"
       ],
       "points": 20
+    },
+    {
+      "id": "p003",
+      "title": "Mật khẩu đủ mạnh",
+      "difficulty": "medium",
+      "description": "Khi học an toàn số, học sinh được yêu cầu tự kiểm tra mật khẩu. Một mật khẩu được xem là đủ mạnh trong bài này nếu có ít nhất 8 ký tự, chứa ít nhất một chữ cái và ít nhất một chữ số. Hãy viết chương trình kiểm tra chuỗi nhập vào có đạt yêu cầu hay không.",
+      "input_format": "Một dòng chứa chuỗi mật khẩu không có khoảng trắng. Độ dài chuỗi không vượt quá 100 ký tự.",
+      "output_format": "In ra MANH nếu mật khẩu đạt yêu cầu, ngược lại in ra YEU.",
+      "examples": [
+        {
+          "input": "TinHoc2026",
+          "output": "MANH"
+        }
+      ],
+      "test_cases": [
+        {
+          "input": "TinHoc2026",
+          "output": "MANH"
+        },
+        {
+          "input": "abcdefg",
+          "output": "YEU"
+        }
+      ],
+      "tags": [
+        "chuỗi",
+        "an toàn số",
+        "điều kiện"
+      ],
+      "points": 25
+    },
+    {
+      "id": "p004",
+      "title": "Tìm điểm cao nhất của lớp",
+      "difficulty": "easy",
+      "description": "Sau một bài trắc nghiệm Tin học, giáo viên có danh sách điểm của n học sinh. Em hãy giúp giáo viên tìm ra điểm cao nhất trong danh sách. Đây là bài luyện tập thao tác duyệt dãy và cập nhật giá trị lớn nhất.",
+      "input_format": "Dòng 1 chứa n. Dòng 2 chứa n số nguyên là điểm của học sinh. Điều kiện: 1 ≤ n ≤ 1000, 0 ≤ điểm ≤ 10.",
+      "output_format": "In ra điểm cao nhất.",
+      "examples": [
+        {
+          "input": "6\n7 9 5 10 8 10",
+          "output": "10"
+        }
+      ],
+      "test_cases": [
+        {
+          "input": "6\n7 9 5 10 8 10",
+          "output": "10"
+        }
+      ],
+      "tags": [
+        "mảng",
+        "max",
+        "duyệt dãy"
+      ],
+      "points": 15
+    },
+    {
+      "id": "p005",
+      "title": "Chuẩn hóa tên tệp bài nộp",
+      "difficulty": "hard",
+      "description": "Trong phòng Lab, học sinh thường đặt tên tệp lẫn chữ hoa và chữ thường. Để dễ quản lý, giáo viên muốn chuyển tên tệp về chữ thường và thay khoảng trắng bằng dấu gạch dưới. Em hãy viết chương trình nhận một dòng văn bản là tên tệp và in ra tên đã chuẩn hóa.",
+      "input_format": "Một dòng chứa tên tệp, có thể có khoảng trắng. Độ dài không quá 200 ký tự.",
+      "output_format": "In ra tên tệp sau khi chuyển toàn bộ về chữ thường và thay mỗi khoảng trắng bằng ký tự underscore _.",
+      "examples": [
+        {
+          "input": "Bai Nop Python 01.py",
+          "output": "bai_nop_python_01.py"
+        }
+      ],
+      "test_cases": [
+        {
+          "input": "Bai Nop Python 01.py",
+          "output": "bai_nop_python_01.py"
+        }
+      ],
+      "tags": [
+        "chuỗi",
+        "xử lý văn bản",
+        "lab"
+      ],
+      "points": 35
     }
   ]
 }

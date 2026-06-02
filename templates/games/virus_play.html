@@ -10,7 +10,7 @@
   </header>
   <div class="virus-layout">
     <div class="virus-grid" data-virus-grid style="--rows: {{ rows }}; --cols: {{ cols }};">
-      {% for index in range(rows * cols) %}<button class="virus-cell hidden" data-cell="{{ index }}">?</button>{% endfor %}
+      {% for index in range(rows * cols) %}<button class="virus-cell covered" data-cell="{{ index }}">?</button>{% endfor %}
     </div>
     <aside class="panel">
       <h2>Thông số</h2>

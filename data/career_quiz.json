@@ -19,6 +19,14 @@
         {
           "label": "Thiết kế giao diện",
           "career": "design"
+        },
+        {
+          "label": "Phân tích số liệu",
+          "career": "data"
+        },
+        {
+          "label": "Kết nối hệ thống mạng",
+          "career": "network"
         }
       ]
     },
@@ -41,6 +49,14 @@
         {
           "label": "Thiết kế giao diện",
           "career": "design"
+        },
+        {
+          "label": "Phân tích số liệu",
+          "career": "data"
+        },
+        {
+          "label": "Kết nối hệ thống mạng",
+          "career": "network"
         }
       ]
     },
@@ -63,6 +79,14 @@
         {
           "label": "Thiết kế giao diện",
           "career": "design"
+        },
+        {
+          "label": "Phân tích số liệu",
+          "career": "data"
+        },
+        {
+          "label": "Kết nối hệ thống mạng",
+          "career": "network"
         }
       ]
     },
@@ -85,6 +109,14 @@
         {
           "label": "Thiết kế giao diện",
           "career": "design"
+        },
+        {
+          "label": "Phân tích số liệu",
+          "career": "data"
+        },
+        {
+          "label": "Kết nối hệ thống mạng",
+          "career": "network"
         }
       ]
     },
@@ -107,6 +139,14 @@
         {
           "label": "Thiết kế giao diện",
           "career": "design"
+        },
+        {
+          "label": "Phân tích số liệu",
+          "career": "data"
+        },
+        {
+          "label": "Kết nối hệ thống mạng",
+          "career": "network"
         }
       ]
     },
@@ -129,6 +169,14 @@
         {
           "label": "Thiết kế giao diện",
           "career": "design"
+        },
+        {
+          "label": "Phân tích số liệu",
+          "career": "data"
+        },
+        {
+          "label": "Kết nối hệ thống mạng",
+          "career": "network"
         }
       ]
     },
@@ -151,6 +199,14 @@
         {
           "label": "Thiết kế giao diện",
           "career": "design"
+        },
+        {
+          "label": "Phân tích số liệu",
+          "career": "data"
+        },
+        {
+          "label": "Kết nối hệ thống mạng",
+          "career": "network"
         }
       ]
     },
@@ -173,6 +229,14 @@
         {
           "label": "Thiết kế giao diện",
           "career": "design"
+        },
+        {
+          "label": "Phân tích số liệu",
+          "career": "data"
+        },
+        {
+          "label": "Kết nối hệ thống mạng",
+          "career": "network"
         }
       ]
     },
@@ -195,6 +259,14 @@
         {
           "label": "Thiết kế giao diện",
           "career": "design"
+        },
+        {
+          "label": "Phân tích số liệu",
+          "career": "data"
+        },
+        {
+          "label": "Kết nối hệ thống mạng",
+          "career": "network"
         }
       ]
     },
@@ -217,6 +289,14 @@
         {
           "label": "Thiết kế giao diện",
           "career": "design"
+        },
+        {
+          "label": "Phân tích số liệu",
+          "career": "data"
+        },
+        {
+          "label": "Kết nối hệ thống mạng",
+          "career": "network"
         }
       ]
     }
@@ -233,6 +313,18 @@
         "HTML",
         "Tư duy thuật toán",
         "Làm việc nhóm"
+      ],
+      "subjects": [
+        "Thuật toán",
+        "Python",
+        "HTML/CSS",
+        "Dự án nhóm"
+      ],
+      "roadmap": [
+        "Lớp 6-7: nắm chắc thuật toán, dữ liệu và thao tác máy tính.",
+        "Lớp 8: luyện Python cơ bản, biến, điều kiện và vòng lặp.",
+        "Lớp 9: học HTML/CSS, làm website cá nhân và dự án nhỏ.",
+        "Sau THCS: học JavaScript, cơ sở dữ liệu và triển khai ứng dụng web."
       ]
     },
     {
@@ -246,6 +338,18 @@
         "Python",
         "Dữ liệu",
         "Kiên nhẫn thử nghiệm"
+      ],
+      "subjects": [
+        "Toán",
+        "Python",
+        "Dữ liệu",
+        "Biểu đồ"
+      ],
+      "roadmap": [
+        "Lớp 6-7: rèn tư duy logic và đọc hiểu dữ liệu đơn giản.",
+        "Lớp 8: học Python, danh sách và xử lý số liệu.",
+        "Lớp 9: làm quen biểu đồ, dữ liệu bảng và bài toán dự đoán.",
+        "Sau THCS: học machine learning cơ bản, xác suất và dự án AI nhỏ."
       ]
     },
     {
@@ -259,6 +363,18 @@
         "Bảo mật",
         "Quan sát",
         "Đạo đức nghề nghiệp"
+      ],
+      "subjects": [
+        "An toàn số",
+        "Internet",
+        "Mạng máy tính",
+        "Virus Hunter"
+      ],
+      "roadmap": [
+        "Lớp 6-7: học mật khẩu mạnh, phishing và văn hóa mạng.",
+        "Lớp 8: hiểu mã độc, sao lưu và kiểm tra nguồn tải phần mềm.",
+        "Lớp 9: học HTTPS, firewall, quyền riêng tư và phân tích rủi ro.",
+        "Sau THCS: học mạng máy tính, Linux, bảo mật web và CTF cơ bản."
       ]
     },
     {
@@ -272,6 +388,68 @@
         "Nghiên cứu người dùng",
         "Prototype",
         "Giao tiếp"
+      ],
+      "subjects": [
+        "Trình chiếu",
+        "HTML/CSS",
+        "Mỹ thuật số",
+        "Thuyết trình"
+      ],
+      "roadmap": [
+        "Lớp 6-7: luyện bố cục, màu sắc và trình bày slide rõ ràng.",
+        "Lớp 8: làm poster số, quan sát nhu cầu người dùng.",
+        "Lớp 9: học HTML/CSS và dựng giao diện web đơn giản.",
+        "Sau THCS: học Figma, wireframe, prototype và kiểm thử người dùng."
+      ]
+    },
+    {
+      "key": "data",
+      "name": "Chuyên viên phân tích dữ liệu",
+      "group": "Dữ liệu & Thiết kế",
+      "salary": "18-55 triệu/tháng",
+      "description": "Thu thập, làm sạch và phân tích dữ liệu để tìm ra xu hướng hỗ trợ quyết định.",
+      "skills": [
+        "Bảng tính",
+        "Python",
+        "Biểu đồ",
+        "Tư duy logic"
+      ],
+      "subjects": [
+        "Bảng tính",
+        "Dữ liệu",
+        "Biểu đồ",
+        "Python"
+      ],
+      "roadmap": [
+        "Lớp 6-7: biết phân loại thông tin và đọc bảng dữ liệu.",
+        "Lớp 8: luyện bảng tính, công thức và biểu đồ.",
+        "Lớp 9: học Python xử lý danh sách và dữ liệu bảng.",
+        "Sau THCS: học SQL, trực quan hóa dữ liệu và thống kê cơ bản."
+      ]
+    },
+    {
+      "key": "network",
+      "name": "Kỹ thuật viên mạng máy tính",
+      "group": "Hạ tầng công nghệ",
+      "salary": "14-40 triệu/tháng",
+      "description": "Lắp đặt, vận hành và xử lý sự cố mạng trong trường học, doanh nghiệp hoặc trung tâm dữ liệu.",
+      "skills": [
+        "Mạng máy tính",
+        "Thiết bị mạng",
+        "Bảo trì",
+        "Kiên nhẫn"
+      ],
+      "subjects": [
+        "Internet",
+        "Mạng máy tính",
+        "Phần cứng",
+        "An toàn số"
+      ],
+      "roadmap": [
+        "Lớp 6-7: hiểu thiết bị máy tính, Internet và quy tắc dùng mạng.",
+        "Lớp 8: học cách kiểm tra kết nối, trình duyệt và dịch vụ trực tuyến.",
+        "Lớp 9: tìm hiểu địa chỉ IP, HTTPS, firewall và bảo trì cơ bản.",
+        "Sau THCS: học cấu hình router, switch, Linux và chứng chỉ mạng nhập môn."
       ]
     }
   ]

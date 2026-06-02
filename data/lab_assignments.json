@@ -11,7 +11,7 @@
         "8",
         "9"
       ],
-      "created_at": "2026-06-02T19:05:55"
+      "created_at": "2026-06-02T20:29:12"
     },
     {
       "id": "la002",
@@ -23,7 +23,7 @@
       "grades": [
         "9"
       ],
-      "created_at": "2026-06-02T19:05:55"
+      "created_at": "2026-06-02T20:29:12"
     },
     {
       "id": "la003",
@@ -36,7 +36,74 @@
         "6",
         "7"
       ],
-      "created_at": "2026-06-02T19:05:55"
+      "created_at": "2026-06-02T20:29:12"
+    },
+    {
+      "id": "la004",
+      "teacher_id": "t001",
+      "lab_type": "basic",
+      "title": "Sắp xếp thư mục học tập",
+      "description": "Tạo cây thư mục gồm Tin hoc, Bai hoc, Hinh anh, Bai nop; mô tả cách đặt tên tệp rõ ràng.",
+      "deadline": "2026-12-31T23:59",
+      "grades": [
+        "6",
+        "7"
+      ],
+      "created_at": "2026-06-02T20:29:12"
+    },
+    {
+      "id": "la005",
+      "teacher_id": "t001",
+      "lab_type": "internet",
+      "title": "Kiểm tra độ tin cậy của website",
+      "description": "Tìm một website học tập, kiểm tra tác giả, ngày cập nhật, giao thức HTTPS và ghi nhận xét.",
+      "deadline": "2026-12-31T23:59",
+      "grades": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "created_at": "2026-06-02T20:29:12"
+    },
+    {
+      "id": "la006",
+      "teacher_id": "t001",
+      "lab_type": "python",
+      "title": "Tính điểm trung bình môn",
+      "description": "Nhập ba điểm kiểm tra, tính điểm trung bình và in ra xếp loại Đạt hoặc Cần cố gắng.",
+      "deadline": "2026-12-31T23:59",
+      "grades": [
+        "8",
+        "9"
+      ],
+      "created_at": "2026-06-02T20:29:12"
+    },
+    {
+      "id": "la007",
+      "teacher_id": "t001",
+      "lab_type": "html",
+      "title": "Trang giới thiệu câu lạc bộ Tin học",
+      "description": "Thiết kế trang HTML có tiêu đề, lịch sinh hoạt, danh sách thành viên và biểu mẫu đăng ký.",
+      "deadline": "2026-12-31T23:59",
+      "grades": [
+        "8",
+        "9"
+      ],
+      "created_at": "2026-06-02T20:29:12"
+    },
+    {
+      "id": "la008",
+      "teacher_id": "t001",
+      "lab_type": "scratch",
+      "title": "Trò chơi né vật cản",
+      "description": "Tạo trò chơi Scratch có nhân vật chính, vật cản rơi xuống, điểm số và màn hình kết thúc.",
+      "deadline": "2026-12-31T23:59",
+      "grades": [
+        "6",
+        "7"
+      ],
+      "created_at": "2026-06-02T20:29:12"
     }
   ]
 }

@@ -3,7 +3,24 @@
 {% block content %}
 <section class="quiz-shell">
   {% if result %}
-    <article class="panel result-card"><h1>{{ result.name }}</h1><p>{{ result.description }}</p><p>{{ result.salary }}</p><a class="btn-primary" href="{{ url_for('student.career') }}">Khám phá nghề này</a></article>
+    <article class="panel result-card career-result">
+      <span class="eyebrow">Ngành phù hợp nhất</span>
+      <h1>{{ result.name }}</h1>
+      <p>{{ result.description }}</p>
+      <p><strong>Mức lương tham khảo:</strong> {{ result.salary }}</p>
+      <div>{% for skill in result.skills %}<span class="topic-pill">{{ skill }}</span>{% endfor %}</div>
+      <a class="btn-primary" href="{{ url_for('student.career') }}">Khám phá ngành này</a>
+    </article>
+    <section class="panel career-chart">
+      <h2>Top 5 ngành phù hợp</h2>
+      {% for item in top_results %}
+        <div class="career-bar-row">
+          <span>{{ item.career.name }}</span>
+          <b><i style="width: {{ item.percent }}%"></i></b>
+          <strong>{{ item.percent }}%</strong>
+        </div>
+      {% endfor %}
+    </section>
   {% else %}
     <form class="panel quiz-card" method="post">
       <h1>Bạn phù hợp với nghề gì?</h1>
